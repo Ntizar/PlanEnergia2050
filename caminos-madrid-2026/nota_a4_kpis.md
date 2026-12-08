@@ -58,4 +58,4 @@
 
 **Recuento:** 16 KPIs compuestos = 6 con línea base calculada + 2 aproximados + 8 con fórmula lista (falta fuente). Todos combinan 2+ variables.
 
-*Nota A4 generada el 08-dic-2026 por Tauro. Cada KPI es una combinación de variables base con fuente trazable. Los 8 huecos tienen fórmula y vía de cierre exacta.*
+*Nota A4 generada el 08-dic-2026 actualizado el 08-dic-2026. Cada KPI es una combinación de variables base con fuente trazable. Los 8 huecos tienen fórmula y vía de cierre exacta.*

@@ -75,4 +75,4 @@
 - Data centers España: 350-385 MW → **2,4-3 GW 2030 (×7)** = 21-26 TWh/año
 - Recarga VE: 1.385 puntos rápida DGT · 39 estaciones de aire
 
-*Guión generado el 08-dic-2026 por Tauro. Huecos declarados con fuente exacta. Framing: «la IA es infraestructura como un puente».*
+*Guión actualizado el 08-dic-2026.* Huecos declarados con fuente exacta. Framing: «la IA es infraestructura como un puente».*

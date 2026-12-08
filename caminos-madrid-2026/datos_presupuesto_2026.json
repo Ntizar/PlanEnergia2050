@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "titulo": "Presupuesto de la Comunidad de Madrid 2026 por materias del Colegio de Caminos",
+  "fuentes": [
+   "https://www.comunidad.madrid/presupuestos/presupuestos-generales-comunidad-madrid-2026",
+   "2026-presupuesto-gastos-politica-de-gasto-programas.xlsx (clasificación funcional)",
+   "2026-presupuesto-gastos-por-programa-partida.xlsx (detalle por partida y centro gestor)",
+   "2026-presupuesto-gastos-consejeria-centro-gestor.xlsx",
+   "2026-presupuesto-empresas-por-capitulo.xlsx / entes-por-capitulo.xlsx / consorcios-por-capitulo.xlsx",
+   "2026-presupuesto-proyectos-de-inversion.xlsx",
+   "2026-presupuesto-2025-_presupuesto_ejercicio_anterior.xlsx (comparativa 2025)",
+   "2027-proyecto-gastos-politica-de-gasto-programas.xlsx (proyecto 2027)"
+  ],
+  "total_bruto_2026": 33271722212.0,
+  "total_bruto_2025": 31596299961.0,
+  "gasto_no_financiero_2026": 30663600000,
+  "inversiones_reales_2026": 1554700000,
+  "proyecto_2027_no_financiero": 32911500000
+ },
+ "materias": [
+  {
+   "materia": "Carreteras",
+   "p25": 227723528.0,
+   "p26": 246831725.0,
+   "p27": 252847717.0,
+   "v26": 8.390963010198927,
+   "v27": 2.4372847534084308,
+   "pct26": 0.7418663916079944,
+   "nota": "Conservación, construcción y peajes (M-45/M-407)",
+   "codigo": "453A"
+  },
+  {
+   "materia": "Infraestructura del transporte",
+   "p25": 317315558.0,
+   "p26": 312307826.0,
+   "p27": 452905152.0,
+   "v26": -1.5781552066224225,
+   "v27": 45.018828954993914,
+   "pct26": 0.9386584319562544,
+   "nota": "Obra nueva de transporte colectivo y ferrocarril",
+   "codigo": "453B"
+  },
+  {
+   "materia": "Transporte público (CRTM)",
+   "p25": 1982485688.0,
+   "p26": 1982541287.0,
+   "p27": 2114453606.0,
+   "v26": 0.002804509527432053,
+   "v27": 6.653698455864743,
+   "pct26": 5.9586374109752684,
+   "nota": "Tarifa de equilibrio y concesiones",
+   "codigo": "453N"
+  },
+  {
+   "materia": "Control y gestión del transporte",
+   "p25": 42355206.0,
+   "p26": 12933270.0,
+   "p27": 10805228.0,
+   "v26": -69.46474537274119,
+   "v27": -16.454013563468482,
+   "pct26": 0.03887165779274089,
+   "nota": "Regulación, ayudas rurales",
+   "codigo": "453M"
+  },
+  {
+   "materia": "Dirección y gestión (VTI)",
+   "p25": 23435135.0,
+   "p26": 24356793.0,
+   "p27": 26310572.0,
+   "v26": 3.932804312840532,
+   "v27": 8.021495276492274,
+   "pct26": 0.07320568753491011,
+   "nota": "Estructura de la consejería",
+   "codigo": "451M"
+  },
+  {
+   "materia": "Transición energética y economía circular",
+   "p25": 145276911.0,
+   "p26": 148666813.0,
+   "p27": 72394870.0,
+   "v26": 2.333407268000065,
+   "v27": -51.303947034904155,
+   "pct26": 0.4468263231242681,
+   "nota": "Energía, residuos y vertederos",
+   "codigo": "456N"
+  },
+  {
+   "materia": "Biodiversidad y recursos naturales",
+   "p25": 50612826.0,
+   "p26": 51382767.0,
+   "p27": 74503521.0,
+   "v26": 1.5212369291530914,
+   "v27": 44.99709795698623,
+   "pct26": 0.15443374608804575,
+   "nota": "Parques, montes, vías pecuarias",
+   "codigo": "456A"
+  },
+  {
+   "materia": "Dirección y gestión de Medio Ambiente",
+   "p25": 33508495.0,
+   "p26": 34184625.0,
+   "p27": 36028005.0,
+   "v26": 2.0177868328613346,
+   "v27": 5.392424225803261,
+   "pct26": 0.1027437797844764,
+   "nota": "Estructura",
+   "codigo": "456M"
+  },
+  {
+   "materia": "Vivienda y rehabilitación",
+   "p25": 498858305.0,
+   "p26": 509701935.0,
+   "p27": 167685634.0,
+   "v26": 2.1736893805947455,
+   "v27": -67.10123652954152,
+   "pct26": 1.5319373363130795,
+   "nota": "Subvenciones y planes de rehabilitación",
+   "codigo": "261A"
+  },
+  {
+   "materia": "Vivienda social",
+   "p25": 229249979.0,
+   "p26": 244398465.0,
+   "p27": 247394404.0,
+   "v26": 6.607846188723099,
+   "v27": 1.2258419871826964,
+   "pct26": 0.7345530941943655,
+   "nota": "Construcción y compra de vivienda pública",
+   "codigo": "261B"
+  },
+  {
+   "materia": "Suelo y consorcios urbanísticos",
+   "p25": 12218188.0,
+   "p26": 12555284.0,
+   "p27": 13346636.0,
+   "v26": 2.7589688421883807,
+   "v27": 6.302939861814361,
+   "pct26": 0.037735599978866524,
+   "nota": "Suelo público y consorcios",
+   "codigo": "261O"
+  },
+  {
+   "materia": "Planificación y gestión urbanística",
+   "p25": 14963884.0,
+   "p26": 15673110.0,
+   "p27": 16950621.0,
+   "v26": 4.739584990100165,
+   "v27": 8.150973227393932,
+   "pct26": 0.047106398340712376,
+   "nota": "Urbanismo y planeamiento",
+   "codigo": "261P"
+  },
+  {
+   "materia": "Agricultura y regadíos",
+   "p25": 63633079.0,
+   "p26": 67669165.0,
+   "p27": 71348225.0,
+   "v26": 6.34274824262393,
+   "v27": 5.436833748428849,
+   "pct26": 0.20338341540851765,
+   "nota": "Regadíos, caminos rurales",
+   "codigo": "411A"
+  },
+  {
+   "materia": "Competitividad industrial",
+   "p25": 19490593.0,
+   "p26": 45314099.0,
+   "p27": 40716922.0,
+   "v26": 132.49215147019896,
+   "v27": -10.14513606460541,
+   "pct26": 0.13619402900537778,
+   "nota": "Industria y suelo industrial",
+   "codigo": "463A"
+  },
+  {
+   "materia": "Investigación",
+   "p25": 177627902.0,
+   "p26": 181030318.0,
+   "p27": 197596462.0,
+   "v26": 1.9154738426173656,
+   "v27": 9.151032922562718,
+   "pct26": 0.5440966260974264,
+   "nota": "IMDEA Energía y otros",
+   "codigo": "466A"
+  }
+ ],
+ "suma_materias_2026": 3889547482.0,
+ "empresas": {
+  "PLANIFICA MADRID, PROYECTOS Y OBRAS, M.P., S.A.": {
+   "2026": 127166777.0,
+   "2025": 53641353.0
+  },
+  "METRO DE MADRID, S.A.U.": {
+   "2026": 1482742641.0,
+   "2025": 1607785244.0
+  },
+  "CANAL EXTENSIA, S.A.U.": {
+   "2026": 2086436.0,
+   "2025": 33552761.0
+  },
+  "CANAL DE ISABEL II, SOCIEDAD ANÓNIMA, M.P.": {
+   "2026": 1247846434.0,
+   "2025": 1677910949.0
+  },
+  "CANAL GESTIÓN LANZAROTE, S.A.U.": {
+   "2026": 50306974.0,
+   "2025": 52433411.0
+  }
+ },
+ "top_proyectos": [
+  {
+   "admin": "Administración General CM",
+   "municipio": "Madrid",
+   "proyecto": "2017-001513-LÍNEA 11 AMPLIACIÓN PZA ELÍPTICA-CONDE DE CASAL",
+   "importe": 180695684.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Madrid",
+   "proyecto": "2020-000303-AMPLIACIÓN LÍNEA 5 METRO A AEROPUERTO",
+   "importe": 77900936.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Supramunicipal",
+   "proyecto": "2021-001212-CONSERVACIÓN Y EXPLOTACIÓN RED CARRETERAS 2022-2025",
+   "importe": 33163818.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Gasto no territorializable",
+   "proyecto": "2022-000740-PLAN DE APOYO A  LA IMPLEMENTACIÓN DE LA NORMATIVA DE RESIDU",
+   "importe": 31629894.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Gasto no territorializable",
+   "proyecto": "2025-000556-IMPLEMENTACIÓN DE LA NORMATIVA DE RESIDUOS PROY ESTRATEGICOS",
+   "importe": 29410156.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Supramunicipal",
+   "proyecto": "2016-001093-TERCER CARRIL M-607 TR: TRES CANTOS NORTE - VTE.SUR COLMENAR",
+   "importe": 22398546.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Supramunicipal",
+   "proyecto": "2016-001429-ACONDICIONAMIENTO Y CONSERVACIÓN MARGENES 2017-2020",
+   "importe": 20450000.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Madrid",
+   "proyecto": "2022-001226-INTERCAMBIADOR CONDE DE CASAL",
+   "importe": 15334005.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Supramunicipal",
+   "proyecto": "2025-000015-AYUDAS INVERSIÓN EN INFRAESTRUCTURA Y EQUIPAMIENTO",
+   "importe": 15000000.0
+  },
+  {
+   "admin": "Administración General CM",
+   "municipio": "Supramunicipal",
+   "proyecto": "2015-000433-LÍNEA 7",
+   "importe": 13127495.0
+  }
+ ],
+ "extra": {
+  "peajes": {
+   "m45": 98658700,
+   "m407": 10952000
+  },
+  "tarifa_equilibrio": 1889880000,
+  "canal_concesiones": null
+ }
+}

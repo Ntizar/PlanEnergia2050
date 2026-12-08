@@ -67,4 +67,4 @@
 
 **Framing transversal para la sala:** no vendas «IA» — vende que **la red eléctrica, los centros de datos y el agua son la nueva infraestructura crítica de Madrid y necesitan el mismo rigor que un puente.** La carga de IA se multiplica ×7 hasta 2030 (España) = electricidad = red + renovable + almacenamiento. Ese es el idioma de los ingenieros de Caminos.
 
-*Generado el 08-dic-2026 por Tauro. Datos Eurostat/INE verificados; huecos declarados con fuente exacta.*
+*Actualizado el 08-dic-2026.* Datos Eurostat/INE verificados; huecos declarados con fuente exacta.*
