@@ -1,0 +1,149 @@
+year,end_use,end_use_label,siec,siec_label,tj,gwh
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,TOTAL,Total,196805.009,54668.1
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,G3000,Natural gas,57554.554,15987.4
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4000,Oil and petroleum products,45865.352,12740.4
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4630,Liquefied petroleum gases,12644.985,3512.5
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4669,Other kerosene,0.0,0.0
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4671,Gas oil and diesel oil,32790.243,9108.4
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA000,Renewables and biofuels,72231.42,20064.3
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA410,Solar thermal,1403.327,389.8
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA600,Ambient heat (heat pumps),8748.14,2430.0
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,R5110-5150_W6000RI,Primary solid biofuels,61507.933,17085.5
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,R5300,Biogases,0.0,0.0
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,E7000,Electricity,21153.684,5876.0
+2023,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,H8000,Heat,0.0,0.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,TOTAL,Total,208141.372,57817.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,G3000,Natural gas,60539.396,16816.5
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4000,Oil and petroleum products,52031.383,14453.2
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4630,Liquefied petroleum gases,15456.285,4293.4
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4669,Other kerosene,0.0,0.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,O4671,Gas oil and diesel oil,36255.471,10071.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA000,Renewables and biofuels,72563.696,20156.6
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA410,Solar thermal,1562.629,434.1
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,RA600,Ambient heat (heat pumps),9461.311,2628.1
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,R5110-5150_W6000RI,Primary solid biofuels,60961.764,16933.8
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,R5300,Biogases,0.0,0.0
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,E7000,Electricity,21733.897,6037.2
+2024,FC_OTH_HH_E_SH,Final consumption - other sectors - households - energy use - space heating,H8000,Heat,1273.0,353.6
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,TOTAL,Total,126794.976,35220.8
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,G3000,Natural gas,56578.477,15716.2
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4000,Oil and petroleum products,39957.556,11099.3
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4630,Liquefied petroleum gases,13581.85,3772.7
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4669,Other kerosene,0.0,0.0
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4671,Gas oil and diesel oil,26234.223,7287.3
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA000,Renewables and biofuels,14713.486,4087.1
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA410,Solar thermal,10892.487,3025.7
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA600,Ambient heat (heat pumps),1012.226,281.2
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,R5110-5150_W6000RI,Primary solid biofuels,2749.409,763.7
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,R5300,Biogases,0.0,0.0
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,E7000,Electricity,15545.457,4318.2
+2023,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,H8000,Heat,0.0,0.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,TOTAL,Total,119402.69,33167.4
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,G3000,Natural gas,52134.852,14481.9
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4000,Oil and petroleum products,36849.073,10235.9
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4630,Liquefied petroleum gases,12261.635,3406.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4669,Other kerosene,0.0,0.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,O4671,Gas oil and diesel oil,24480.653,6800.2
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA000,Renewables and biofuels,14446.919,4013.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA410,Solar thermal,10771.629,2992.1
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,RA600,Ambient heat (heat pumps),1140.591,316.8
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,R5110-5150_W6000RI,Primary solid biofuels,2480.624,689.1
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,R5300,Biogases,0.0,0.0
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,E7000,Electricity,15971.846,4436.6
+2024,FC_OTH_HH_E_WH,Final consumption - other sectors - households - energy use - water heating,H8000,Heat,0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,TOTAL,Total,47321.322,13144.8
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,G3000,Natural gas,8287.669,2302.1
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4000,Oil and petroleum products,9204.134,2556.7
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4630,Liquefied petroleum gases,9775.844,2715.5
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4669,Other kerosene,0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4671,Gas oil and diesel oil,0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA000,Renewables and biofuels,4791.099,1330.9
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA410,Solar thermal,0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA600,Ambient heat (heat pumps),0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,R5110-5150_W6000RI,Primary solid biofuels,4655.658,1293.2
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,R5300,Biogases,0.0,0.0
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,E7000,Electricity,25038.419,6955.1
+2023,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,H8000,Heat,0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,TOTAL,Total,46588.434,12941.2
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,G3000,Natural gas,9420.652,2616.8
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4000,Oil and petroleum products,6711.227,1864.2
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4630,Liquefied petroleum gases,7137.639,1982.7
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4669,Other kerosene,0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,O4671,Gas oil and diesel oil,0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA000,Renewables and biofuels,4731.37,1314.3
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA410,Solar thermal,0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,RA600,Ambient heat (heat pumps),0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,R5110-5150_W6000RI,Primary solid biofuels,4596.612,1276.8
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,R5300,Biogases,0.0,0.0
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,E7000,Electricity,25725.185,7145.9
+2024,FC_OTH_HH_E_CK,Final consumption - other sectors - households - energy use - cooking,H8000,Heat,0.0,0.0
+2023,FC_OTH_HH_E_LE,Final consumption - other sectors - households - energy use - lighting and electrical appliances,TOTAL,Total,187669.997,52130.6
+2023,FC_OTH_HH_E_LE,Final consumption - other sectors - households - energy use - lighting and electrical appliances,E7000,Electricity,187669.997,52130.6
+2024,FC_OTH_HH_E_LE,Final consumption - other sectors - households - energy use - lighting and electrical appliances,TOTAL,Total,192817.499,53560.4
+2024,FC_OTH_HH_E_LE,Final consumption - other sectors - households - energy use - lighting and electrical appliances,E7000,Electricity,192817.499,53560.4
+2023,FC_OTH_HH_E_SC,Final consumption - other sectors - households - energy use - space cooling,TOTAL,Total,13938.203,3871.7
+2023,FC_OTH_HH_E_SC,Final consumption - other sectors - households - energy use - space cooling,E7000,Electricity,13938.203,3871.7
+2024,FC_OTH_HH_E_SC,Final consumption - other sectors - households - energy use - space cooling,TOTAL,Total,14320.507,3977.9
+2024,FC_OTH_HH_E_SC,Final consumption - other sectors - households - energy use - space cooling,E7000,Electricity,14320.507,3977.9
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,TOTAL,Total,1.11,0.3
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,G3000,Natural gas,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4000,Oil and petroleum products,1.11,0.3
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4630,Liquefied petroleum gases,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4669,Other kerosene,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4671,Gas oil and diesel oil,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA000,Renewables and biofuels,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA410,Solar thermal,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA600,Ambient heat (heat pumps),0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,R5110-5150_W6000RI,Primary solid biofuels,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,R5300,Biogases,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,E7000,Electricity,0.0,0.0
+2023,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,H8000,Heat,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,TOTAL,Total,1.112,0.3
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,G3000,Natural gas,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4000,Oil and petroleum products,1.112,0.3
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4630,Liquefied petroleum gases,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4669,Other kerosene,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,O4671,Gas oil and diesel oil,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA000,Renewables and biofuels,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA410,Solar thermal,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,RA600,Ambient heat (heat pumps),0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,R5110-5150_W6000RI,Primary solid biofuels,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,R5300,Biogases,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,E7000,Electricity,0.0,0.0
+2024,FC_OTH_HH_E_OE,Final consumption - other sectors - households - energy use - other end use,H8000,Heat,0.0,0.0
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,TOTAL,Total,572530.617,159036.3
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,G3000,Natural gas,122420.7,34005.8
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4000,Oil and petroleum products,95028.152,26396.7
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4630,Liquefied petroleum gases,36002.679,10000.7
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4669,Other kerosene,0.0,0.0
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4671,Gas oil and diesel oil,59024.466,16395.7
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA000,Renewables and biofuels,91736.005,25482.2
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA410,Solar thermal,12295.814,3415.5
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA600,Ambient heat (heat pumps),9760.366,2711.2
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,R5110-5150_W6000RI,Primary solid biofuels,68913.0,19142.5
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,R5300,Biogases,0.0,0.0
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,E7000,Electricity,263345.76,73151.6
+2023,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,H8000,Heat,0.0,0.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,TOTAL,Total,581271.613,161464.3
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,SFF_P1000_S2000,"Solid fossil fuels, peat, peat products, oil shale and oil sands",0.0,0.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,G3000,Natural gas,122094.9,33915.2
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4000,Oil and petroleum products,95592.795,26553.6
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4630,Liquefied petroleum gases,34855.559,9682.1
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4669,Other kerosene,0.0,0.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,O4671,Gas oil and diesel oil,60736.124,16871.1
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA000,Renewables and biofuels,91741.984,25483.9
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA410,Solar thermal,12334.258,3426.2
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,RA600,Ambient heat (heat pumps),10601.902,2945.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,R5110-5150_W6000RI,Primary solid biofuels,68039.0,18899.7
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,R5300,Biogases,0.0,0.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,E7000,Electricity,270568.933,75158.0
+2024,FC_OTH_HH_E,Final consumption - other sectors - households - energy use,H8000,Heat,1273.0,353.6

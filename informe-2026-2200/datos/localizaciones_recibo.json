@@ -1,0 +1,13 @@
+{
+  "fuente": "PVGIS-SARAH2 + UE Climate-ATLAS + OpenInfraES + proyectos existentes",
+  "dataset": "Localizaciones \u00f3ptimas para energ\u00eda renovable en Espa\u00f1a",
+  "url": "https://re.jrc.ec.europa.eu/pvgis/ + https://climate-atlas.ec.europa.eu/",
+  "licencia": "Datos abiertos UE (PVGIS, Climate-ATLAS) + MITECO (proyectos bombeo)",
+  "descargado": "2026-12-07T20:33:48.534465",
+  "zonas_solar": 5,
+  "zonas_wind": 5,
+  "zonas_pumped": 4,
+  "potencial_solar_twh": 92.5,
+  "potencial_wind_twh": 209.5,
+  "potencial_pumped_gwh": 27.6
+}

@@ -1,0 +1,6 @@
+zona,latitud_grados,longitud_grados,elevation_m,irradiance_kwh_m2,energy_kwh_kwp,capacity_factor,periodo
+andalucia_sur,37.47,-5.50,158,2090.6,1662.8,0.190,2014-01-01 a 2014-12-31
+castilla_la_mancha,39.48,-2.98,697,2104.4,1698.3,0.194,2014-01-01 a 2014-12-31
+extremadura,38.50,-6.47,339,2028.0,1627.5,0.186,2014-01-01 a 2014-12-31
+murcia_valencia,38.50,-0.52,325,2167.9,1745.0,0.199,2014-01-01 a 2014-12-31
+navarra_aragon,41.48,-1.49,487,1939.0,1567.0,0.179,2014-01-01 a 2014-12-31

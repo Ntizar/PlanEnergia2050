@@ -1,0 +1,14 @@
+{
+  "fuente": "C\u00e1lculo propio + datos OpenInfraES + PVGIS-SARAH2 + UE Climate-ATLAS",
+  "dataset": "Mix de generaci\u00f3n ideal para Espa\u00f1a 2026-2050",
+  "url": "https://github.com/Ntizar/OpenInfraES",
+  "licencia": "Datos abiertos + c\u00e1lculo propio",
+  "descargado": "2026-12-07T20:38:31.599895+00:00",
+  "inversion_total_m": 251455.0,
+  "generacion_total_twh": 536.3,
+  "lcoe_promedio_eur_mwh": 468.85,
+  "demanda_total_twh": 350,
+  "demanda_nueva_twh": 113,
+  "fossil_desplazado_twh": 384,
+  "eficiencia_medida_pct": -22
+}

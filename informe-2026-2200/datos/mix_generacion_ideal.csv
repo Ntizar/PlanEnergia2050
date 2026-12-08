@@ -1,0 +1,9 @@
+tecnologia,capacidad_gw_o_gwh,generacion_twh,coste_b€,factor_carga,vida_util_años,ventana,localizaciones
+solar_pv,150,262.5,82.5,0.2,25,2026-2035,Andalucía Sur 20 GW; Murcia/Valencia 10 GW; Castilla-La Mancha 15 GW; Extremadura 8 GW; Navarra-Aragón 5 GW
+eolica_onshore,80,184.0,112.0,0.263,22,2026-2035,Galicia 15 GW; Cantábrica 10 GW; Aragón 10 GW; Castilla-La Mancha 5 GW; Extremadura 5 GW
+eolica_offshore,12,33.6,36.0,0.32,25,2030-2040,Galicia offshore 5 GW; Cantábrica offshore 3 GW; Levante 4 GW
+bombeo,30,,75.0,,100,2026-2040,Chira 0.2 GW; Tordera II 1.2 GW; Aldeadávila II 2 GW; +26.6 GW nuevos
+baterias_gwh,50,,10.0,,17,2026-2035,Distribuidas: 50 GWh
+nuclear_extension,7,54.6,5.6,0.89,,2026-2035,Almaraz; Cofrentes; Trillo; Ascó; Vandellòs (retirada 2035)
+gas_puente,7.5,22.5,11.25,0.343,,2026-2050,Ciclo combinado existente + 5 GW nuevos (desaparece 2050)
+electrolizadores_h2,20,,14.0,,30,2035-2050,12 GW en 2030 (PNIEC) + 20 GW en 2035-2050 (rango 400-1.000 €/kW)

@@ -1,0 +1,151 @@
+year,flow,flow_label,siec,gwh
+2010,FC_E,Final consumption - energy,TOTAL,994360.2
+2011,FC_E,Final consumption - energy,TOTAL,958201.9
+2012,FC_E,Final consumption - energy,TOTAL,918766.1
+2013,FC_E,Final consumption - energy,TOTAL,884526.4
+2014,FC_E,Final consumption - energy,TOTAL,873919.9
+2015,FC_E,Final consumption - energy,TOTAL,891661.8
+2016,FC_E,Final consumption - energy,TOTAL,911506.8
+2017,FC_E,Final consumption - energy,TOTAL,935267.7
+2018,FC_E,Final consumption - energy,TOTAL,956862.4
+2019,FC_E,Final consumption - energy,TOTAL,956036.4
+2020,FC_E,Final consumption - energy,TOTAL,850360.4
+2021,FC_E,Final consumption - energy,TOTAL,922027.9
+2022,FC_E,Final consumption - energy,TOTAL,917407.7
+2023,FC_E,Final consumption - energy,TOTAL,906017.0
+2024,FC_E,Final consumption - energy,TOTAL,927799.6
+2010,FC_IND_E,Final consumption - industry,TOTAL,241899.1
+2011,FC_IND_E,Final consumption - industry,TOTAL,240010.6
+2012,FC_IND_E,Final consumption - industry,TOTAL,233954.5
+2013,FC_IND_E,Final consumption - industry,TOTAL,228069.7
+2014,FC_IND_E,Final consumption - industry,TOTAL,224700.0
+2015,FC_IND_E,Final consumption - industry,TOTAL,225901.3
+2016,FC_IND_E,Final consumption - industry,TOTAL,240199.6
+2017,FC_IND_E,Final consumption - industry,TOTAL,245795.8
+2018,FC_IND_E,Final consumption - industry,TOTAL,247282.0
+2019,FC_IND_E,Final consumption - industry,TOTAL,248279.3
+2020,FC_IND_E,Final consumption - industry,TOTAL,228483.2
+2021,FC_IND_E,Final consumption - industry,TOTAL,243910.6
+2022,FC_IND_E,Final consumption - industry,TOTAL,221946.1
+2023,FC_IND_E,Final consumption - industry,TOTAL,218806.9
+2024,FC_IND_E,Final consumption - industry,TOTAL,222053.0
+2010,FC_NE,Final consumption - non-energy,TOTAL,82693.2
+2011,FC_NE,Final consumption - non-energy,TOTAL,79576.9
+2012,FC_NE,Final consumption - non-energy,TOTAL,70278.9
+2013,FC_NE,Final consumption - non-energy,TOTAL,58934.7
+2014,FC_NE,Final consumption - non-energy,TOTAL,48129.3
+2015,FC_NE,Final consumption - non-energy,TOTAL,50587.4
+2016,FC_NE,Final consumption - non-energy,TOTAL,57877.0
+2017,FC_NE,Final consumption - non-energy,TOTAL,57278.3
+2018,FC_NE,Final consumption - non-energy,TOTAL,60778.6
+2019,FC_NE,Final consumption - non-energy,TOTAL,62248.7
+2020,FC_NE,Final consumption - non-energy,TOTAL,67495.4
+2021,FC_NE,Final consumption - non-energy,TOTAL,65169.1
+2022,FC_NE,Final consumption - non-energy,TOTAL,56371.0
+2023,FC_NE,Final consumption - non-energy,TOTAL,57815.6
+2024,FC_NE,Final consumption - non-energy,TOTAL,61720.1
+2010,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,26058.5
+2011,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,27927.8
+2012,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,31113.2
+2013,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,31967.5
+2014,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,30798.6
+2015,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,28506.1
+2016,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,28745.7
+2017,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,29065.9
+2018,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,28572.0
+2019,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,30282.3
+2020,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,31576.7
+2021,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,32454.7
+2022,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,30792.1
+2023,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,27673.8
+2024,FC_OTH_AF_E,Final consumption - agriculture,TOTAL,28250.3
+2010,FC_OTH_CP_E,Final consumption - services,TOTAL,113746.0
+2011,FC_OTH_CP_E,Final consumption - services,TOTAL,118875.9
+2012,FC_OTH_CP_E,Final consumption - services,TOTAL,117512.0
+2013,FC_OTH_CP_E,Final consumption - services,TOTAL,112436.1
+2014,FC_OTH_CP_E,Final consumption - services,TOTAL,103901.7
+2015,FC_OTH_CP_E,Final consumption - services,TOTAL,110624.5
+2016,FC_OTH_CP_E,Final consumption - services,TOTAL,114329.8
+2017,FC_OTH_CP_E,Final consumption - services,TOTAL,117844.1
+2018,FC_OTH_CP_E,Final consumption - services,TOTAL,119641.8
+2019,FC_OTH_CP_E,Final consumption - services,TOTAL,120329.1
+2020,FC_OTH_CP_E,Final consumption - services,TOTAL,111163.6
+2021,FC_OTH_CP_E,Final consumption - services,TOTAL,118455.9
+2022,FC_OTH_CP_E,Final consumption - services,TOTAL,118514.8
+2023,FC_OTH_CP_E,Final consumption - services,TOTAL,120173.2
+2024,FC_OTH_CP_E,Final consumption - services,TOTAL,128881.6
+2010,FC_OTH_E,Final consumption - other sectors,TOTAL,354024.1
+2011,FC_OTH_E,Final consumption - other sectors,TOTAL,340499.2
+2012,FC_OTH_E,Final consumption - other sectors,TOTAL,338259.5
+2013,FC_OTH_E,Final consumption - other sectors,TOTAL,328451.0
+2014,FC_OTH_E,Final consumption - other sectors,TOTAL,318612.4
+2015,FC_OTH_E,Final consumption - other sectors,TOTAL,323380.2
+2016,FC_OTH_E,Final consumption - other sectors,TOTAL,315057.5
+2017,FC_OTH_E,Final consumption - other sectors,TOTAL,320224.6
+2018,FC_OTH_E,Final consumption - other sectors,TOTAL,331447.2
+2019,FC_OTH_E,Final consumption - other sectors,TOTAL,324954.4
+2020,FC_OTH_E,Final consumption - other sectors,TOTAL,318810.3
+2021,FC_OTH_E,Final consumption - other sectors,TOTAL,325146.2
+2022,FC_OTH_E,Final consumption - other sectors,TOTAL,317747.1
+2023,FC_OTH_E,Final consumption - other sectors,TOTAL,312693.0
+2024,FC_OTH_E,Final consumption - other sectors,TOTAL,323467.0
+2010,FC_OTH_HH_E,Final consumption - households,TOTAL,197149.8
+2011,FC_OTH_HH_E,Final consumption - households,TOTAL,181822.2
+2012,FC_OTH_HH_E,Final consumption - households,TOTAL,180619.4
+2013,FC_OTH_HH_E,Final consumption - households,TOTAL,173158.2
+2014,FC_OTH_HH_E,Final consumption - households,TOTAL,171976.4
+2015,FC_OTH_HH_E,Final consumption - households,TOTAL,177588.3
+2016,FC_OTH_HH_E,Final consumption - households,TOTAL,166677.6
+2017,FC_OTH_HH_E,Final consumption - households,TOTAL,167379.2
+2018,FC_OTH_HH_E,Final consumption - households,TOTAL,176529.8
+2019,FC_OTH_HH_E,Final consumption - households,TOTAL,167999.1
+2020,FC_OTH_HH_E,Final consumption - households,TOTAL,169283.5
+2021,FC_OTH_HH_E,Final consumption - households,TOTAL,168794.9
+2022,FC_OTH_HH_E,Final consumption - households,TOTAL,163008.5
+2023,FC_OTH_HH_E,Final consumption - households,TOTAL,158996.2
+2024,FC_OTH_HH_E,Final consumption - households,TOTAL,161424.2
+2010,FC_TRA_E,Final consumption - transport,TOTAL,398437.1
+2011,FC_TRA_E,Final consumption - transport,TOTAL,377692.2
+2012,FC_TRA_E,Final consumption - transport,TOTAL,346552.0
+2013,FC_TRA_E,Final consumption - transport,TOTAL,328005.7
+2014,FC_TRA_E,Final consumption - transport,TOTAL,330607.5
+2015,FC_TRA_E,Final consumption - transport,TOTAL,342380.3
+2016,FC_TRA_E,Final consumption - transport,TOTAL,356249.7
+2017,FC_TRA_E,Final consumption - transport,TOTAL,369247.3
+2018,FC_TRA_E,Final consumption - transport,TOTAL,378133.2
+2019,FC_TRA_E,Final consumption - transport,TOTAL,382802.7
+2020,FC_TRA_E,Final consumption - transport,TOTAL,303066.9
+2021,FC_TRA_E,Final consumption - transport,TOTAL,352971.2
+2022,FC_TRA_E,Final consumption - transport,TOTAL,377714.4
+2023,FC_TRA_E,Final consumption - transport,TOTAL,374517.1
+2024,FC_TRA_E,Final consumption - transport,TOTAL,382279.6
+2010,GAE,Gross available energy,TOTAL,1611184.1
+2011,GAE,Gross available energy,TOTAL,1606227.6
+2012,GAE,Gross available energy,TOTAL,1598772.3
+2013,GAE,Gross available energy,TOTAL,1488239.7
+2014,GAE,Gross available energy,TOTAL,1466307.8
+2015,GAE,Gross available energy,TOTAL,1516567.1
+2016,GAE,Gross available energy,TOTAL,1528592.1
+2017,GAE,Gross available energy,TOTAL,1594933.3
+2018,GAE,Gross available energy,TOTAL,1596356.5
+2019,GAE,Gross available energy,TOTAL,1558601.9
+2020,GAE,Gross available energy,TOTAL,1374290.8
+2021,GAE,Gross available energy,TOTAL,1458559.2
+2022,GAE,Gross available energy,TOTAL,1494475.1
+2023,GAE,Gross available energy,TOTAL,1453950.4
+2024,GAE,Gross available energy,TOTAL,1491402.8
+2010,GIC,Gross available energy net of transformation,TOTAL,1513271.7
+2011,GIC,Gross available energy net of transformation,TOTAL,1506164.6
+2012,GIC,Gross available energy net of transformation,TOTAL,1501094.3
+2013,GIC,Gross available energy net of transformation,TOTAL,1404194.3
+2014,GIC,Gross available energy net of transformation,TOTAL,1375460.5
+2015,GIC,Gross available energy net of transformation,TOTAL,1429474.9
+2016,GIC,Gross available energy net of transformation,TOTAL,1441099.2
+2017,GIC,Gross available energy net of transformation,TOTAL,1517224.2
+2018,GIC,Gross available energy net of transformation,TOTAL,1514914.0
+2019,GIC,Gross available energy net of transformation,TOTAL,1475035.7
+2020,GIC,Gross available energy net of transformation,TOTAL,1300117.8
+2021,GIC,Gross available energy net of transformation,TOTAL,1373389.1
+2022,GIC,Gross available energy net of transformation,TOTAL,1394061.2
+2023,GIC,Gross available energy net of transformation,TOTAL,1356854.3
+2024,GIC,Gross available energy net of transformation,TOTAL,1386062.4

@@ -1,0 +1,26 @@
+{
+ "fuente": "Eurostat API (dissemination statistics 1.0)",
+ "dataset": "nrg_ind_ei (intensidad energética)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ei?format=JSON&lang=EN&geo=ES",
+ "licencia": "© Eurostat (Oficina de Estadística de la UE). Reproducción autorizada citando a Eurostat. Regulations (EC) 1099/2008.",
+ "descargado": "2026-12-07T18:15:35+00:00",
+ "http": 200,
+ "geo": "ES",
+ "unit_original": "KGOE_TEUR / KGOE_TEUR_PPS",
+ "unit_convertida": "sin convertir (kg éq. petróleo / miles EUR de PIB; nominal y PPS)",
+ "campos": [
+  "year",
+  "indicator",
+  "indicator_label",
+  "unit",
+  "value"
+ ],
+ "filas": 120,
+ "bytes": 11156,
+ "dimensiones": {
+  "indicator": "EI_GDP_PPS (intensidad/PIB a PPS), EI_GDP_CLV05/CLV10/CLV15 (intensidad corregida clima, 3 escenarios)",
+  "unit": "KGOE_TEUR (nominal), KGOE_TEUR_PPS (PPS)",
+  "time": "1995-2024 (el dataset empieza en 1995 para estos indicadores)"
+ },
+ "nota": "Para eficiencia estructural (sin clima) usar EI_GDP_CLV15 + KGOE_TEUR. España: 146,3 kgoe/miler EUR (1995) → 99,6 (2024)."
+}

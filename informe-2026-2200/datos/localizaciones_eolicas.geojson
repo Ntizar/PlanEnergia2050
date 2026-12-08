@@ -1,0 +1,215 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "GAL_ON",
+        "nombre": "Galicia (Onshore)",
+        "tipo": "wind",
+        "area_km2": 5000,
+        "red_400kV": "S\u00ed (400 kV A Coru\u00f1a, Vigo, Ourense)",
+        "conflictos": "Zonas protegidas (Costa da Morte), aparcamiento de aves",
+        "potencial_kw": 15000000,
+        "potencial_twh": 72.0,
+        "kwh_per_kw": 4800,
+        "cf": 0.49
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -43.89533905932738,
+              7.524660940672625
+            ],
+            [
+              26.81533905932738,
+              7.524660940672625
+            ],
+            [
+              26.81533905932738,
+              78.23533905932737
+            ],
+            [
+              -43.89533905932738,
+              78.23533905932737
+            ],
+            [
+              -43.89533905932738,
+              7.524660940672625
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CANT_ON",
+        "nombre": "Cant\u00e1brica (Asturias-Cantabria-Pais Vasco)",
+        "tipo": "wind",
+        "area_km2": 4000,
+        "red_400kV": "S\u00ed (400 kV Oviedo, Santander, Bilbao)",
+        "conflictos": "Monta\u00f1a, zonas protegidas (Picos de Europa)",
+        "potencial_kw": 10000000,
+        "potencial_twh": 45.0,
+        "kwh_per_kw": 4500,
+        "cf": 0.46
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -34.622776601683796,
+              11.677223398316205
+            ],
+            [
+              28.622776601683793,
+              11.677223398316205
+            ],
+            [
+              28.622776601683793,
+              74.9227766016838
+            ],
+            [
+              -34.622776601683796,
+              74.9227766016838
+            ],
+            [
+              -34.622776601683796,
+              11.677223398316205
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ARA_ON",
+        "nombre": "Arag\u00f3n (Zaragoza-Huesca)",
+        "tipo": "wind",
+        "area_km2": 6000,
+        "red_400kV": "S\u00ed (400 kV Zaragoza, Huesca)",
+        "conflictos": "Parques e\u00f3licos existentes, terreno monta\u00f1oso",
+        "potencial_kw": 10000000,
+        "potencial_twh": 42.0,
+        "kwh_per_kw": 4200,
+        "cf": 0.43
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -39.529833462074166,
+              2.870166537925833
+            ],
+            [
+              37.92983346207417,
+              2.870166537925833
+            ],
+            [
+              37.92983346207417,
+              80.32983346207416
+            ],
+            [
+              -39.529833462074166,
+              80.32983346207416
+            ],
+            [
+              -39.529833462074166,
+              2.870166537925833
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "GAL_OFF",
+        "nombre": "Galicia (Offshore)",
+        "tipo": "wind",
+        "area_km2": 2000,
+        "red_400kV": "Parcial (necesita submarino)",
+        "conflictos": "Pesca, rutas mar\u00edtimas, profundidad (>50 m)",
+        "potencial_kw": 5000000,
+        "potencial_twh": 32.5,
+        "kwh_per_kw": 6500,
+        "cf": 0.66
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -31.6606797749979,
+              20.519320225002105
+            ],
+            [
+              13.060679774997897,
+              20.519320225002105
+            ],
+            [
+              13.060679774997897,
+              65.2406797749979
+            ],
+            [
+              -31.6606797749979,
+              65.2406797749979
+            ],
+            [
+              -31.6606797749979,
+              20.519320225002105
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CANT_OFF",
+        "nombre": "Cant\u00e1brica (Offshore)",
+        "tipo": "wind",
+        "area_km2": 1000,
+        "red_400kV": "Parcial (necesita submarino)",
+        "conflictos": "Pesca, rutas mar\u00edtimas, profundidad (>100 m)",
+        "potencial_kw": 3000000,
+        "potencial_twh": 18.0,
+        "kwh_per_kw": 6000,
+        "cf": 0.61
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -19.311388300841898,
+              27.4886116991581
+            ],
+            [
+              12.311388300841896,
+              27.4886116991581
+            ],
+            [
+              12.311388300841896,
+              59.111388300841895
+            ],
+            [
+              -19.311388300841898,
+              59.111388300841895
+            ],
+            [
+              -19.311388300841898,
+              27.4886116991581
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "AND_SUR",
+        "nombre": "Andaluc\u00eda Sur (Huelva-Seville-C\u00f3rdoba)",
+        "tipo": "solar",
+        "area_km2": 12000,
+        "red_400kV": "S\u00ed (400 kV Huelva, Sevilla, C\u00f3rdoba)",
+        "conflictos": "Parques e\u00f3licos existentes, zonas protegidas limitadas",
+        "potencial_kw": 20000000,
+        "potencial_twh": 34.0,
+        "ghi": 2150,
+        "especific_yield": 1700,
+        "cf_pv": 0.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -60.74225575051661,
+              -17.39225575051661
+            ],
+            [
+              48.802255750516615,
+              -17.39225575051661
+            ],
+            [
+              48.802255750516615,
+              92.15225575051662
+            ],
+            [
+              -60.74225575051661,
+              92.15225575051662
+            ],
+            [
+              -60.74225575051661,
+              -17.39225575051661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "MUR_VAL",
+        "nombre": "Murcia/Valencia (Murcia-Alicante-Valencia)",
+        "tipo": "solar",
+        "area_km2": 8000,
+        "red_400kV": "S\u00ed (400 kV Murcia, Alicante, Valencia)",
+        "conflictos": "Costa tur\u00edstica, zonas protegidas (playas)",
+        "potencial_kw": 10000000,
+        "potencial_twh": 16.0,
+        "ghi": 1900,
+        "especific_yield": 1600,
+        "cf_pv": 0.18
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -45.3213595499958,
+              -6.721359549995796
+            ],
+            [
+              44.121359549995795,
+              -6.721359549995796
+            ],
+            [
+              44.121359549995795,
+              82.7213595499958
+            ],
+            [
+              -45.3213595499958,
+              82.7213595499958
+            ],
+            [
+              -45.3213595499958,
+              -6.721359549995796
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CLM",
+        "nombre": "Castilla-La Mancha (Ciudad Real-Cuenca-Toledo)",
+        "tipo": "solar",
+        "area_km2": 10000,
+        "red_400kV": "S\u00ed (400 kV Ciudad Real, Toledo)",
+        "conflictos": "Agricultura, parques e\u00f3licos existentes, Alto Cid",
+        "potencial_kw": 15000000,
+        "potencial_twh": 23.25,
+        "ghi": 1800,
+        "especific_yield": 1550,
+        "cf_pv": 0.17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -53.0,
+              -11.0
+            ],
+            [
+              47.0,
+              -11.0
+            ],
+            [
+              47.0,
+              89.0
+            ],
+            [
+              -53.0,
+              89.0
+            ],
+            [
+              -53.0,
+              -11.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EXT",
+        "nombre": "Extremadura (Badajoz-C\u00e1ceres)",
+        "tipo": "solar",
+        "area_km2": 6000,
+        "red_400kV": "Parcial (400 kV Badajoz, M\u00e9rida)",
+        "conflictos": "Dehesa (protegida), agricultura",
+        "potencial_kw": 8000000,
+        "potencial_twh": 12.0,
+        "ghi": 1700,
+        "especific_yield": 1500,
+        "cf_pv": 0.16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -45.22983346207417,
+              0.27016653792583156
+            ],
+            [
+              32.22983346207417,
+              0.27016653792583156
+            ],
+            [
+              32.22983346207417,
+              77.72983346207417
+            ],
+            [
+              -45.22983346207417,
+              77.72983346207417
+            ],
+            [
+              -45.22983346207417,
+              0.27016653792583156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NAV_ARA",
+        "nombre": "Navarra-Arag\u00f3n (Zaragoza-Huesca)",
+        "tipo": "solar",
+        "area_km2": 5000,
+        "red_400kV": "S\u00ed (400 kV Zaragoza, Huesca)",
+        "conflictos": "Terreno monta\u00f1oso, parques e\u00f3licos existentes",
+        "potencial_kw": 5000000,
+        "potencial_twh": 7.25,
+        "ghi": 1650,
+        "especific_yield": 1450,
+        "cf_pv": 0.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -36.155339059327375,
+              6.244660940672624
+            ],
+            [
+              34.55533905932738,
+              6.244660940672624
+            ],
+            [
+              34.55533905932738,
+              76.95533905932737
+            ],
+            [
+              -36.155339059327375,
+              76.95533905932737
+            ],
+            [
+              -36.155339059327375,
+              6.244660940672624
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

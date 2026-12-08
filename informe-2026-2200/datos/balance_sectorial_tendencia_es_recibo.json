@@ -1,0 +1,26 @@
+{
+ "fuente": "Eurostat API (dissemination statistics 1.0)",
+ "dataset": "nrg_bal_c (balance sectorial, tendencia)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_c?format=JSON&lang=EN&geo=ES&unit=GWH&time=2010..2024",
+ "licencia": "© Eurostat (Oficina de Estadística de la UE). Reproducción autorizada citando a Eurostat. Regulations (EC) 1099/2008.",
+ "descargado": "2026-12-07T18:15:35+00:00",
+ "http": 200,
+ "geo": "ES",
+ "unit_original": "GWH",
+ "unit_convertida": "GWh (sin convertir)",
+ "campos": [
+  "year",
+  "flow",
+  "flow_label",
+  "siec",
+  "gwh"
+ ],
+ "filas": 150,
+ "bytes": 9076,
+ "dimensiones": {
+  "flow": "GAE, GIC, FC_E, FC_IND_E, FC_TRA_E, FC_OTH_E, FC_OTH_HH_E, FC_OTH_CP_E, FC_OTH_AF_E, FC_NE",
+  "siec": "TOTAL (todos los combustibles agregados; sin desglose por combustible en esta capa)",
+  "time": "2010-2024"
+ },
+ "nota": "siec=TOTAL. Para desglose por combustible usar nrg_bal_c sin filtro siec (la capa de hogares ya hace esto con nrg_d_hhq). Sanity: FC_E 2023=906.017, FC_E 2024=927.800 GWh."
+}

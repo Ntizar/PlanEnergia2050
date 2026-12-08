@@ -1,0 +1,7 @@
+tecnologia,capex_usd_kw_2024,lcoe_usd_mwh_2024,lcoe_usd_mwh_2025,capacity_factor_2024_pct,fuente
+solar_pv,691,43,44,17,IRENA RPGC 2024 + 2025 exec summary
+eolica_onshore,1041,34,33,34,IRENA RPGC 2024 + 2025 exec summary
+eolica_offshore,2852,79,78,42,IRENA RPGC 2024 + 2025 exec summary
+hidroelectrica,,57,62,,IRENA RPGC 2025 exec summary
+geotermica,,,89,,IRENA RPGC 2025 exec summary
+csp,,,115,,IRENA RPGC 2025 exec summary

@@ -1,0 +1,27 @@
+{
+ "fuente": "Eurostat API (dissemination statistics 1.0)",
+ "dataset": "hogares_enduse_siec",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_d_hhq?format=JSON&geo=ES&unit=TJ",
+ "licencia": "© Eurostat (Oficina de Estadística de la UE). Reproducción autorizada citando a Eurostat. Dataset nrg_d_hhq / nrg_bal_c, Regulations (EC) 1099/2008.",
+ "descargado": "2026-12-07T18:04:21+00:00",
+ "http": 200,
+ "geo": "ES",
+ "unit_original": "TJ",
+ "unit_convertida": "GWh (÷3,6)",
+ "campos": [
+  "year",
+  "end_use",
+  "end_use_label",
+  "siec",
+  "siec_label",
+  "tj",
+  "gwh"
+ ],
+ "filas": 148,
+ "bytes": 19824,
+ "dimensiones": {
+  "end_use": "SH calefacción, WH ACS, CK cocina, LE ilum.+electrodom., SC refrigeración, OE otros, total",
+  "siec": "combustible (gas G3000, petróleo O4000/O4671/O4630, biomasa RA000/R5110, electricidad E7000, bomba de calor RA600, solar térmico RA410, ...)",
+  "time": "2023-2024"
+ }
+}
