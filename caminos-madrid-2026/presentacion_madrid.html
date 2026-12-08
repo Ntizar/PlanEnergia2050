@@ -94,6 +94,7 @@ const map = L.map("mapa", {scrollWheelZoom:false}).setView([40.46,-3.72], 10);
 L.tileLayer("https://www.ign.es/wmts/ign-base?request=GetTile&service=WMTS&version=1.0.0&layer=IGNBaseTodo&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}&format=image/png", {
   attribution:"&copy; IGN (CC-BY 4.0) · Capas: OpenInfraES", maxZoom:18
 }).addTo(map);
+L.control.scale({metric:true, imperial:false, position:"bottomleft"}).addTo(map);
 const overlays = {};
 let count = 0;
 for (const [key, gj] of Object.entries(MAPA)) {
