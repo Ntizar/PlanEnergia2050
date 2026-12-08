@@ -3,7 +3,7 @@
 **Informe de datos para la reunión de Caminos Madrid (9-dic-2026, Colegio de Ingenieros de Caminos).**
 **Legislatura 2027-2031 · enfoque: energía + IA sobre infraestructura real.**
 
-**Recuento: 80 indicadores → 43 verificados (fuente oficial/filtro limpio) + 10 aproximados (registro parcial o filtro espacial) + 27 huecos declarados (fuente identificada, sin extraer).**
+**Recuento: 82 indicadores → 45 verificados (fuente oficial/filtro limpio) + 11 aproximados (registro parcial o filtro espacial) + 26 huecos declarados (fuente identificada, sin extraer).**
 
 > Regla: **ninguna cifra inventada.** Los huecos se declaran con su fuente exacta para su posterior cobertura. Fiabilidad antes que espectáculo.
 
@@ -49,9 +49,11 @@
 | PIB pc 2000 (serie) | 21.200 €/hab | 2000 | Eurostat | ✅ V | Serie nominal Eurostat (nama_10r_2gdp), a precios corrientes — ×2,1 en 24 años |
 | Paro registrado | 287.334 personas | 2026-10 | SEPE (OpenInfraES) | ✅ V |  |
 | Paro joven (<25) | 11.886 personas | 2026-10 | SEPE (OpenInfraES) | ✅ V |  |
-| Tasa de actividad / empleo (EPA) | — (hueco) | — | INE EPA | 🔴 GAP | Falta tabla EPA por CCAA |
-| Empleo por sectores | — (hueco) | — | INE EPA | 🔴 GAP | Falta |
-| Salario medio | — (hueco) | — | INE | 🔴 GAP | Falta |
+| Ocupados totales Madrid | 3.984.900 personas | 2024 | Eurostat nama_10r_3empers (ES30) | ✅ V | 3984.9 miles de ocupados; EMP (Employed persons) |
+| Estructura empleo por sectores | — (hueco) | 2024 | Eurostat nama_10r_3empers (ES30) | ✅ V | G-J:1350k / O-U:1190k / K-N:941k / F:251k / B-E:246k / A:8k · ~87% servicios · suma=3985k=total ✓ |
+| Tasa de empleo Madrid (ocupados/pob 15+) | 64,60 % | 2024 | Eurostat ocupados + población 15+ (demo_r_pjanaggr3) | 🟡 A | Calculada: 3,984,900 ocupados / 6,169,910 pob 15+ = 64.6%. Aprox (pob 15+≈16+); tasa EPA oficial requeriría INE EPA vigente |
+| Tasa de actividad / paro (EPA) | — (hueco) | — | INE EPA (wstempus caducada 2013) / Eurostat sin paro regional | 🔴 GAP | Hueco: INE wstempus EPA caduca (2005-2013); Eurostat nama_10r_3empers solo trae ocupados (EMP/SAL/SELF), sin parados ni fuerza de trabajo. Requiere INE EPA vigente (portal jaxiT3) o Eurostat lfs regional |
+| Salario medio Madrid | — (hueco) | — | Eurostat Structure of earnings / INE | 🔴 GAP | Hueco: Eurostat ses_em_nace2/earnings_se_a no devuelven ES30; cobertura regional incierta. Requiere INE salarial vigente o Structure of earnings con cobertura regional |
 
 ## 4. Agua
 

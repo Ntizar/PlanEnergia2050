@@ -1,24 +1,26 @@
-# Comunidad de Madrid — Datos de partida (Caminos Madrid 2027-2031)
+# Comunidad de Madrid — Datos de partida + Plan de KPIs
 
-Informe de datos para la reunión del **9-dic-2026** (Colegio de Ingenieros de Caminos, Sala Sagasta) sobre el informe *"Caminos Madrid para la legislatura 2027-2031"*. Enfoque: **energía + IA sobre infraestructura real**.
+Informe para la reunión **Caminos Madrid · 9-dic-2026 · Colegio de Ingenieros de Caminos** (Sala Sagasta, 16:00-17:30). Enfoque: energía + IA sobre infraestructura real.
 
-> **Subcarpeta aislada.** No alimenta `datos/cifras_canonicas.json` ni la auditoría de coherencia del repo (eso es de otro trabajo). Esto es un entregable independiente para una reunión concreta.
-
-## Contenido
-- `datos_madrid.pdf` — informe para la reunión (80 indicadores por categorías).
-- `datos_madrid.md` — versión markdown editable.
-- `datos_madrid.csv` — CSV plano filtrable (categoría, indicador, valor, año, fuente, fiabilidad).
+## Archivos
+- **`datos_madrid.pdf`** — informe visual (tablas por categoría).
+- **`datos_madrid.md`** — fuente de verdad (markdown).
+- **`datos_madrid.csv`** — datos crudos (82 indicadores).
+- **`plan_kpis_madrid.md`** — **plan de KPIs 2027-2031** (línea base → objetivo → palanca → fuente), solicitado por David.
 
 ## Recuento
-- **80 indicadores**: 45 verificados (fuente oficial / filtro limpio) + 9 aproximados (registro parcial o filtro espacial) + 26 huecos declarados (fuente identificada, sin extraer).
-- **Regla: ninguna cifra inventada.** Los huecos se declaran con su fuente exacta.
+**82 indicadores → 45 verificados + 11 aproximados + 26 huecos declarados = 56 datos reales.** Los huecos llevan fuente exacta y vía de cierre.
 
-## Categorías
-1. Población y demografía · 2. Vivienda · 3. Empleo y economía · 4. Agua · 5. Energía · 6. CO₂ y clima · 7. Transporte y movilidad · 8. Digital y data centers · 9. Equipamientos e infraestructuras.
+## Empleo (añadido esta ronda)
+- **Ocupados totales:** 3,98 M (Eurostat nama_10r_3empers 2024).
+- **Empleo por sectores:** ~87 % servicios (G-J 1.350k · O-U 1.190k · K-N 941k · F 251k · B-E 246k · A 7,5k) — suma exacta al total ✓.
+- **Tasa de empleo:** 64,6 % (calculada: ocupados/población 15+; aprox).
+- **Tasa de actividad/paro y salario medio:** huecos (INE EPA wstempus caducada 2013; Eurostat sin paro/salario regional).
 
-## Fuentes
-- **OpenInfraES** (capas GeoJSON verificadas): INE padrón, MITMA IMD, MITECO/AEMET, SEPE, DGT, Metro/nap, AENA, Open-Meteo.
-- **Eurostat** (API JSON-stat 2.0): `nama_10r_2gdp` (PIB NUTS2 ES30), `demo_r_pjanaggr3` (población por edad).
-- **Pendiente de extraer** (huecos): INE EPA/censo/vivienda, Canal de Isabel II, REE/ESIOS, inventario GGEI Madrid, AENA open data, informes data centers.
+## Correcciones aplicadas (auditoría @virgo)
+Cercanías 90→GAP · Residencias 54 V→A · Recarga VE reetiquetada (subtotal DGT) · Plantas 426 MW con qualifier (registro parcial) · PIB pc nominal · Tráfico 2021 (último IMD) · Metro simplificado (12 líneas) · Espacios protegidos→A · Aire/temperatura = foto instantánea.
 
-*Generado el 08-dic-2026 por Tauro (agente de David).*
+## Ángulo estratégico
+No vendas «IA» — vende que **la red eléctrica, los centros de datos y el agua son la nueva infraestructura crítica de Madrid** y necesitan el mismo rigor que un puente. La carga de IA se multiplica ×7 hasta 2030 (España: 350-385 MW → 2,4-3 GW; Madrid hub) = electricidad = red + renovable + almacenamiento. (Contexto España, no cifra Madrid.)
+
+*Generado el 08-dic-2026 por Tauro. Datos Eurostat/INE verificados; huecos declarados con fuente exacta.*

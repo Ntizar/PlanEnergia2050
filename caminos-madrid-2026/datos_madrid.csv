@@ -25,9 +25,6 @@ categoria,indicador,valor,unidad,anio,fuente,fiabilidad,nota
 3. Empleo y economía,PIB pc 2000 (serie),21200,€/hab,2000,Eurostat,V,"Serie nominal Eurostat (nama_10r_2gdp), a precios corrientes — ×2,1 en 24 años"
 3. Empleo y economía,Paro registrado,287334,personas,2026-10,SEPE (OpenInfraES),V,
 3. Empleo y economía,Paro joven (<25),11886,personas,2026-10,SEPE (OpenInfraES),V,
-3. Empleo y economía,Tasa de actividad / empleo (EPA),,%,,INE EPA,GAP,Falta tabla EPA por CCAA
-3. Empleo y economía,Empleo por sectores,,,,INE EPA,GAP,Falta
-3. Empleo y economía,Salario medio,,€,,INE,GAP,Falta
 4. Agua,Cuencas hidrográficas,Tajo (principal) + Duero (norte),,2025,MITECO demarcaciones (OpenInfraES),V,
 4. Agua,Masas de agua subterránea,45,masas,2021,MITECO (OpenInfraES),A,"34 buen estado, 11 malo — filtro box/demarcación Tajo"
 4. Agua,Puntos de vertido,108,puntos,2025,MITECO vertidos (OpenInfraES),V,provincia Madrid
@@ -79,3 +76,8 @@ categoria,indicador,valor,unidad,anio,fuente,fiabilidad,nota
 9. Equipamientos e infraestructuras,Residencias (mayores),54,residencias,2025,OpenInfraES,A,Subconteo registro parcial OpenInfraES; CAM tiene cientos de convenios (verificar Servicios Sociales)
 9. Equipamientos e infraestructuras,Espacios protegidos,2,espacios,2025,OpenInfraES,A,Subconteo probable (Guadarrama + parques regionales); verificar categoría MITECO/CAM
 9. Equipamientos e infraestructuras,Aeropuerto Barajas,"MAD / LEMD, 609 m, internacional",,2025,AENA/OurAirports (OpenInfraES),V,
+3. Empleo y economía,Ocupados totales Madrid,3984900,personas,2024,Eurostat nama_10r_3empers (ES30),V,3984.9 miles de ocupados; EMP (Employed persons)
+3. Empleo y economía,Estructura empleo por sectores,,,2024,Eurostat nama_10r_3empers (ES30),V,G-J:1350k | O-U:1190k | K-N:941k | F:251k | B-E:246k | A:8k · ~87% servicios · suma=3985k=total ✓
+3. Empleo y economía,Tasa de empleo Madrid (ocupados/pob 15+),64.6,%,2024,Eurostat ocupados + población 15+ (demo_r_pjanaggr3),A,"Calculada: 3,984,900 ocupados / 6,169,910 pob 15+ = 64.6%. Aprox (pob 15+≈16+); tasa EPA oficial requeriría INE EPA vigente"
+3. Empleo y economía,Tasa de actividad / paro (EPA),,,,INE EPA (wstempus caducada 2013) / Eurostat sin paro regional,GAP,"Hueco: INE wstempus EPA caduca (2005-2013); Eurostat nama_10r_3empers solo trae ocupados (EMP/SAL/SELF), sin parados ni fuerza de trabajo. Requiere INE EPA vigente (portal jaxiT3) o Eurostat lfs regional"
+3. Empleo y economía,Salario medio Madrid,,,,Eurostat Structure of earnings / INE,GAP,Hueco: Eurostat ses_em_nace2/earnings_se_a no devuelven ES30; cobertura regional incierta. Requiere INE salarial vigente o Structure of earnings con cobertura regional

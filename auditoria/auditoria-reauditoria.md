@@ -1,6 +1,6 @@
 # Reauditoría W20 — Corpus Plan Renovable 2035 / Alternativo 2050 (PDFs servidos)
 
-**Fecha:** 2026-12-08 11:21 UTC · **W20 (Leo)** · **Fuentes: PDFs servidos (túnel 8090) + repo**
+**Fecha:** 2026-12-08 13:24 UTC · **W20 (Leo)** · **Fuentes: PDFs servidos (túnel 8090) + repo**
 
 ## VEREDICTO: COHERENTE
 
