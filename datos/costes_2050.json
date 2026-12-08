@@ -1,0 +1,182 @@
+{
+  "candidatas": [
+    {
+      "nombre": "A · Mar y aldea (recomendada)",
+      "desc": "×2,2 ren (286 eólica+242 FV) + bombeo 2.500 GWh (marino 35%+cerrado 65%) + baterías 600 GWh distribuidas + desalación 14 TWh. LOLE 0 h.",
+      "wind_total_gw": 286,
+      "solar_total_gw": 242,
+      "ren_nuevas_gw": 469.5,
+      "pump_gwh": 2500,
+      "pump_potencia_gw": 166.7,
+      "batt_gwh": 600,
+      "h2_gwh": 0,
+      "nuclear_gw": 0,
+      "capex_lo_g": 646.3,
+      "capex_hi_g": 924.1,
+      "capex_mid_g": 785.2,
+      "capex_anual_g": 61.72,
+      "opex_g": 18.46,
+      "combustible_g": 0,
+      "total_anual_g": 80.19,
+      "lcoe_sistema_eur_mwh": 167.1,
+      "crf_batt_12a": 0.1193,
+      "crf_pump_40a": 0.0665
+    },
+    {
+      "nombre": "B · H₂ sin megaobra",
+      "desc": "×2,2 ren + bombeo 1.000 GWh + baterías 400 GWh + H₂ 4.000 GWh (electrólisis 40 GW). LOLE 0 h. Menos obra civil, más riesgo tecnológico.",
+      "wind_total_gw": 286,
+      "solar_total_gw": 242,
+      "ren_nuevas_gw": 469.5,
+      "pump_gwh": 1000,
+      "pump_potencia_gw": 66.7,
+      "batt_gwh": 400,
+      "h2_gwh": 4000,
+      "nuclear_gw": 0,
+      "capex_lo_g": 646.7,
+      "capex_hi_g": 1039.0,
+      "capex_mid_g": 842.9,
+      "capex_anual_g": 69.06,
+      "opex_g": 13.68,
+      "combustible_g": 0,
+      "total_anual_g": 82.74,
+      "lcoe_sistema_eur_mwh": 172.4,
+      "crf_batt_12a": 0.1193,
+      "crf_pump_40a": 0.0665
+    },
+    {
+      "nombre": "C · ×2,5 mínimo almacén",
+      "desc": "×2,5 ren (325+275 GW) + bombeo 2.000 GWh + baterías 400 GWh + desalación. LOLE 0 h. Más renovables, más vertido, más suelo.",
+      "wind_total_gw": 325,
+      "solar_total_gw": 275,
+      "ren_nuevas_gw": 541.5,
+      "pump_gwh": 2000,
+      "pump_potencia_gw": 133.3,
+      "batt_gwh": 400,
+      "h2_gwh": 0,
+      "nuclear_gw": 0,
+      "capex_lo_g": 631.0,
+      "capex_hi_g": 887.4,
+      "capex_mid_g": 759.2,
+      "capex_anual_g": 59.08,
+      "opex_g": 18.2,
+      "combustible_g": 0,
+      "total_anual_g": 77.28,
+      "lcoe_sistema_eur_mwh": 161.0,
+      "crf_batt_12a": 0.1193,
+      "crf_pump_40a": 0.0665
+    }
+  ],
+  "comparacion": [
+    {
+      "nombre": "Ruta nuclear 25 GW (comparativa, David la excluye)",
+      "desc": "25 GW nuclear nueva + ×1,0 ren + H₂ 2.500 GWh. LOLE 21 h en 480 TWh → NO cumple el estándar sin más nuclear.",
+      "wind_total_gw": 130,
+      "solar_total_gw": 110,
+      "ren_nuevas_gw": 181.5,
+      "pump_gwh": 150,
+      "pump_potencia_gw": 10.0,
+      "batt_gwh": 180,
+      "h2_gwh": 2500,
+      "nuclear_gw": 25,
+      "capex_lo_g": 432.9,
+      "capex_hi_g": 703.2,
+      "capex_mid_g": 568.0,
+      "capex_anual_g": 44.3,
+      "opex_g": 5.31,
+      "combustible_g": 1.68,
+      "total_anual_g": 51.29,
+      "lcoe_sistema_eur_mwh": 106.9,
+      "crf_batt_12a": 0.1193,
+      "crf_pump_40a": 0.0665
+    },
+    {
+      "nombre": "Ruta ritmo IEA 7 GW/año (gobernamental)",
+      "desc": "×1,12 ren (146+123 GW) + almacén PNIEC ampliado. LOLE 1.255 h → NO cumple. Coste déficit 644 G€/año.",
+      "wind_total_gw": 146,
+      "solar_total_gw": 123,
+      "ren_nuevas_gw": 210.5,
+      "pump_gwh": 150,
+      "pump_potencia_gw": 10.0,
+      "batt_gwh": 225,
+      "h2_gwh": 0,
+      "nuclear_gw": 0,
+      "capex_lo_g": 218.3,
+      "capex_hi_g": 295.7,
+      "capex_mid_g": 257.0,
+      "capex_anual_g": 21.08,
+      "opex_g": 5.87,
+      "combustible_g": 0,
+      "total_anual_g": 26.95,
+      "lcoe_sistema_eur_mwh": 56.1,
+      "crf_batt_12a": 0.1193,
+      "crf_pump_40a": 0.0665
+    }
+  ],
+  "cronograma": [
+    {
+      "f": 0.3,
+      "anio_aprox": 2033.2,
+      "worst_lole": 3075.0,
+      "cumple": false
+    },
+    {
+      "f": 0.4,
+      "anio_aprox": 2035.6,
+      "worst_lole": 1529.0,
+      "cumple": false
+    },
+    {
+      "f": 0.5,
+      "anio_aprox": 2038.0,
+      "worst_lole": 774.0,
+      "cumple": false
+    },
+    {
+      "f": 0.6,
+      "anio_aprox": 2040.4,
+      "worst_lole": 446.0,
+      "cumple": false
+    },
+    {
+      "f": 0.7,
+      "anio_aprox": 2042.8,
+      "worst_lole": 188.0,
+      "cumple": false
+    },
+    {
+      "f": 0.8,
+      "anio_aprox": 2045.2,
+      "worst_lole": 50.0,
+      "cumple": false
+    },
+    {
+      "f": 0.9,
+      "anio_aprox": 2047.6,
+      "worst_lole": 19.0,
+      "cumple": false
+    },
+    {
+      "f": 1.0,
+      "anio_aprox": 2050.0,
+      "worst_lole": 0.0,
+      "cumple": true
+    }
+  ],
+  "hoy_gw": {
+    "wind_gw": 31.3,
+    "solar_gw": 27.2,
+    "hydro_gw": 16.8,
+    "nuclear_gw": 7.1,
+    "pump_gw": 3.4,
+    "ccgt_gw": 24.6
+  },
+  "metodo": {
+    "WACC": 0.06,
+    "VOLL": 22879.0,
+    "demand_twh": 480,
+    "perimetro": "sistema completo (ren+firmeza+almacén+desal+red)",
+    "reposicion_batt": "CRF(12 años)",
+    "fuentes": "plan 2035 + IRENA/BNEF/IDAE/Enagás"
+  }
+}

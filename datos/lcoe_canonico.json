@@ -1,0 +1,72 @@
+{
+  "metodo": {
+    "nombre": "LCOE CRF por tecnología",
+    "formula": "LCOE = [Σ CAPEX_i × CRF(6%, vida_i) + OPEX + combustible] / E_anual",
+    "wacc": "6%",
+    "e_anual_twh": 480,
+    "vidas_anos": {
+      "eolica": 25,
+      "solar": 30,
+      "bomb_marino": 80,
+      "bomb_cerrado": 60,
+      "bateria": 12,
+      "h2_elec": 15,
+      "h2_store": 40,
+      "h2_turb": 30,
+      "red": 40,
+      "desal": 30,
+      "nuclear": 40
+    },
+    "reposiciones": "implícitas en CRF por vida útil"
+  },
+  "rutas": {
+    "distribuido_zonal_f40_s15g0": {
+      "capex_total_g": 1117.0,
+      "capex_anualizado_g_año": 83.94,
+      "opex_g_año": 26.45,
+      "combustible_g_año": 0.0,
+      "total_anual_g_año": 110.39,
+      "lcoe_eur_mwh": 230.0,
+      "lole_h": 0,
+      "ambito": "peninsula (islas pendientes)"
+    },
+    "agregada_candidata_a": {
+      "capex_total_g": 782.6,
+      "capex_anualizado_g_año": 59.17,
+      "opex_g_año": 18.5,
+      "combustible_g_año": 0.0,
+      "total_anual_g_año": 77.67,
+      "lcoe_eur_mwh": 161.8,
+      "lole_h": 0,
+      "ambito": "nacional"
+    },
+    "nuclear_25gw": {
+      "capex_total_g": 568.0,
+      "capex_anualizado_g_año": 39.87,
+      "opex_g_año": 5.3,
+      "combustible_g_año": 1.7,
+      "total_anual_g_año": 46.87,
+      "lcoe_eur_mwh": 97.7,
+      "lole_h": 21,
+      "coste_real_c_deficit_eur_mwh": 118.7,
+      "ambito": "nacional"
+    },
+    "iea_7gw_año": {
+      "capex_total_g": 257.0,
+      "capex_anualizado_g_año": 18.67,
+      "opex_g_año": 5.9,
+      "combustible_g_año": 0.0,
+      "total_anual_g_año": 24.57,
+      "lcoe_eur_mwh": 51.2,
+      "lole_h": 1398,
+      "coste_real_c_deficit_eur_mwh": 1384.2,
+      "ambito": "nacional"
+    },
+    "no_hacer_nada": {
+      "lcoe_eur_mwh": null,
+      "coste_deficit_g_año": 640,
+      "lole_h": null,
+      "ambito": "nacional"
+    }
+  }
+}

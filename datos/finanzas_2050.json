@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "configuracion": "f40_s15g0 (peninsular, 10/10 a 0 h en 5 años)",
+    "wacc": "6%",
+    "islas": "PENDIENTE — Canarias y Baleares se redimensionarán con ERA5 real + demanda medida + H2 local"
+  },
+  "capex_componente": {
+    "Eólica nueva (254,7 GW)": 226.7,
+    "FV nueva (214,8 GW)": 160.2,
+    "Bombeo marino (87,5 GW/1.313 GWh)": 218.8,
+    "Bombeo cerrado (162,5 GW/2.437 GWh)": 243.8,
+    "Baterías (900 GWh/225 GW)": 137.7,
+    "H2 electrolizador (40 GW)": 24.0,
+    "H2 almacen (400 GWh)": 30.0,
+    "H2 turbina (40 GW)": 40.0,
+    "Red base REE + refuerzo dist.": 24,
+    "Red aérea refuerzo (2.000 km)": 1.1,
+    "Red subterránea (800 km)": 1.4,
+    "Subestaciones (20 pos. 400 kV)": 0.0,
+    "Desalación (4,7 Mm3/día)": 9.3
+  },
+  "total_capex_g": 1117.1,
+  "opex_anual": {
+    "Eólica O&M": 7.15,
+    "FV O&M": 2.9,
+    "Bombeo O&M (250 GW)": 11.25,
+    "Baterías O&M (900 GWh)": 2.75,
+    "H2 O&M (elec+turb)": 1.0,
+    "H2 almacen O&M": 0.4,
+    "Red peajes (base+refuerzo)": 0.4,
+    "Desalación OPEX": 0.6
+  },
+  "total_opex_g_año": 26.45,
+  "reposiciones": {
+    "hasta_2050_g": 299.4
+  },
+  "perfil_caja": {
+    "2026": {
+      "capex": 30.0,
+      "opex": 0.74,
+      "acum": 30.0
+    },
+    "2027": {
+      "capex": 32.4,
+      "opex": 1.56,
+      "acum": 62.3
+    },
+    "2028": {
+      "capex": 34.8,
+      "opex": 2.44,
+      "acum": 97.1
+    },
+    "2029": {
+      "capex": 37.2,
+      "opex": 3.4,
+      "acum": 134.2
+    },
+    "2030": {
+      "capex": 39.6,
+      "opex": 4.42,
+      "acum": 173.8
+    },
+    "2031": {
+      "capex": 39.0,
+      "opex": 5.33,
+      "acum": 212.8
+    },
+    "2032": {
+      "capex": 41.0,
+      "opex": 6.28,
+      "acum": 253.7
+    },
+    "2033": {
+      "capex": 43.0,
+      "opex": 7.28,
+      "acum": 296.8
+    },
+    "2034": {
+      "capex": 45.0,
+      "opex": 8.32,
+      "acum": 341.8
+    },
+    "2035": {
+      "capex": 50.6,
+      "opex": 9.47,
+      "acum": 392.4
+    },
+    "2036": {
+      "capex": 52.9,
+      "opex": 10.66,
+      "acum": 445.3
+    },
+    "2037": {
+      "capex": 55.3,
+      "opex": 11.91,
+      "acum": 500.6
+    },
+    "2038": {
+      "capex": 63.1,
+      "opex": 13.21,
+      "acum": 563.7
+    },
+    "2039": {
+      "capex": 66.0,
+      "opex": 14.56,
+      "acum": 629.7
+    },
+    "2040": {
+      "capex": 68.8,
+      "opex": 15.96,
+      "acum": 698.5
+    },
+    "2041": {
+      "capex": 58.3,
+      "opex": 17.14,
+      "acum": 756.8
+    },
+    "2042": {
+      "capex": 60.7,
+      "opex": 18.37,
+      "acum": 817.5
+    },
+    "2043": {
+      "capex": 63.0,
+      "opex": 19.64,
+      "acum": 880.5
+    },
+    "2044": {
+      "capex": 65.3,
+      "opex": 20.94,
+      "acum": 945.8
+    },
+    "2045": {
+      "capex": 67.7,
+      "opex": 22.29,
+      "acum": 1013.5
+    },
+    "2046": {
+      "capex": 36.5,
+      "opex": 22.87,
+      "acum": 1050.0
+    },
+    "2047": {
+      "capex": 37.8,
+      "opex": 23.46,
+      "acum": 1087.8
+    },
+    "2048": {
+      "capex": 39.2,
+      "opex": 24.07,
+      "acum": 1127.0
+    },
+    "2049": {
+      "capex": 40.6,
+      "opex": 24.69,
+      "acum": 1167.6
+    },
+    "2050": {
+      "capex": 48.3,
+      "opex": 25.34,
+      "acum": 1215.9
+    },
+    "2051": {
+      "capex": 19.3,
+      "opex": 25.34,
+      "acum": 1235.2
+    },
+    "2052": {
+      "capex": 20.5,
+      "opex": 25.34,
+      "acum": 1255.7
+    },
+    "2053": {
+      "capex": 8.2,
+      "opex": 25.34,
+      "acum": 1263.9
+    },
+    "2054": {
+      "capex": 8.8,
+      "opex": 25.34,
+      "acum": 1272.7
+    },
+    "2055": {
+      "capex": 9.4,
+      "opex": 25.34,
+      "acum": 1282.2
+    },
+    "2056": {
+      "capex": 10.0,
+      "opex": 25.34,
+      "acum": 1292.2
+    },
+    "2057": {
+      "capex": 10.6,
+      "opex": 25.34,
+      "acum": 1302.8
+    },
+    "2058": {
+      "capex": 11.2,
+      "opex": 25.34,
+      "acum": 1314.1
+    },
+    "2059": {
+      "capex": 11.8,
+      "opex": 25.34,
+      "acum": 1325.9
+    },
+    "2060": {
+      "capex": 12.5,
+      "opex": 25.34,
+      "acum": 1338.4
+    }
+  },
+  "coste_propiedad": {
+    "capex_instalacion": 1215.9,
+    "capex_reposiciones": 122.5,
+    "opex_2026_2060": 587.7,
+    "total": 1926.1
+  },
+  "lcoe_eur_mwh": 112.4,
+  "factura": {
+    "total_c_kwh": 16.05,
+    "energia": 11.24,
+    "red": 2.02,
+    "impuestos": 2.79
+  }
+}

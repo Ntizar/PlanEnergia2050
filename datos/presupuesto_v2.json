@@ -1,0 +1,24 @@
+{
+  "rows": [
+    ["Eólica terrestre nueva", "53 GW", 50.9, 64.1, "IRENA 2024 TIC 960-1.210 €/kW (media 1.041 USD/kW × 1,08 USD/EUR)"],
+    ["Repowering eólico", "43 GW", 23.6, 32.2, "estimación s/TIC IRENA"],
+    ["Solar FV utility", "67 GW", 42.9, 57.0, "IRENA 2024 TIC 640-850 €/kW (media 691 USD/kW × 1,08 USD/EUR)"],
+    ["Baterías BESS", "180 GWh", 23.2, 31.9, "BNEF 2025 ~140 USD/kWh / IRENA 2024 192 USD/kWh; 129-177 €/kWh"],
+    ["Bombeo (potencia)", "12 GW", 4.4, 13.2, "BORALMAC2 real ~365 k€/MW / IDAE greenfield 1.100 k€/MW"],
+    ["Bombeo (energía)", "150 GWh", 5.4, 22.5, "BORALMAC2 real ~36 k€/MWh / IDAE 150 k€/MWh"],
+    ["CSP c/almacén", "2,7 GW", 9.2, 9.2, "IRENA 2024 TIC 3.400 €/kW (3.677 USD/kW × 1,08)"],
+    ["Electrolizadores H₂", "25 GW", 40.0, 40.0, "Enagás 2025: 1.600 €/kW (España) × 25 GW = 40 G€"]
+  ],
+  "subtotal": [199.6, 270.1],
+  "h2s": [25, 125],
+  "h2t": [27, 54],
+  "red": [3.0, 5.2],
+  "total": [254.6, 454.3],
+  "nota": "Configuración recomendada: firmeza completa (electrolizadores 25 GW, almacén 2.500 GWh, turbinas 45 GW, red 3.0-5.2 G€). Total 255-454 G€ coherente con §6 del informe.",
+  "configuracion": {
+    "electrolizador_gw": 25,
+    "h2_gwh": 2500,
+    "turbina_gw": 45,
+    "red_gne": [3.0, 5.2]
+  }
+}

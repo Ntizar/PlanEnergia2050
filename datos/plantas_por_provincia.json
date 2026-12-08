@@ -1,0 +1,1084 @@
+{
+ "A Coruña": {
+  "cogeneration": {
+   "mw": 527.4,
+   "plantas": 44
+  },
+  "wind": {
+   "mw": 1306.2,
+   "plantas": 64
+  },
+  "hydro": {
+   "mw": 288.0,
+   "plantas": 35
+  },
+  "ccgt": {
+   "mw": 1247.0,
+   "plantas": 2
+  },
+  "other": {
+   "mw": 39.6,
+   "plantas": 1
+  }
+ },
+ "A Coru��a": {
+  "wind": {
+   "mw": 24.4,
+   "plantas": 1
+  }
+ },
+ "Albacete": {
+  "wind": {
+   "mw": 2193.1,
+   "plantas": 71
+  },
+  "cogeneration": {
+   "mw": 39.9,
+   "plantas": 11
+  },
+  "solar_pv": {
+   "mw": 874.0,
+   "plantas": 115
+  },
+  "hydro": {
+   "mw": 83.0,
+   "plantas": 25
+  },
+  "other": {
+   "mw": 50.0,
+   "plantas": 1
+  }
+ },
+ "Alicante": {
+  "cogeneration": {
+   "mw": 56.3,
+   "plantas": 18
+  },
+  "solar_pv": {
+   "mw": 148.1,
+   "plantas": 49
+  },
+  "hydro": {
+   "mw": 2.6,
+   "plantas": 3
+  },
+  "solar_thermal": {
+   "mw": 49.9,
+   "plantas": 1
+  }
+ },
+ "Almerí­a": {
+  "wind": {
+   "mw": 510.8,
+   "plantas": 18
+  },
+  "solar_pv": {
+   "mw": 372.2,
+   "plantas": 43
+  },
+  "cogeneration": {
+   "mw": 33.7,
+   "plantas": 4
+  },
+  "hydro": {
+   "mw": 8.3,
+   "plantas": 3
+  }
+ },
+ "Álava": {
+  "solar_pv": {
+   "mw": 34.0,
+   "plantas": 8
+  },
+  "cogeneration": {
+   "mw": 87.2,
+   "plantas": 10
+  },
+  "hydro": {
+   "mw": 46.1,
+   "plantas": 17
+  },
+  "wind": {
+   "mw": 109.4,
+   "plantas": 6
+  }
+ },
+ "Asturias": {
+  "wind": {
+   "mw": 702.1,
+   "plantas": 24
+  },
+  "cogeneration": {
+   "mw": 203.5,
+   "plantas": 23
+  },
+  "hydro": {
+   "mw": 805.7,
+   "plantas": 41
+  },
+  "coal": {
+   "mw": 1249.9,
+   "plantas": 2
+  },
+  "ccgt": {
+   "mw": 854.2,
+   "plantas": 2
+  }
+ },
+ "Ávila": {
+  "solar_pv": {
+   "mw": 55.3,
+   "plantas": 33
+  },
+  "hydro": {
+   "mw": 109.5,
+   "plantas": 16
+  },
+  "cogeneration": {
+   "mw": 0.5,
+   "plantas": 1
+  },
+  "wind": {
+   "mw": 274.9,
+   "plantas": 12
+  }
+ },
+ "Badajoz": {
+  "solar_pv": {
+   "mw": 3404.5,
+   "plantas": 134
+  },
+  "cogeneration": {
+   "mw": 40.0,
+   "plantas": 8
+  },
+  "solar_thermal": {
+   "mw": 599.1,
+   "plantas": 12
+  },
+  "hydro": {
+   "mw": 182.3,
+   "plantas": 7
+  }
+ },
+ "Islas Baleares": {
+  "solar_pv": {
+   "mw": 120.8,
+   "plantas": 45
+  },
+  "fuel_gas": {
+   "mw": 1806.6,
+   "plantas": 6
+  },
+  "cogeneration": {
+   "mw": 88.5,
+   "plantas": 9
+  },
+  "wind": {
+   "mw": 3.6,
+   "plantas": 2
+  }
+ },
+ "Barcelona": {
+  "cogeneration": {
+   "mw": 367.8,
+   "plantas": 70
+  },
+  "solar_pv": {
+   "mw": 83.7,
+   "plantas": 64
+  },
+  "hydro": {
+   "mw": 116.8,
+   "plantas": 115
+  },
+  "ccgt": {
+   "mw": 2537.1,
+   "plantas": 2
+  },
+  "wind": {
+   "mw": 129.9,
+   "plantas": 6
+  }
+ },
+ "Bizkaia": {
+  "cogeneration": {
+   "mw": 309.3,
+   "plantas": 24
+  },
+  "hydro": {
+   "mw": 98.8,
+   "plantas": 27
+  },
+  "ccgt": {
+   "mw": 1968.1,
+   "plantas": 3
+  },
+  "wind": {
+   "mw": 44.0,
+   "plantas": 4
+  }
+ },
+ "Burgos": {
+  "wind": {
+   "mw": 2298.9,
+   "plantas": 71
+  },
+  "cogeneration": {
+   "mw": 208.0,
+   "plantas": 20
+  },
+  "hydro": {
+   "mw": 46.9,
+   "plantas": 35
+  },
+  "solar_pv": {
+   "mw": 22.5,
+   "plantas": 14
+  }
+ },
+ "Cáceres": {
+  "solar_pv": {
+   "mw": 2813.7,
+   "plantas": 97
+  },
+  "hydro": {
+   "mw": 2095.1,
+   "plantas": 19
+  },
+  "nuclear": {
+   "mw": 2017.1,
+   "plantas": 1
+  },
+  "solar_thermal": {
+   "mw": 249.9,
+   "plantas": 5
+  },
+  "cogeneration": {
+   "mw": 15.0,
+   "plantas": 1
+  },
+  "wind": {
+   "mw": 88.9,
+   "plantas": 2
+  }
+ },
+ "Cádiz": {
+  "wind": {
+   "mw": 1418.5,
+   "plantas": 63
+  },
+  "solar_pv": {
+   "mw": 1276.3,
+   "plantas": 40
+  },
+  "hydro": {
+   "mw": 5.3,
+   "plantas": 1
+  },
+  "ccgt": {
+   "mw": 3978.3,
+   "plantas": 4
+  },
+  "cogeneration": {
+   "mw": 190.0,
+   "plantas": 9
+  },
+  "coal": {
+   "mw": 570.0,
+   "plantas": 1
+  },
+  "solar_thermal": {
+   "mw": 100.0,
+   "plantas": 2
+  }
+ },
+ "Cantabria": {
+  "hydro": {
+   "mw": 98.6,
+   "plantas": 26
+  },
+  "cogeneration": {
+   "mw": 296.6,
+   "plantas": 15
+  },
+  "wind": {
+   "mw": 35.3,
+   "plantas": 4
+  },
+  "pumped_hydro": {
+   "mw": 360.6,
+   "plantas": 1
+  }
+ },
+ "Castellón": {
+  "cogeneration": {
+   "mw": 276.9,
+   "plantas": 29
+  },
+  "solar_pv": {
+   "mw": 55.1,
+   "plantas": 36
+  },
+  "wind": {
+   "mw": 590.8,
+   "plantas": 16
+  },
+  "ccgt": {
+   "mw": 1621.3,
+   "plantas": 1
+  },
+  "hydro": {
+   "mw": 48.5,
+   "plantas": 8
+  },
+  "fuel_gas": {
+   "mw": 8.0,
+   "plantas": 1
+  }
+ },
+ "Ceuta": {
+  "fuel_gas": {
+   "mw": 90.8,
+   "plantas": 1
+  }
+ },
+ "Ciudad Real": {
+  "solar_pv": {
+   "mw": 1850.1,
+   "plantas": 83
+  },
+  "cogeneration": {
+   "mw": 263.8,
+   "plantas": 17
+  },
+  "solar_thermal": {
+   "mw": 349.4,
+   "plantas": 7
+  },
+  "wind": {
+   "mw": 202.0,
+   "plantas": 5
+  },
+  "pumped_hydro": {
+   "mw": 5.0,
+   "plantas": 1
+  }
+ },
+ "Córdoba": {
+  "hydro": {
+   "mw": 116.5,
+   "plantas": 15
+  },
+  "solar_pv": {
+   "mw": 352.2,
+   "plantas": 56
+  },
+  "cogeneration": {
+   "mw": 135.1,
+   "plantas": 13
+  },
+  "solar_thermal": {
+   "mw": 299.7,
+   "plantas": 6
+  }
+ },
+ "Cuenca": {
+  "solar_pv": {
+   "mw": 2121.0,
+   "plantas": 86
+  },
+  "hydro": {
+   "mw": 164.2,
+   "plantas": 24
+  },
+  "wind": {
+   "mw": 1584.1,
+   "plantas": 30
+  },
+  "cogeneration": {
+   "mw": 48.2,
+   "plantas": 5
+  }
+ },
+ "Gipuzkoa": {
+  "hydro": {
+   "mw": 33.5,
+   "plantas": 47
+  },
+  "cogeneration": {
+   "mw": 165.8,
+   "plantas": 25
+  },
+  "solar_pv": {
+   "mw": 3.0,
+   "plantas": 3
+  },
+  "other": {
+   "mw": 0.3,
+   "plantas": 1
+  },
+  "wind": {
+   "mw": 0.0,
+   "plantas": 1
+  }
+ },
+ "Girona": {
+  "hydro": {
+   "mw": 148.1,
+   "plantas": 87
+  },
+  "cogeneration": {
+   "mw": 71.9,
+   "plantas": 18
+  },
+  "solar_pv": {
+   "mw": 15.0,
+   "plantas": 14
+  }
+ },
+ "Granada": {
+  "solar_pv": {
+   "mw": 609.1,
+   "plantas": 64
+  },
+  "wind": {
+   "mw": 402.2,
+   "plantas": 17
+  },
+  "solar_thermal": {
+   "mw": 149.7,
+   "plantas": 3
+  },
+  "cogeneration": {
+   "mw": 128.9,
+   "plantas": 14
+  },
+  "hydro": {
+   "mw": 92.1,
+   "plantas": 26
+  }
+ },
+ "Guadalajara": {
+  "wind": {
+   "mw": 650.0,
+   "plantas": 23
+  },
+  "solar_pv": {
+   "mw": 595.2,
+   "plantas": 44
+  },
+  "hydro": {
+   "mw": 102.6,
+   "plantas": 23
+  },
+  "pumped_hydro": {
+   "mw": 215.0,
+   "plantas": 1
+  },
+  "cogeneration": {
+   "mw": 31.2,
+   "plantas": 10
+  },
+  "nuclear": {
+   "mw": 1003.4,
+   "plantas": 1
+  }
+ },
+ "Huelva": {
+  "wind": {
+   "mw": 429.8,
+   "plantas": 14
+  },
+  "solar_pv": {
+   "mw": 602.5,
+   "plantas": 44
+  },
+  "hydro": {
+   "mw": 13.5,
+   "plantas": 3
+  },
+  "ccgt": {
+   "mw": 1557.9,
+   "plantas": 2
+  },
+  "cogeneration": {
+   "mw": 325.4,
+   "plantas": 9
+  },
+  "other": {
+   "mw": 4.5,
+   "plantas": 1
+  }
+ },
+ "Huesca": {
+  "hydro": {
+   "mw": 808.5,
+   "plantas": 66
+  },
+  "solar_pv": {
+   "mw": 94.1,
+   "plantas": 18
+  },
+  "wind": {
+   "mw": 444.9,
+   "plantas": 16
+  },
+  "cogeneration": {
+   "mw": 153.9,
+   "plantas": 18
+  },
+  "pumped_hydro": {
+   "mw": 308.0,
+   "plantas": 2
+  }
+ },
+ "Jaén": {
+  "solar_pv": {
+   "mw": 177.5,
+   "plantas": 38
+  },
+  "cogeneration": {
+   "mw": 189.2,
+   "plantas": 16
+  },
+  "hydro": {
+   "mw": 197.0,
+   "plantas": 20
+  },
+  "wind": {
+   "mw": 15.2,
+   "plantas": 1
+  }
+ },
+ "León": {
+  "cogeneration": {
+   "mw": 106.7,
+   "plantas": 16
+  },
+  "hydro": {
+   "mw": 479.5,
+   "plantas": 50
+  },
+  "wind": {
+   "mw": 443.8,
+   "plantas": 18
+  },
+  "solar_pv": {
+   "mw": 129.5,
+   "plantas": 19
+  }
+ },
+ "Lleida": {
+  "solar_pv": {
+   "mw": 90.5,
+   "plantas": 71
+  },
+  "hydro": {
+   "mw": 1321.9,
+   "plantas": 109
+  },
+  "cogeneration": {
+   "mw": 205.8,
+   "plantas": 32
+  },
+  "wind": {
+   "mw": 329.4,
+   "plantas": 9
+  },
+  "solar_thermal": {
+   "mw": 22.5,
+   "plantas": 1
+  },
+  "other": {
+   "mw": 0.2,
+   "plantas": 1
+  },
+  "pumped_hydro": {
+   "mw": 439.8,
+   "plantas": 1
+  }
+ },
+ "Lugo": {
+  "wind": {
+   "mw": 1805.1,
+   "plantas": 68
+  },
+  "hydro": {
+   "mw": 661.2,
+   "plantas": 32
+  },
+  "cogeneration": {
+   "mw": 29.3,
+   "plantas": 8
+  },
+  "solar_pv": {
+   "mw": 3.0,
+   "plantas": 3
+  }
+ },
+ "Madrid": {
+  "cogeneration": {
+   "mw": 286.7,
+   "plantas": 52
+  },
+  "solar_pv": {
+   "mw": 31.4,
+   "plantas": 26
+  },
+  "hydro": {
+   "mw": 108.5,
+   "plantas": 16
+  }
+ },
+ "Málaga": {
+  "wind": {
+   "mw": 628.4,
+   "plantas": 21
+  },
+  "hydro": {
+   "mw": 123.4,
+   "plantas": 11
+  },
+  "cogeneration": {
+   "mw": 69.3,
+   "plantas": 7
+  },
+  "solar_pv": {
+   "mw": 334.2,
+   "plantas": 27
+  },
+  "pumped_hydro": {
+   "mw": 376.9,
+   "plantas": 1
+  },
+  "ccgt": {
+   "mw": 415.5,
+   "plantas": 1
+  }
+ },
+ "Melilla": {
+  "cogeneration": {
+   "mw": 2.2,
+   "plantas": 1
+  },
+  "fuel_gas": {
+   "mw": 75.6,
+   "plantas": 1
+  }
+ },
+ "Murcia": {
+  "cogeneration": {
+   "mw": 316.4,
+   "plantas": 24
+  },
+  "solar_pv": {
+   "mw": 1547.0,
+   "plantas": 192
+  },
+  "hydro": {
+   "mw": 34.5,
+   "plantas": 21
+  },
+  "solar_thermal": {
+   "mw": 31.4,
+   "plantas": 2
+  },
+  "ccgt": {
+   "mw": 3263.7,
+   "plantas": 4
+  },
+  "wind": {
+   "mw": 264.1,
+   "plantas": 11
+  }
+ },
+ "Navarra": {
+  "hydro": {
+   "mw": 236.7,
+   "plantas": 110
+  },
+  "wind": {
+   "mw": 1556.3,
+   "plantas": 58
+  },
+  "solar_pv": {
+   "mw": 293.1,
+   "plantas": 64
+  },
+  "cogeneration": {
+   "mw": 181.6,
+   "plantas": 37
+  },
+  "ccgt": {
+   "mw": 1222.3,
+   "plantas": 1
+  }
+ },
+ "Ourense": {
+  "cogeneration": {
+   "mw": 43.5,
+   "plantas": 7
+  },
+  "hydro": {
+   "mw": 2444.7,
+   "plantas": 47
+  },
+  "wind": {
+   "mw": 300.3,
+   "plantas": 10
+  },
+  "solar_pv": {
+   "mw": 1.5,
+   "plantas": 1
+  }
+ },
+ "Palencia": {
+  "wind": {
+   "mw": 1100.1,
+   "plantas": 43
+  },
+  "solar_pv": {
+   "mw": 539.0,
+   "plantas": 20
+  },
+  "hydro": {
+   "mw": 85.0,
+   "plantas": 30
+  },
+  "cogeneration": {
+   "mw": 51.8,
+   "plantas": 6
+  }
+ },
+ "Las Palmas": {
+  "wind": {
+   "mw": 281.9,
+   "plantas": 61
+  },
+  "solar_pv": {
+   "mw": 13.7,
+   "plantas": 11
+  },
+  "fuel_gas": {
+   "mw": 1258.6,
+   "plantas": 4
+  },
+  "cogeneration": {
+   "mw": 2.1,
+   "plantas": 1
+  }
+ },
+ "Pontevedra": {
+  "wind": {
+   "mw": 473.1,
+   "plantas": 19
+  },
+  "cogeneration": {
+   "mw": 58.3,
+   "plantas": 13
+  },
+  "hydro": {
+   "mw": 237.9,
+   "plantas": 30
+  },
+  "solar_pv": {
+   "mw": 2.2,
+   "plantas": 3
+  }
+ },
+ "La Rioja": {
+  "cogeneration": {
+   "mw": 16.8,
+   "plantas": 5
+  },
+  "hydro": {
+   "mw": 52.4,
+   "plantas": 30
+  },
+  "solar_pv": {
+   "mw": 89.1,
+   "plantas": 27
+  },
+  "wind": {
+   "mw": 448.1,
+   "plantas": 13
+  },
+  "ccgt": {
+   "mw": 784.7,
+   "plantas": 1
+  }
+ },
+ "Salamanca": {
+  "solar_pv": {
+   "mw": 171.8,
+   "plantas": 30
+  },
+  "wind": {
+   "mw": 188.3,
+   "plantas": 8
+  },
+  "hydro": {
+   "mw": 2408.6,
+   "plantas": 35
+  },
+  "cogeneration": {
+   "mw": 33.0,
+   "plantas": 8
+  },
+  "other": {
+   "mw": 249.9,
+   "plantas": 1
+  }
+ },
+ "Santa Cruz de Tenerife": {
+  "cogeneration": {
+   "mw": 39.8,
+   "plantas": 2
+  },
+  "wind": {
+   "mw": 230.5,
+   "plantas": 26
+  },
+  "solar_pv": {
+   "mw": 101.2,
+   "plantas": 30
+  },
+  "fuel_gas": {
+   "mw": 1097.8,
+   "plantas": 7
+  },
+  "hydro": {
+   "mw": 1.5,
+   "plantas": 3
+  }
+ },
+ "Segovia": {
+  "solar_pv": {
+   "mw": 567.8,
+   "plantas": 39
+  },
+  "wind": {
+   "mw": 89.5,
+   "plantas": 4
+  },
+  "hydro": {
+   "mw": 13.5,
+   "plantas": 12
+  },
+  "cogeneration": {
+   "mw": 37.9,
+   "plantas": 5
+  }
+ },
+ "Sevilla": {
+  "cogeneration": {
+   "mw": 73.3,
+   "plantas": 16
+  },
+  "solar_pv": {
+   "mw": 2758.0,
+   "plantas": 138
+  },
+  "hydro": {
+   "mw": 62.2,
+   "plantas": 8
+  },
+  "wind": {
+   "mw": 135.5,
+   "plantas": 5
+  },
+  "solar_thermal": {
+   "mw": 450.6,
+   "plantas": 11
+  },
+  "pumped_hydro": {
+   "mw": 208.0,
+   "plantas": 1
+  }
+ },
+ "Soria": {
+  "wind": {
+   "mw": 1221.5,
+   "plantas": 42
+  },
+  "cogeneration": {
+   "mw": 90.2,
+   "plantas": 8
+  },
+  "solar_pv": {
+   "mw": 197.5,
+   "plantas": 16
+  },
+  "hydro": {
+   "mw": 16.6,
+   "plantas": 16
+  }
+ },
+ "Tarragona": {
+  "cogeneration": {
+   "mw": 346.6,
+   "plantas": 20
+  },
+  "solar_pv": {
+   "mw": 53.2,
+   "plantas": 23
+  },
+  "wind": {
+   "mw": 718.5,
+   "plantas": 27
+  },
+  "nuclear": {
+   "mw": 3032.8,
+   "plantas": 2
+  },
+  "ccgt": {
+   "mw": 1251.1,
+   "plantas": 2
+  },
+  "hydro": {
+   "mw": 333.9,
+   "plantas": 4
+  }
+ },
+ "Teruel": {
+  "wind": {
+   "mw": 754.9,
+   "plantas": 22
+  },
+  "hydro": {
+   "mw": 26.7,
+   "plantas": 11
+  },
+  "solar_pv": {
+   "mw": 426.6,
+   "plantas": 17
+  },
+  "cogeneration": {
+   "mw": 60.7,
+   "plantas": 7
+  },
+  "ccgt": {
+   "mw": 790.7,
+   "plantas": 1
+  }
+ },
+ "Toledo": {
+  "solar_pv": {
+   "mw": 699.1,
+   "plantas": 118
+  },
+  "hydro": {
+   "mw": 301.4,
+   "plantas": 16
+  },
+  "wind": {
+   "mw": 89.7,
+   "plantas": 7
+  },
+  "cogeneration": {
+   "mw": 102.3,
+   "plantas": 32
+  },
+  "ccgt": {
+   "mw": 758.7,
+   "plantas": 1
+  }
+ },
+ "Valencia": {
+  "cogeneration": {
+   "mw": 104.0,
+   "plantas": 33
+  },
+  "solar_pv": {
+   "mw": 90.6,
+   "plantas": 63
+  },
+  "wind": {
+   "mw": 652.2,
+   "plantas": 19
+  },
+  "hydro": {
+   "mw": 590.9,
+   "plantas": 19
+  },
+  "nuclear": {
+   "mw": 1063.9,
+   "plantas": 1
+  },
+  "pumped_hydro": {
+   "mw": 1512.0,
+   "plantas": 1
+  },
+  "ccgt": {
+   "mw": 1232.2,
+   "plantas": 1
+  },
+  "solar_thermal": {
+   "mw": 0.1,
+   "plantas": 1
+  }
+ },
+ "Valladolid": {
+  "wind": {
+   "mw": 953.4,
+   "plantas": 23
+  },
+  "solar_pv": {
+   "mw": 634.8,
+   "plantas": 91
+  },
+  "cogeneration": {
+   "mw": 93.0,
+   "plantas": 16
+  },
+  "hydro": {
+   "mw": 32.3,
+   "plantas": 24
+  }
+ },
+ "Zamora": {
+  "hydro": {
+   "mw": 961.7,
+   "plantas": 21
+  },
+  "solar_pv": {
+   "mw": 401.3,
+   "plantas": 38
+  },
+  "cogeneration": {
+   "mw": 16.9,
+   "plantas": 3
+  },
+  "wind": {
+   "mw": 667.1,
+   "plantas": 23
+  }
+ },
+ "Zaragoza": {
+  "wind": {
+   "mw": 4348.2,
+   "plantas": 129
+  },
+  "solar_pv": {
+   "mw": 1799.6,
+   "plantas": 93
+  },
+  "hydro": {
+   "mw": 406.6,
+   "plantas": 28
+  },
+  "other": {
+   "mw": 0.8,
+   "plantas": 1
+  },
+  "cogeneration": {
+   "mw": 352.3,
+   "plantas": 18
+  },
+  "ccgt": {
+   "mw": 1079.0,
+   "plantas": 1
+  }
+ }
+}
