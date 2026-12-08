@@ -697,5 +697,361 @@
    "fuente": "sim_islas_diag.py (islas_diag_result.json), pasada única 2026-12-07",
    "nota": "Una pasada, no iterado. Canarias cerrable con almacén (~21 G€); Baleares límite declarado (potencia)."
   }
+ },
+ "pniec_2030": {
+  "ambito": "pniec_2030",
+  "fuente": "PNIEC 2023-2030 (RD 986/2024; MITECO 24-sep-2024, NIPO 665-20-021-X)",
+  "potencia_objetivos_2030_mw": {
+   "fotovoltaica": 76277,
+   "eolica_terraza_marina": 62054,
+   "termosolar": 4804,
+   "nuclear": 3181,
+   "hidraulica": 14511,
+   "ciclo_combinado": 26612,
+   "cogeneracion_gas": 13475,
+   "almacenamiento": 18913,
+   "electrolizadores": 12000
+  },
+  "fuente_potencia": "Tabla 2.5, p.75 (almacenamiento 18.913 MW -> 22,5 GW con termosolar, p.76)",
+  "demanda_gwh_2030": {
+   "final": 273805,
+   "perdidas": 28069,
+   "final_mas_perdidas": 301874,
+   "barras_de_central": 357697,
+   "transformacion_electrolisis": 55823
+  },
+  "fuente_demanda": "Tabla A.20, p.514 (barras de central = final + pérdidas + transformación)",
+  "generacion_2030_twh": {
+   "eolica": 130.102,
+   "fotovoltaica": 138.307,
+   "termosolar": 11.945,
+   "hidraulica": 28.764,
+   "ciclo_combinado": 20.153,
+   "cogeneracion_gas": 13.475,
+   "almacenamiento_bombeo": 25.099
+  },
+  "fuente_generacion": "Tabla A.19, p.513",
+  "fiabilidad_ree_declarada": {
+   "lole_h": 0.0,
+   "eens_gwh": 0.0,
+   "muestra_climatica": "35 años climáticos 1982-2016",
+   "liston_h": 0.94,
+   "demanda_supuesto_twh": "290-294",
+   "horas_calma": "n/d",
+   "fuente": "REE, Anexo D del PNIEC, pp.634-638"
+  },
+  "excedentes_declarados": {
+   "twh": 21.7,
+   "pct_renable_despachable": 7.3,
+   "fuente": "Anexo D, p.630"
+  },
+  "interconexion_francia_gw": {
+   "2030": 5.0,
+   "2035": 8.0,
+   "fuente": "pp.60-61 (NTC España-Francia)"
+  },
+  "inversion_total_2021_2030_mdec": 308000,
+  "inversion_adicional_vs_tendencial_mdec": 263000,
+  "inversion_desglose_pct": {
+   "renovables_incl_h2": 37,
+   "ahorro_eficiencia": 28,
+   "redes": 17,
+   "electrificacion": 17,
+   "otras": 1
+  },
+  "inversion_origen_pct": {
+   "privada": 82,
+   "publica": 18,
+   "publica_europea_del_total": 13
+  },
+  "inversion_fuente": "pp.37-38 (Resumen Ejecutivo) y §4.3 pp.476-477 (Figura 4.2); precios constantes 2014 (nota 9 p.478); adicional vs tendencial 263.000 M€ (nota 6 p.476)",
+  "liston_vigente_h": 1.5,
+  "liston_fuente": "BOE-A-2025-14438, 7-jul-2025 (VOLL 22.879 €/MWh)"
+ },
+ "pniec_sim_2026": {
+  "ambito": "pniec_sim",
+  "metodo": "sim_pniec.py (réplica sim_v4 + firm_gw CCGT; regresión R1 exacta contra publicados) y sim_pniec_zonal.py (copia sim_param con parámetros PNIEC)",
+  "muestra_climatica": "ERA5 2021-2025 (mismos 5 años que el plan publicado)",
+  "años": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "nacional_lole_h_por_año": {
+   "R1_regresion_A_sin_nuclear_430": [
+    272.0,
+    464.0,
+    357.0,
+    568.0,
+    443.0
+   ],
+   "N1_pniec_central_302twh": [
+    93.0,
+    169.0,
+    114.0,
+    183.0,
+    116.0
+   ],
+   "N2_pniec_bajo_302twh": [
+    97.0,
+    171.0,
+    117.0,
+    185.0,
+    121.0
+   ],
+   "N3_pniec_central_480twh": [
+    2314.0,
+    2594.0,
+    2400.0,
+    2260.0,
+    2627.0
+   ],
+   "N4_nuestro2050_480twh": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "N5_nuestro2050_302twh": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "nacional_resumen": {
+   "N1_pniec_central_302twh": {
+    "peor_lole_h": 183.0,
+    "cumple_1_5h": false,
+    "vertido_twh_por_año": [
+     26.0,
+     18.7,
+     27.2,
+     39.0,
+     22.8
+    ],
+    "firmes_gwh_por_año": [
+     26984,
+     36271,
+     29780,
+     29657,
+     33255
+    ]
+   },
+   "N2_pniec_bajo_302twh": {
+    "peor_lole_h": 185.0,
+    "cumple_1_5h": false,
+    "vertido_twh_por_año": [
+     37.5,
+     33.1,
+     41.5,
+     46.6,
+     32.4
+    ],
+    "firmes_gwh_por_año": [
+     35229,
+     46616,
+     39531,
+     35116,
+     40654
+    ]
+   },
+   "N3_pniec_central_480twh": {
+    "peor_lole_h": 2627.0,
+    "cumple_1_5h": false,
+    "vertido_twh_por_año": [
+     0.6,
+     0.3,
+     0.6,
+     1.0,
+     0.2
+    ],
+    "firmes_gwh_por_año": [
+     131057,
+     141060,
+     129256,
+     122790,
+     136940
+    ]
+   },
+   "N4_nuestro2050_480twh": {
+    "peor_lole_h": 0.0,
+    "cumple_1_5h": true,
+    "vertido_twh_por_año": [
+     508.2,
+     485.8,
+     525.4,
+     524.7,
+     444.1
+    ],
+    "firmes_gwh_por_año": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "N5_nuestro2050_302twh": {
+    "peor_lole_h": 0.0,
+    "cumple_1_5h": true,
+    "vertido_twh_por_año": [
+     671.8,
+     654.0,
+     691.9,
+     688.4,
+     602.5
+    ],
+    "firmes_gwh_por_año": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "zonal_pniec_302twh": {
+   "peor_lole_zona_h": 67,
+   "por_zona": {
+    "Nordeste atlántico": {
+     "lole_h_peor": 66,
+     "eens_gwh_peor": 13.45,
+     "congestion_h": 0
+    },
+    "País Vasco–Navarra": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 11.94,
+     "congestion_h": 0
+    },
+    "Aragón": {
+     "lole_h_peor": 62,
+     "eens_gwh_peor": 5.76,
+     "congestion_h": 0
+    },
+    "Castilla y León": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 6.1,
+     "congestion_h": 0
+    },
+    "Madrid–Mancha": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 39.67,
+     "congestion_h": 0
+    },
+    "Extremadura": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 2.22,
+     "congestion_h": 0
+    },
+    "Sur (Atlántico)": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 18.81,
+     "congestion_h": 0
+    },
+    "Sureste (Med)": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 17.96,
+     "congestion_h": 0
+    },
+    "Levante–Balears": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 35.57,
+     "congestion_h": 0
+    },
+    "Cataluña": {
+     "lole_h_peor": 67,
+     "eens_gwh_peor": 32.9,
+     "congestion_h": 0
+    },
+    "Canarias": {
+     "lole_h_peor": 60,
+     "eens_gwh_peor": 3.5,
+     "congestion_h": 0
+    }
+   }
+  },
+  "zonal_pniec_480twh": {
+   "peor_lole_zona_h": 2637,
+   "por_zona": {
+    "Nordeste atlántico": {
+     "lole_h_peor": 2434,
+     "eens_gwh_peor": 1619.97,
+     "congestion_h": 0
+    },
+    "País Vasco–Navarra": {
+     "lole_h_peor": 2592,
+     "eens_gwh_peor": 1469.51,
+     "congestion_h": 0
+    },
+    "Aragón": {
+     "lole_h_peor": 2334,
+     "eens_gwh_peor": 644.67,
+     "congestion_h": 0
+    },
+    "Castilla y León": {
+     "lole_h_peor": 2346,
+     "eens_gwh_peor": 701.7,
+     "congestion_h": 0
+    },
+    "Madrid–Mancha": {
+     "lole_h_peor": 2605,
+     "eens_gwh_peor": 4379.8,
+     "congestion_h": 0
+    },
+    "Extremadura": {
+     "lole_h_peor": 2378,
+     "eens_gwh_peor": 357.04,
+     "congestion_h": 0
+    },
+    "Sur (Atlántico)": {
+     "lole_h_peor": 2613,
+     "eens_gwh_peor": 2311.78,
+     "congestion_h": 0
+    },
+    "Sureste (Med)": {
+     "lole_h_peor": 2636,
+     "eens_gwh_peor": 2356.67,
+     "congestion_h": 0
+    },
+    "Levante–Balears": {
+     "lole_h_peor": 2637,
+     "eens_gwh_peor": 4514.68,
+     "congestion_h": 0
+    },
+    "Cataluña": {
+     "lole_h_peor": 2624,
+     "eens_gwh_peor": 4122.6,
+     "congestion_h": 0
+    },
+    "Canarias": {
+     "lole_h_peor": 2570,
+     "eens_gwh_peor": 791.83,
+     "congestion_h": 0
+    }
+   }
+  },
+  "zonal_nota": "LOLE zonal por zona ≠ LOLE nacional; corredor 16 GW (misma red que corrida canónica f40); islas fuera del pool de firmeza",
+  "regresion_R1": {
+   "obtenido": [
+    272.0,
+    464.0,
+    357.0,
+    568.0,
+    443.0
+   ],
+   "publicado": [
+    272.0,
+    464.0,
+    357.0,
+    568.0,
+    443.0
+   ],
+   "ok": true
+  }
  }
 }

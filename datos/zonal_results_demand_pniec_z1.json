@@ -1,0 +1,484 @@
+{
+  "metadata": {
+    "modelo": "PNIEC 2030 zonal (11 zonas, dispatch horario + transferencias greedy; motor sim_param con parámetros PNIEC)",
+    "alloc_mode": "demand",
+    "zonas": 11,
+    "años": "2021-2025",
+    "correlores_gw": 16.0,
+    "soc_tol_mwh": 500,
+    "supuestos": [
+      "Demanda por zona: perfil nacional × share población (MODELO, sin dato zonal de shape)",
+      "Perfiles v/s: ERA5 provincial × capacidad instalada, calibración K_W/K_S/SC_W/SC_S (sim_v2)",
+      "Canarias: perfiles v/s Almería (MODELO-proxy, sin ERA5 islas)",
+      "CSP 4,804 GW (PNIEC tabla 2.5 p.75): asignado a Sureste (Med); GWh supuesto 6 h",
+      "DR 0: el PNIEC no publica objetivo de respuesta de demanda",
+      "Hidro: presupuesto REE variable × frac capacidad hidro zona, plano por hora (MODELO); PNIEC sin hidro nueva",
+      "Transferencias: 16 GW por corredor (misma red que la corrida canónica f40, MODELO)",
+      "Desalación 0: el PNIEC no incluye desalación",
+      "Imports 5 GW / exports 4 GW: NTC Francia 5 GW 2030 (anexo D p.630); mismo perímetro que nuestra corrida",
+      "Capacidad PNIEC 2030: proporcional a demanda por zona (share poblacional; el PNIEC no publica reparto geográfico)",
+      "Almacenamiento PNIEC 22,5 GW mapeado a baterías 12,5 GW/50 GWh + bombeo 7,4 GW/75 GWh + CSP 4,8 GW/28,8 GWh (GWh NO publicados, p.79)",
+      "Firmeza 29,793 GW (CICL 26,612 + nuclear 3,181, tabla 2.5): pool peninsular, islas fuera (ISLAND_NO_POOL)"
+    ],
+    "limitaciones": [
+      "Sin dato de shape horario de demanda por zona (se usa el nacional)",
+      "Canarias: ERA5 real (gran_canaria/tenerife); el PNIEC no publica sizing insular -> share poblacional",
+      "Corredores de 16 GW son supuestos (no dados de red real por corredor)",
+      "Sin H2 en el modelo zonal (el PNIEC publica 12 GW electrolizadores, no representados; simétrico con nuestra corrida zonal)",
+      "Térmica insular PNIEC (~1,8 GW TNP, tabla 2.5) no representada: sus islas pueden quedar peor de lo simulado",
+      "Hidro plano por hora (sin estacionalidad por zona)",
+      "LOLE zonal no es comparable con LOLE nacional (suma de horas por zona ≠ horas nacional)"
+    ]
+  },
+  "zonas": {
+    "Nordeste atlántico": {
+      "worst_lole_h": 66,
+      "worst_eens_gwh": 13.45,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 8.64,
+      "bombeo_gwh": 7.0,
+      "batt_gwh": 4.0,
+      "viento_gw_2050": 5.5,
+      "solar_gw_2050": 6.7
+    },
+    "País Vasco–Navarra": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 11.94,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 5.84,
+      "bombeo_gwh": 4.0,
+      "batt_gwh": 3.0,
+      "viento_gw_2050": 3.7,
+      "solar_gw_2050": 4.6
+    },
+    "Aragón": {
+      "worst_lole_h": 62,
+      "worst_eens_gwh": 5.76,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 3.37,
+      "bombeo_gwh": 3.0,
+      "batt_gwh": 2.0,
+      "viento_gw_2050": 2.1,
+      "solar_gw_2050": 2.6
+    },
+    "Castilla y León": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 6.1,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 4.8,
+      "bombeo_gwh": 4.0,
+      "batt_gwh": 2.0,
+      "viento_gw_2050": 3.0,
+      "solar_gw_2050": 3.7
+    },
+    "Madrid–Mancha": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 39.67,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 18.51,
+      "bombeo_gwh": 14.0,
+      "batt_gwh": 9.0,
+      "viento_gw_2050": 11.7,
+      "solar_gw_2050": 14.4
+    },
+    "Extremadura": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 2.22,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 2.1,
+      "bombeo_gwh": 2.0,
+      "batt_gwh": 1.0,
+      "viento_gw_2050": 1.3,
+      "solar_gw_2050": 1.6
+    },
+    "Sur (Atlántico)": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 18.81,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 9.08,
+      "bombeo_gwh": 7.0,
+      "batt_gwh": 5.0,
+      "viento_gw_2050": 5.8,
+      "solar_gw_2050": 7.1
+    },
+    "Sureste (Med)": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 17.96,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 8.25,
+      "bombeo_gwh": 6.0,
+      "batt_gwh": 4.0,
+      "viento_gw_2050": 5.2,
+      "solar_gw_2050": 6.4
+    },
+    "Levante–Balears": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 35.57,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 16.45,
+      "bombeo_gwh": 13.0,
+      "batt_gwh": 8.0,
+      "viento_gw_2050": 10.4,
+      "solar_gw_2050": 12.8
+    },
+    "Cataluña": {
+      "worst_lole_h": 67,
+      "worst_eens_gwh": 32.9,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 16.29,
+      "bombeo_gwh": 12.0,
+      "batt_gwh": 8.0,
+      "viento_gw_2050": 10.3,
+      "solar_gw_2050": 12.7
+    },
+    "Canarias": {
+      "worst_lole_h": 60,
+      "worst_eens_gwh": 3.5,
+      "worst_congestion_h": 0,
+      "autonomia_h": 1.3,
+      "demanda_pico_gw": 4.5,
+      "bombeo_gwh": 3.0,
+      "batt_gwh": 2.0,
+      "viento_gw_2050": 2.9,
+      "solar_gw_2050": 3.5
+    }
+  },
+  "por_año": {
+    "2021": {
+      "ns_hours": {
+        "Nordeste atlántico": 23,
+        "País Vasco–Navarra": 26,
+        "Aragón": 26,
+        "Castilla y León": 23,
+        "Madrid–Mancha": 26,
+        "Extremadura": 21,
+        "Sur (Atlántico)": 27,
+        "Sureste (Med)": 26,
+        "Levante–Balears": 26,
+        "Cataluña": 26,
+        "Canarias": 26
+      },
+      "ns_gwh": {
+        "Nordeste atlántico": 4.32,
+        "País Vasco–Navarra": 4.28,
+        "Aragón": 1.79,
+        "Castilla y León": 1.88,
+        "Madrid–Mancha": 13.87,
+        "Extremadura": 0.54,
+        "Sur (Atlántico)": 6.2,
+        "Sureste (Med)": 6.37,
+        "Levante–Balears": 12.99,
+        "Cataluña": 12.21,
+        "Canarias": 1.65
+      },
+      "curtail_gwh": {
+        "Nordeste atlántico": 4805.95,
+        "País Vasco–Navarra": 2652.94,
+        "Aragón": 2611.4,
+        "Castilla y León": 4434.9,
+        "Madrid–Mancha": 9074.06,
+        "Extremadura": 1605.59,
+        "Sur (Atlántico)": 2698.93,
+        "Sureste (Med)": 256.03,
+        "Levante–Balears": 5367.76,
+        "Cataluña": 7401.14,
+        "Canarias": 1943.2
+      },
+      "congestion_h": {
+        "Nordeste atlántico": 0,
+        "País Vasco–Navarra": 0,
+        "Aragón": 0,
+        "Castilla y León": 0,
+        "Madrid–Mancha": 0,
+        "Extremadura": 0,
+        "Sur (Atlántico)": 0,
+        "Sureste (Med)": 0,
+        "Levante–Balears": 0,
+        "Cataluña": 0,
+        "Canarias": 0
+      }
+    },
+    "2022": {
+      "ns_hours": {
+        "Nordeste atlántico": 66,
+        "País Vasco–Navarra": 67,
+        "Aragón": 62,
+        "Castilla y León": 67,
+        "Madrid–Mancha": 67,
+        "Extremadura": 67,
+        "Sur (Atlántico)": 67,
+        "Sureste (Med)": 67,
+        "Levante–Balears": 67,
+        "Cataluña": 67,
+        "Canarias": 60
+      },
+      "ns_gwh": {
+        "Nordeste atlántico": 13.45,
+        "País Vasco–Navarra": 11.62,
+        "Aragón": 5.76,
+        "Castilla y León": 6.1,
+        "Madrid–Mancha": 36.0,
+        "Extremadura": 2.22,
+        "Sur (Atlántico)": 16.77,
+        "Sureste (Med)": 16.82,
+        "Levante–Balears": 34.04,
+        "Cataluña": 32.05,
+        "Canarias": 3.48
+      },
+      "curtail_gwh": {
+        "Nordeste atlántico": 4360.47,
+        "País Vasco–Navarra": 3036.26,
+        "Aragón": 2335.02,
+        "Castilla y León": 3735.73,
+        "Madrid–Mancha": 8597.21,
+        "Extremadura": 1226.11,
+        "Sur (Atlántico)": 2626.05,
+        "Sureste (Med)": 178.37,
+        "Levante–Balears": 5540.76,
+        "Cataluña": 7068.73,
+        "Canarias": 1998.86
+      },
+      "congestion_h": {
+        "Nordeste atlántico": 0,
+        "País Vasco–Navarra": 0,
+        "Aragón": 0,
+        "Castilla y León": 0,
+        "Madrid–Mancha": 0,
+        "Extremadura": 0,
+        "Sur (Atlántico)": 0,
+        "Sureste (Med)": 0,
+        "Levante–Balears": 0,
+        "Cataluña": 0,
+        "Canarias": 0
+      }
+    },
+    "2023": {
+      "ns_hours": {
+        "Nordeste atlántico": 40,
+        "País Vasco–Navarra": 57,
+        "Aragón": 54,
+        "Castilla y León": 54,
+        "Madrid–Mancha": 56,
+        "Extremadura": 56,
+        "Sur (Atlántico)": 56,
+        "Sureste (Med)": 56,
+        "Levante–Balears": 56,
+        "Cataluña": 56,
+        "Canarias": 55
+      },
+      "ns_gwh": {
+        "Nordeste atlántico": 10.18,
+        "País Vasco–Navarra": 11.94,
+        "Aragón": 5.52,
+        "Castilla y León": 5.94,
+        "Madrid–Mancha": 39.67,
+        "Extremadura": 1.74,
+        "Sur (Atlántico)": 18.81,
+        "Sureste (Med)": 17.96,
+        "Levante–Balears": 35.57,
+        "Cataluña": 32.9,
+        "Canarias": 3.5
+      },
+      "curtail_gwh": {
+        "Nordeste atlántico": 5906.86,
+        "País Vasco–Navarra": 3077.83,
+        "Aragón": 3145.6,
+        "Castilla y León": 5150.82,
+        "Madrid–Mancha": 9853.95,
+        "Extremadura": 1811.29,
+        "Sur (Atlántico)": 2821.33,
+        "Sureste (Med)": 68.24,
+        "Levante–Balears": 6119.77,
+        "Cataluña": 8950.7,
+        "Canarias": 1908.22
+      },
+      "congestion_h": {
+        "Nordeste atlántico": 0,
+        "País Vasco–Navarra": 0,
+        "Aragón": 0,
+        "Castilla y León": 0,
+        "Madrid–Mancha": 0,
+        "Extremadura": 0,
+        "Sur (Atlántico)": 0,
+        "Sureste (Med)": 0,
+        "Levante–Balears": 0,
+        "Cataluña": 0,
+        "Canarias": 0
+      }
+    },
+    "2024": {
+      "ns_hours": {
+        "Nordeste atlántico": 54,
+        "País Vasco–Navarra": 58,
+        "Aragón": 57,
+        "Castilla y León": 57,
+        "Madrid–Mancha": 56,
+        "Extremadura": 31,
+        "Sur (Atlántico)": 56,
+        "Sureste (Med)": 56,
+        "Levante–Balears": 56,
+        "Cataluña": 56,
+        "Canarias": 54
+      },
+      "ns_gwh": {
+        "Nordeste atlántico": 9.01,
+        "País Vasco–Navarra": 8.94,
+        "Aragón": 4.06,
+        "Castilla y León": 3.05,
+        "Madrid–Mancha": 26.67,
+        "Extremadura": 0.31,
+        "Sur (Atlántico)": 12.83,
+        "Sureste (Med)": 12.71,
+        "Levante–Balears": 25.42,
+        "Cataluña": 23.93,
+        "Canarias": 2.68
+      },
+      "curtail_gwh": {
+        "Nordeste atlántico": 6825.34,
+        "País Vasco–Navarra": 3478.16,
+        "Aragón": 3419.97,
+        "Castilla y León": 5933.33,
+        "Madrid–Mancha": 10865.9,
+        "Extremadura": 2333.46,
+        "Sur (Atlántico)": 3244.44,
+        "Sureste (Med)": 156.93,
+        "Levante–Balears": 7079.57,
+        "Cataluña": 8650.82,
+        "Canarias": 2001.54
+      },
+      "congestion_h": {
+        "Nordeste atlántico": 0,
+        "País Vasco–Navarra": 0,
+        "Aragón": 0,
+        "Castilla y León": 0,
+        "Madrid–Mancha": 0,
+        "Extremadura": 0,
+        "Sur (Atlántico)": 0,
+        "Sureste (Med)": 0,
+        "Levante–Balears": 0,
+        "Cataluña": 0,
+        "Canarias": 0
+      }
+    },
+    "2025": {
+      "ns_hours": {
+        "Nordeste atlántico": 44,
+        "País Vasco–Navarra": 47,
+        "Aragón": 48,
+        "Castilla y León": 46,
+        "Madrid–Mancha": 47,
+        "Extremadura": 51,
+        "Sur (Atlántico)": 47,
+        "Sureste (Med)": 47,
+        "Levante–Balears": 47,
+        "Cataluña": 47,
+        "Canarias": 47
+      },
+      "ns_gwh": {
+        "Nordeste atlántico": 9.15,
+        "País Vasco–Navarra": 9.15,
+        "Aragón": 4.24,
+        "Castilla y León": 4.06,
+        "Madrid–Mancha": 29.24,
+        "Extremadura": 1.16,
+        "Sur (Atlántico)": 13.03,
+        "Sureste (Med)": 13.35,
+        "Levante–Balears": 26.25,
+        "Cataluña": 25.3,
+        "Canarias": 2.76
+      },
+      "curtail_gwh": {
+        "Nordeste atlántico": 4511.48,
+        "País Vasco–Navarra": 2604.23,
+        "Aragón": 2205.37,
+        "Castilla y León": 3868.08,
+        "Madrid–Mancha": 7866.68,
+        "Extremadura": 1575.67,
+        "Sur (Atlántico)": 2738.0,
+        "Sureste (Med)": 86.98,
+        "Levante–Balears": 5278.13,
+        "Cataluña": 5719.72,
+        "Canarias": 1811.04
+      },
+      "congestion_h": {
+        "Nordeste atlántico": 0,
+        "País Vasco–Navarra": 0,
+        "Aragón": 0,
+        "Castilla y León": 0,
+        "Madrid–Mancha": 0,
+        "Extremadura": 0,
+        "Sur (Atlántico)": 0,
+        "Sureste (Med)": 0,
+        "Levante–Balears": 0,
+        "Cataluña": 0,
+        "Canarias": 0
+      }
+    }
+  },
+  "adjacencia": {
+    "Nordeste atlántico": [
+      "País Vasco–Navarra",
+      "Castilla y León"
+    ],
+    "País Vasco–Navarra": [
+      "Nordeste atlántico",
+      "Aragón",
+      "Castilla y León"
+    ],
+    "Aragón": [
+      "País Vasco–Navarra",
+      "Castilla y León",
+      "Madrid–Mancha",
+      "Cataluña"
+    ],
+    "Castilla y León": [
+      "Nordeste atlántico",
+      "País Vasco–Navarra",
+      "Aragón",
+      "Madrid–Mancha"
+    ],
+    "Madrid–Mancha": [
+      "Aragón",
+      "Castilla y León",
+      "Extremadura",
+      "Sur (Atlántico)",
+      "Sureste (Med)",
+      "Levante–Balears"
+    ],
+    "Extremadura": [
+      "Madrid–Mancha",
+      "Sur (Atlántico)"
+    ],
+    "Sur (Atlántico)": [
+      "Madrid–Mancha",
+      "Extremadura",
+      "Sureste (Med)"
+    ],
+    "Sureste (Med)": [
+      "Madrid–Mancha",
+      "Sur (Atlántico)",
+      "Levante–Balears"
+    ],
+    "Levante–Balears": [
+      "Madrid–Mancha",
+      "Sureste (Med)",
+      "Cataluña"
+    ],
+    "Cataluña": [
+      "Aragón",
+      "Levante–Balears"
+    ],
+    "Canarias": []
+  },
+  "correlores_gw": 16.0
+}
