@@ -1056,7 +1056,7 @@
   },
   "pniec_sensibilidad_2026": {
     "nota": "Sensibilidad del déficit PNIEC (mix PNIEC, 302 TWh, ERA5 2021-2025): ¿es nuestro o suyo?",
-    "motor": "motores/sensibilidad_pniec.py",
+    "motor": "motores/sensibilidad_pniec.py + motores/pniec_demanda_ree.py",
     "fecha": "2026-12-08",
     "referencia_hidrologia_ree": {
       "lole_por_anio_h": [
@@ -1105,6 +1105,27 @@
       "cumple_1_5h": true,
       "lectura": "solo desaparece doblando el gas: el déficit es de FIRMEZA (potencia-limitado en calmanzas)"
     },
-    "conclusion": "El déficit es propiedad del mix PNIEC (firmeza 26,6 GW CICL + 3,2 GW nuclear), robusto a hidrología y almacén. No es artefacto nuestro."
+    "conclusion": "El déficit es propiedad del mix PNIEC (firmeza), robusto a DEMANDA (290-302 TWh), hidrología y almacén. Solo se resuelve doblando el gas. No es artefacto nuestro.",
+    "demanda_ree_290_294": {
+      "lole_290_h": [
+        56,
+        123,
+        73,
+        132,
+        80
+      ],
+      "peor_290_h": 132,
+      "lole_294_h": [
+        64,
+        138,
+        76,
+        149,
+        93
+      ],
+      "peor_294_h": 149,
+      "cumple_1_5h": false,
+      "fuente": "demanda REE tabla D.8 (290-294 TWh), su propia hipótesis",
+      "lectura": "falla con SU PROPIA demanda: el déficit no lo causan los 302 TWh (A.20)"
+    }
   }
 }

@@ -1,0 +1,195 @@
+{
+  "fecha": "2026-12-08",
+  "veredicto": "COHERENTE",
+  "comprobaciones": 31,
+  "ok": 31,
+  "fallos": 0,
+  "checks": [
+    {
+      "check": "Aritmética demanda: final + pérdidas = final+pérdidas",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "273805 + 28069 = 301874"
+    },
+    {
+      "check": "Aritmética demanda: (final+pérdidas) + transformación = barras",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "301874 + 55823 = 357697"
+    },
+    {
+      "check": "Informe cita 302 TWh como final+pérdidas (no interpolación)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "273.805 + 28.069 = 301.874 presentes en el informe"
+    },
+    {
+      "check": "Tabla 2.5 FV 76.277 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 76277 MW"
+    },
+    {
+      "check": "Tabla 2.5 eólica 62.054 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 62054 MW"
+    },
+    {
+      "check": "Tabla 2.5 termosolar 4.804 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 4804 MW"
+    },
+    {
+      "check": "Tabla 2.5 nuclear 3.181 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 3181 MW"
+    },
+    {
+      "check": "Tabla 2.5 hidro 14.511 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 14511 MW"
+    },
+    {
+      "check": "Tabla 2.5 CICL 26.612 en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "valor 26612 MW"
+    },
+    {
+      "check": "REE declara 0 h / muestra 1982-2016",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "fiabilidad REE"
+    },
+    {
+      "check": "Vertido REE 21,7 TWh (7,3 %) en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "excedentes p.630"
+    },
+    {
+      "check": "Interconexión Francia 5 GW en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "NTC España-Francia"
+    },
+    {
+      "check": "LOLE PNIEC central 302 TWh [93..183] en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "N1 = [93.0, 169.0, 114.0, 183.0, 116.0], peor 183.0 h"
+    },
+    {
+      "check": "LOLE PNIEC 480 TWh colapso (2.260-2.627) en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "N3 peor 2627.0 h"
+    },
+    {
+      "check": "Plan modelado 0 h (N4/N5) en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "N4 = [0.0, 0.0, 0.0, 0.0, 0.0]"
+    },
+    {
+      "check": "Sensibilidad: demanda REE 290-294 TWh falla (132-149 h)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "falla con su propia demanda"
+    },
+    {
+      "check": "Sensibilidad: hidrología tabla fija EMPEORA (223 h)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "no es hidrología"
+    },
+    {
+      "check": "Sensibilidad: almacén generoso apenas mejora (172 h)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "potencia-limitado"
+    },
+    {
+      "check": "Sensibilidad: firmeza doblada 0 h (53,2 GW)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "solo se resuelve doblando gas"
+    },
+    {
+      "check": "Hallazgo clave 'potencia-limitado, no energía-limitado' en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "tesis central"
+    },
+    {
+      "check": "Coste sistema modelado 1.117,0 G€ en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "CAPEX propio"
+    },
+    {
+      "check": "Coste parte eléctrica PNIEC 166,3 G€ en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "37%+17% de 308"
+    },
+    {
+      "check": "Coste plan entero PNIEC 308,0 G€ en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "pp.37-38"
+    },
+    {
+      "check": "Ratio 3,6× (1.117/308) en informe",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "3.6×"
+    },
+    {
+      "check": "NO mezcla M€ y G€ sin declarar (308.000 M€ = 308,0 G€)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "unidades declaradas"
+    },
+    {
+      "check": "Sin contradicción 'ambos alcanzan fiabilidad'",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "tesis corregida: PNIEC declara 0 h con su muestra; no se reproduce con ERA5 2021-2025"
+    },
+    {
+      "check": "Tesis correcta presente ('no se reproduce')",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "framing de Leo"
+    },
+    {
+      "check": "PDF: 4 figuras incrustadas",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "4 imágenes, 9 páginas"
+    },
+    {
+      "check": "PDF: sin glifos rotos ni figuras perdidas",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "texto limpio"
+    },
+    {
+      "check": "PDF: contiene la tesis corregida",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "coherente con el MD"
+    },
+    {
+      "check": "PDF: sensible a la demanda REE (132/149 h)",
+      "result": "OK",
+      "severity": "alto",
+      "evidence": "sensibilidad dentro"
+    }
+  ]
+}
