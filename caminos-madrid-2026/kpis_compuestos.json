@@ -46,13 +46,13 @@
   {
     "area": "B. Energía y digital",
     "kpi": "CO₂ evitado por renovable",
-    "formula": "Renovable Madrid (GWh) × factor emisión (tCO₂/GWh)",
-    "base": "[hueco] × ~0,25",
+    "formula": "Renovable Madrid (GWh) × ~250 tCO₂/GWh (= 0,25 kgCO₂/kWh)",
+    "base": "[hueco GWh] × ~250",
     "valor": null,
     "unidad": "tCO₂/año",
     "estado": "GAP",
     "objetivo": "Maximizar",
-    "fuente": "REE/ESIOS (renovable) + MITECO (factor)"
+    "fuente": "REE/ESIOS (renovable) + factor oficial MITECO/REE"
   },
   {
     "area": "B. Energía y digital",

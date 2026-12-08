@@ -14,7 +14,7 @@
 | KPI | Fórmula (combinación) | Línea base | Objetivo | Fuente |
 |---|---|---|---|---|
 | Intensidad energética | Demanda eléctrica (GWh) / PIB (M€) | [fórmula lista] [hueco GWh] / 316.193 | Reducir por € de PIB | REE/ESIOS (demanda) + Eurostat (PIB) |
-| CO₂ evitado por renovable | Renovable Madrid (GWh) × factor emisión (tCO₂/GWh) | [fórmula lista] [hueco] × ~0,25 | Maximizar | REE/ESIOS (renovable) + MITECO (factor) |
+| CO₂ evitado por renovable | Renovable Madrid (GWh) × ~250 tCO₂/GWh (= 0,25 kgCO₂/kWh) | [fórmula lista] [hueco GWh] × ~250 | Maximizar | REE/ESIOS (renovable) + factor oficial MITECO/REE |
 | Densidad de carga IA | Data centers Madrid (MW) / Población | [fórmula lista] [hueco MW] / 7,14 M | Corredor renovable soportable | JLL/CBRE (DC) + INE (pob) |
 | Energía de DC por € invertido | Carga DC (GW) × 8.760 h × util. / Inversión (M€) | [fórmula lista] [hueco] | Eficiencia energética por € | JLL/Ministerio (DC + inversión) |
 
@@ -40,7 +40,7 @@
 | Gasolineras / 10k hab (transición) | Gasolineras / Población × 10k | **1.25 est/10k hab** | Transición a recarga VE | OpenInfraES (890) + INE (pob) |
 
 ## Los ejemplos que pediste, como combinaciones
-- **CO₂ evitado** = Renovable Madrid (GWh) × factor emisión (~0,25 tCO₂/GWh)  ·  y  Km VE × (~70 gCO₂/km diferencia gasolina−VE)
+- **CO₂ evitado** = Renovable Madrid (GWh) × ~250 tCO₂/GWh (= 0,25 kgCO₂/kWh; factor oficial MITECO/REE)  ·  y  Km VE × ~70 gCO₂/km (diferencia gasolina−VE)
 - **Km recorridos** = Tráfico (veh/día) × distancia media (km)  ·  y  Shift modal = viajeros público / total viajeros
 - **Energía por €** = Demanda (GWh) / PIB (M€)  ·  y  Energía DC (GW×8.760×util.) / Inversión (M€)
 
