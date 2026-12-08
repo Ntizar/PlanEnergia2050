@@ -91,8 +91,8 @@ const LAYER_DEFS = {
 const SKIP = new Set(["slug","categoria","estado_registro","verif","geo_precision","geo_fuente","geo_fuente__v","geo_fuente__f","fecha_alta","fecha_verificacion","claves","technology_normalized","technology_ree","province","autonomous","demarcacion","rio_pt","rio_dist","centro_disco","tailwater","tailwater_pt","salto_radio","cota_abajo","salto_300","head_met","Ebruta_GWh","municipality","cod_ine","codigo","provincia","ccaa"]);
 function pretty(k){ return k.replace(/_/g," ").replace(/\b\w/g, function(c){return c.toUpperCase();}); }
 const map = L.map("mapa", {scrollWheelZoom:false}).setView([40.46,-3.72], 10);
-L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-  attribution:"&copy; Esri World Topo Map · Capas: OpenInfraES", maxZoom:18
+L.tileLayer("https://www.ign.es/wmts/ign-base?request=GetTile&service=WMTS&version=1.0.0&layer=IGNBaseTodo&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}&format=image/png", {
+  attribution:"&copy; IGN (CC-BY 4.0) · Capas: OpenInfraES", maxZoom:18
 }).addTo(map);
 const overlays = {};
 let count = 0;
