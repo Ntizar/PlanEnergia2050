@@ -1,0 +1,178 @@
+[
+  {
+    "area": "A. Economía y empleo",
+    "kpi": "Productividad del trabajo",
+    "formula": "PIB (M€) / Ocupados",
+    "base": "316.193 M€ / 3,98 M",
+    "valor": 79348,
+    "unidad": "€/ocupado",
+    "estado": "V",
+    "objetivo": "> 85.000 €/ocupado",
+    "fuente": "Eurostat PIB + nama_10r_3empers"
+  },
+  {
+    "area": "A. Economía y empleo",
+    "kpi": "Densidad económica",
+    "formula": "PIB (M€) / Superficie (km²)",
+    "base": "316.193 / 8.025",
+    "valor": 39.4,
+    "unidad": "M€/km²",
+    "estado": "V",
+    "objetivo": "Mantener liderazgo",
+    "fuente": "Eurostat PIB + INE superficie"
+  },
+  {
+    "area": "A. Economía y empleo",
+    "kpi": "Tasa de empleo",
+    "formula": "Ocupados / Población 15+",
+    "base": "3,98 M / 6,17 M",
+    "valor": 64.6,
+    "unidad": "%",
+    "estado": "A",
+    "objetivo": "> 66 %",
+    "fuente": "Eurostat ocupados + población (oficial EPA: hueco)"
+  },
+  {
+    "area": "B. Energía y digital",
+    "kpi": "Intensidad energética",
+    "formula": "Demanda eléctrica (GWh) / PIB (M€)",
+    "base": "[hueco GWh] / 316.193",
+    "valor": null,
+    "unidad": "GWh/M€",
+    "estado": "GAP",
+    "objetivo": "Reducir por € de PIB",
+    "fuente": "REE/ESIOS (demanda) + Eurostat (PIB)"
+  },
+  {
+    "area": "B. Energía y digital",
+    "kpi": "CO₂ evitado por renovable",
+    "formula": "Renovable Madrid (GWh) × factor emisión (tCO₂/GWh)",
+    "base": "[hueco] × ~0,25",
+    "valor": null,
+    "unidad": "tCO₂/año",
+    "estado": "GAP",
+    "objetivo": "Maximizar",
+    "fuente": "REE/ESIOS (renovable) + MITECO (factor)"
+  },
+  {
+    "area": "B. Energía y digital",
+    "kpi": "Densidad de carga IA",
+    "formula": "Data centers Madrid (MW) / Población",
+    "base": "[hueco MW] / 7,14 M",
+    "valor": null,
+    "unidad": "MW/M hab",
+    "estado": "GAP",
+    "objetivo": "Corredor renovable soportable",
+    "fuente": "JLL/CBRE (DC) + INE (pob)"
+  },
+  {
+    "area": "B. Energía y digital",
+    "kpi": "Energía de DC por € invertido",
+    "formula": "Carga DC (GW) × 8.760 h × util. / Inversión (M€)",
+    "base": "[hueco]",
+    "valor": null,
+    "unidad": "GWh/M€",
+    "estado": "GAP",
+    "objetivo": "Eficiencia energética por €",
+    "fuente": "JLL/Ministerio (DC + inversión)"
+  },
+  {
+    "area": "C. Agua",
+    "kpi": "Productividad del agua",
+    "formula": "PIB (€) / Consumo agua (m³)",
+    "base": "316.193 M€ / [hueco m³]",
+    "valor": null,
+    "unidad": "€/m³",
+    "estado": "GAP",
+    "objetivo": "Maximizar €/m³",
+    "fuente": "Eurostat PIB + Canal de Isabel II (consumo)"
+  },
+  {
+    "area": "C. Agua",
+    "kpi": "Agua por habitante",
+    "formula": "Consumo (m³/año) / Población / 365",
+    "base": "[hueco] / 7,14 M",
+    "valor": null,
+    "unidad": "L/hab·día",
+    "estado": "GAP",
+    "objetivo": "Reducir",
+    "fuente": "Canal de Isabel II + INE"
+  },
+  {
+    "area": "C. Agua",
+    "kpi": "Cumplimiento nitratos",
+    "formula": "% masas subterráneas < 50 mg/L",
+    "base": "media 17,7 OK · máx 132,6 >50",
+    "valor": null,
+    "unidad": "% masas",
+    "estado": "A",
+    "objetivo": "100 % masas < 50 mg/L",
+    "fuente": "OpenInfraES/MITECO (45 masas)"
+  },
+  {
+    "area": "D. Movilidad y aire",
+    "kpi": "Shift modal",
+    "formula": "Viajeros transporte público / Total viajeros",
+    "base": "[hueco]",
+    "valor": null,
+    "unidad": "%",
+    "estado": "GAP",
+    "objetivo": "> 30 %",
+    "fuente": "MITMA + Metro/Cercanías (viajeros)"
+  },
+  {
+    "area": "D. Movilidad y aire",
+    "kpi": "CO₂ evitado por VE",
+    "formula": "Km VE × (gCO₂ gasolina − gCO₂ VE) / 1000",
+    "base": "[hueco km] × ~70 g/km",
+    "valor": null,
+    "unidad": "tCO₂/año",
+    "estado": "GAP",
+    "objetivo": "Maximizar",
+    "fuente": "IDAE (km VE) + MITECO (factores gCO₂/km)"
+  },
+  {
+    "area": "D. Movilidad y aire",
+    "kpi": "Densidad de recarga VE",
+    "formula": "Puntos recarga rápida / Población × 100k",
+    "base": "1.385 / 7,14 M",
+    "valor": 19.4,
+    "unidad": "pts/100k hab",
+    "estado": "V",
+    "objetivo": "Ampliar red destino+lento",
+    "fuente": "DGT (recarga) + INE (pob)"
+  },
+  {
+    "area": "D. Movilidad y aire",
+    "kpi": "Cobertura de control aire",
+    "formula": "Estaciones calidad aire / Superficie",
+    "base": "39 / 8.025",
+    "valor": 4.86,
+    "unidad": "est/1.000 km²",
+    "estado": "V",
+    "objetivo": "Mejorar cobertura",
+    "fuente": "AEMET/MITECO (39 est) + INE (sup)"
+  },
+  {
+    "area": "E. Infraestructuras",
+    "kpi": "Centros educativos / mil hab",
+    "formula": "Centros educativos / Población × 1000",
+    "base": "3.992 / 7,14 M",
+    "valor": 0.56,
+    "unidad": "centros/mil hab",
+    "estado": "V",
+    "objetivo": "Mantener",
+    "fuente": "INE/OpenInfraES (3.992) + INE (pob)"
+  },
+  {
+    "area": "E. Infraestructuras",
+    "kpi": "Gasolineras / 10k hab (transición)",
+    "formula": "Gasolineras / Población × 10k",
+    "base": "890 / 7,14 M",
+    "valor": 1.25,
+    "unidad": "est/10k hab",
+    "estado": "V",
+    "objetivo": "Transición a recarga VE",
+    "fuente": "OpenInfraES (890) + INE (pob)"
+  }
+]
