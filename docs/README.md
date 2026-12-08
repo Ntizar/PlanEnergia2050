@@ -11,6 +11,7 @@ Documentos finales del plan en markdown (la fuente auditable, línea a línea) y
 | `plan-renovable-2035/ruta-embalses.md` | ¿Puede una ruta de hidroexpansión sustituir a la nuclear nueva y cumplir LOLE ≤ 1,5 h? |
 | `plan-alternativo-2050/plan-alternativo-2050.md` | Diseño zonal 2050: 10 zonas peninsulares, islas, emplazamiento por recurso vs demanda |
 | `estudio-interconexion-italia.md` | Estudio de interconexión con la península italiana (Terna) |
+| `comparativa-pniec.md` | PNIEC 2030 vs sistema modelado: fiabilidad (LOLE), coste, desglose zonal y sensibilidad firmeza/hidrología/almacén. El PNIEC declara 0 h con su muestra (REE 1982-2016); con ERA5 2021-2025 no se reproduce y el déficit es de firmeza (robusto a demanda, hidrología y almacén) |
 
 ## Compilación a PDF
 
@@ -22,6 +23,9 @@ Documentos finales del plan en markdown (la fuente auditable, línea a línea) y
 | `plan-renovable-2035/aurora_pdf.py` | Capa Aurora para ReportLab (tipografía, color, tablas) | reportlab |
 | `plan-alternativo-2050/build_pdf_2050.py` | `plan-alternativo-2050.md` → PDF | ídem |
 | `plan-alternativo-2050/verificar_compilado.py` | Verifica un PDF compilado: cero cadenas de proceso y índice impreso == outline | pymupdf |
+| `build_figuras_pniec.py` | `comparativa-pniec` → 4 figuras 300 dpi (paleta Aurora, coma decimal española) | matplotlib |
+| `build_pdf_pniec.py` | `comparativa-pniec.md` → PDF Aurora con figuras (importa `md2pdf.py` del skill; figuras por ancla de sección) | reportlab, pymupdf, Pillow |
+| `../auditoria/w23_auditoria_pniec.py` | Audita la comparativa contra `datos/cifras_canonicas.json`: COHERENTE, 31/31 | pymupdf |
 
 ```bash
 # verificar un PDF compilado
