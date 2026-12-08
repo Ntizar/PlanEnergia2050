@@ -28,6 +28,8 @@
   .leaflet-tile-pane { filter: invert(0.95) hue-rotate(180deg) saturate(0.65) brightness(0.9); }
   .nz-lbl { flex-wrap: wrap; max-width: 100%; }
   .nz-lbl small { opacity: .7; }
+  /* P2: en movil (<640px) la attribution (bottom-right, hasta 2 lineas) se pisa sobre la escala (bottom-left); apilar la escala por encima */
+  @media (max-width: 640px){ .leaflet-bottom.leaflet-left{ bottom: 40px; } }
 </style>
 </head>
 <body class="nz">
