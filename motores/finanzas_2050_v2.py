@@ -297,7 +297,8 @@ output = {
         'islas': 'PENDIENTE — Canarias y Baleares se redimensionarán con ERA5 real + demanda medida + H2 local',
     },
     'capex_componente': {k: round(v, 1) for k, v, _, _ in capex_items},
-    'total_capex_g': round(total_capex, 1),
+    'total_capex_g': sum(round(v, 1) for _, v, _, _ in capex_items),  # suma de componentes REDONDEADOS (canónico: 1117.0)
+    'nota_redondeo': 'El total se calcula desde los mismos componentes redondeados que se muestran (regla del motor: nunca un total que no cuadra con su propia tabla). La suma sin redondear daría 1117.1; el canónico es 1117.0.',
     'opex_anual': {k: round(v, 2) for k, v, _, _, _ in opex_items},
     'total_opex_g_año': round(total_opex, 2),
     'reposiciones': {'hasta_2050_g': round(total_repos_2050, 1)},

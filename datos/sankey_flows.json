@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "fuente_hoy": "Balance Energético de España 2024 (MITECO, ODS oficial) — datos/balance_2024_miteco.csv",
+    "fuente_2050": "datos/cifras_canonicas.json (v1.1) + docs/plan-alternativo-2050/plan-alternativo-2050.md",
+    "factura_fuente": "Ministerio de Industria, Comercio y Empresa — Informe Mensual de Comercio Exterior dic-2024 (aduanas)",
+    "conversion": "1 ktep = 11,63 GWh",
+    "medido_o_modelo": {
+      "hoy_oferta": "medido (MITECO)",
+      "hoy_demanda": "medido (MITECO)",
+      "hoy_flujos_sector": "esquemático (RAS sobre agregados MITECO)",
+      "factura": "medido (aduanas)",
+      "2050": "modelo (plan)"
+    }
+  },
+  "hoy": {
+    "anio": 2024,
+    "oferta_twh": {
+      "petroleo": 637.2,
+      "gas": 279.9,
+      "renovables": 261.5,
+      "nuclear": 165.3,
+      "carbon": 28.7,
+      "total": 1372.6
+    },
+    "oferta_ktep": {
+      "petroleo": 54784,
+      "gas": 24065,
+      "renovables": 22480,
+      "nuclear": 14211,
+      "carbon": 2470
+    },
+    "demanda_twh": {
+      "transporte": 382.3,
+      "industria": 222.1,
+      "hogares": 161.6,
+      "servicios": 128.9,
+      "agro_pesca": 31.6,
+      "no_energetico": 61.7,
+      "total": 988.2
+    },
+    "demanda_ktep": {
+      "transporte": 32870,
+      "industria": 19094,
+      "hogares": 13894,
+      "servicios": 11084,
+      "agro_pesca": 2717,
+      "no_energetico": 5307
+    },
+    "perdidas_twh": 384.4,
+    "factura_fosil_g": {
+      "petroleo_import_g": 46.252,
+      "gas_import_g": 9.77,
+      "petroleo_export_g": 24.489,
+      "gas_export_g": 1.242,
+      "fosil_import_g": 56.022,
+      "fosil_bal_neto_g": 30.291,
+      "deficit_energetico_g": 30.443
+    },
+    "matriz_flujos": {
+      "fuentes": [
+        "petroleo",
+        "gas",
+        "carbon",
+        "nuclear",
+        "renovables"
+      ],
+      "cols": [
+        "transporte",
+        "industria",
+        "hogares",
+        "servicios",
+        "agro_pesca",
+        "no_energetico",
+        "perdidas"
+      ],
+      "valores": [
+        [
+          376.9,
+          103.5,
+          27.6,
+          3.5,
+          12.6,
+          13.9,
+          99.2
+        ],
+        [
+          0.9,
+          43.2,
+          39.5,
+          24.0,
+          3.4,
+          30.8,
+          138.0
+        ],
+        [
+          0.2,
+          3.6,
+          0.1,
+          0.1,
+          0.1,
+          0.3,
+          24.2
+        ],
+        [
+          0.2,
+          18.9,
+          13.8,
+          11.6,
+          0.1,
+          0.3,
+          120.3
+        ],
+        [
+          4.1,
+          52.9,
+          80.5,
+          89.7,
+          15.4,
+          16.3,
+          2.7
+        ]
+      ]
+    }
+  },
+  "2050": {
+    "bloque": {
+      "capex_g": 1117.0,
+      "opex_g_año": 26.45,
+      "lcoe_eur_mwh": 230.0,
+      "lole_h": 0,
+      "demanda_twh": 480.0,
+      "capex_agregada_g": 783.0,
+      "lcoe_agregada_eur_mwh": 162.0,
+      "vertido_n4_media_twh": 497.6,
+      "capacidad": {
+        "eolica_gw": 254.7,
+        "solar_gw": 214.8,
+        "bombeo_gw": 250.0,
+        "bombeo_gwh": 3750.0,
+        "baterias_gw": 225.0,
+        "baterias_gwh": 900.0,
+        "h2_electrolizador_gw": 40.0,
+        "h2_almacen_gwh": 400.0,
+        "h2_turbina_gw": 40.0
+      },
+      "generacion_twh": 1023.0,
+      "vertido_twh": 502.0,
+      "vertido_pct": 49.1,
+      "perdidas_sistema_twh": 41.0
+    },
+    "generacion_twh": {
+      "eolica": 580.1,
+      "solar_fv": 357.5,
+      "hidro_neta": 85.4,
+      "total": 1023.0,
+      "nota": "eólica/FV estimadas desde capacidad del plan (CF ~26 %/~19 %); hidráulica neta = residual hasta 1.023 TWh"
+    },
+    "demanda_sectorial_twh": {
+      "industria": 150.0,
+      "hogares": 100.0,
+      "transporte": 95.0,
+      "servicios": 70.0,
+      "agro_pesca": 30.0,
+      "desalacion": 14.0,
+      "otros_h2": 21.0
+    },
+    "demanda_total_twh": 480.0
+  }
+}

@@ -47,6 +47,7 @@ Toda cifra de esta tabla sale de [`datos/cifras_canonicas.json`](datos/cifras_ca
 | Informe técnico completo (59 págs.) | El plan de ingeniería verificado: mix, almacenamiento, red, hidrógeno, sensibilidad y fuentes | [PDF](pdf/plan-renovable-2035.pdf) · [móvil](pdf/plan-renovable-2035-movil.pdf) |
 | Gantt y costes (13 págs.) | Plazos 2026–2040, factura de casas y empresas, y coste de no cerrar la fiabilidad | [PDF](pdf/gantt-y-costes.pdf) · [móvil](pdf/gantt-y-costes-movil.pdf) |
 | Plan zonal 2050 (36 págs.) | Diseño zonal: 10 zonas peninsulares e islas, emplazamiento por recurso vs demanda, finanzas | [PDF](pdf/plan-alternativo-2050.pdf) · [móvil](pdf/plan-alternativo-2050-movil.pdf) |
+| Sankey: el sistema hoy (2024) y 2050 (8 págs.) | Comparativa visual del balance energético y del plan zonal: factura fósil, ahorro neto y payback | [PDF](docs/sankey-energia-espana.pdf) · [móvil](docs/sankey-energia-espana-movil.pdf) · [MD](docs/sankey-energia-espana.md) |
 | Fuentes markdown | Auditar cada cifra línea a línea | [`docs/`](docs/) |
 | Estudio de interconexión con Italia | Interconexión con la península italiana | [MD](docs/estudio-interconexion-italia.md) |
 
@@ -56,7 +57,7 @@ Toda cifra de esta tabla sale de [`datos/cifras_canonicas.json`](datos/cifras_ca
 docs/        Documentos finales (markdown) y scripts de compilación a PDF
 datos/       La fuente única de cifras y los datos de las simulaciones
 motores/     Motores de simulación, barridos, finanzas y descarga de datos
-figuras/     Todas las figuras (2035, gantt y costes, 2050)
+figuras/     Todas las figuras (2035, gantt y costes, 2050 y sankey)
 pdf/         Los ocho PDFs compilados (cuatro documentos + versión móvil)
 auditoria/   Scripts e informes de la auditoría automática de coherencia
 ```

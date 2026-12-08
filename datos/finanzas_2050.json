@@ -19,7 +19,8 @@
     "Subestaciones (20 pos. 400 kV)": 0.0,
     "Desalación (4,7 Mm3/día)": 9.3
   },
-  "total_capex_g": 1117.1,
+  "total_capex_g": 1117.0,
+  "nota_redondeo": "El total se calcula desde los mismos componentes redondeados que se muestran (regla del motor: nunca un total que no cuadra con su propia tabla). La suma sin redondear daría 1117.1; el canónico es 1117.0.",
   "opex_anual": {
     "Eólica O&M": 7.15,
     "FV O&M": 2.9,
