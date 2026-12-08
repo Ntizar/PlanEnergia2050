@@ -8,11 +8,11 @@
 
 ## 0. Resumen ejecutivo (la tesis en cinco líneas)
 
-1. **Los dos planes alcanzan fiabilidad — pero bajo hipótesis distintas.** El PNIEC declara LOLE 0 h y EENS 0 (REE, Anexo D) sobre 35 años climáticos 1982-2016 y una demanda de 290-294 TWh. El sistema modelado alcanza 0 h en la península sobre ERA5 2021-2025 y 480 TWh.
-2. **La diferencia no es «quién falla», es CON QUÉ se compra la firmeza.** El PNIEC la compra con gas (26,6 GW de ciclo combinado + 3,2 GW nuclear, 27-36 TWh/año de térmica) y poco almacén. El sistema modelado la compra con sobrecapacidad renovable y almacenamiento masivo, pagando un ~49 % de vertido. Ninguno es gratis.
-3. **Recomprobada la fiabilidad del PNIEC con nuestra muestra y nuestra demanda, no alcanza 0 h.** Con ERA5 2021-2025 (que incluye la sequía de 2022 y calmanzas extremas ausentes en 1982-2016) y 302 TWh, el mix PNIEC da 93-185 h de LOLE (nacional) y 60-67 h por zona (zonal). No es un error del PNIEC: es el efecto de la muestra climática, la demanda y la operación del almacén, todo declarado.
-4. **El PNIEC no aguanta la electrificación total.** A 480 TWh su mix colapsa (2.260-2.627 h de LOLE nacional) aunque el gas trabaje 123-141 TWh/año. El sistema modelado da 0 h a esa misma demanda.
-5. **El sistema modelado cuesta más, no menos.** 1.117,0 G€ (sistema eléctrico, 2026-2050) frente a ~166,3 G€ de la parte eléctrica del PNIEC (2021-2030, precios constantes 2014). Sirve un 34-59 % más de demanda, sin gas ni nuclear en operación, y con el almacenamiento que eso exige.
+1. **El PNIEC declara 0 h con su método y su muestra; con nuestro motor y ERA5 2021-2025 no se reproduce.** REE (Anexo D) declara LOLE 0 h y EENS 0 sobre 35 años climáticos 1982-2016 y 290-294 TWh. Reejecutado su mix con nuestro motor sobre ERA5 2021-2025 y 302 TWh (final 273.805 + pérdidas 28.069 GWh, tabla A.20 p.514), da **93-183 h**. Las causas verificadas están en la sección 2.
+2. **El déficit es de firmeza del PNIEC, no un artefacto nuestro: es robusto a la hidrología y al almacén.** Darle su hidrología de tabla fija (28.764 GWh/año) lo **empeora** (223 h); darle un almacén generoso (1.600 GWh con H2) apenas lo mejora (172 h); solo desaparece al **doblar la firmeza de gas** (53,2 GW → 0 h). Sus 26,6 GW de ciclo combinado + 3,2 GW nuclear no bastan para las calmanzas del clima 2021-2025.
+3. **La diferencia no es «quién falla», es CON QUÉ se compra la firmeza.** El PNIEC la compra con gas (26,6 GW CICL, 27-36 TWh/año de térmica) y poco almacén. El sistema modelado la compra con sobrecapacidad renovable + almacenamiento masivo, pagando ~49 % de vertido — y alcanza **0 h con la misma muestra dura**, a 302 y a 480 TWh.
+4. **El modelo no está amañado: reproduce el vertido que el propio PNIEC declara.** Vertido simulado 19-39 TWh/año (27,2 TWh en 2023) frente a los **21,7 TWh (7,3 %)** que declara REE (p.630). La diferencia es explicable (perímetro y muestra).
+5. **El sistema modelado cuesta más, no menos, y sirve más demanda.** 1.117,0 G€ (sistema eléctrico, 2026-2050) frente a ~166,3 G€ de la parte eléctrica del PNIEC (2021-2030, precios 2014): **3,6× el plan entero**. Sirve un 34-59 % más de demanda sin gas ni nuclear en operación; el PNIEC colapsa a 480 TWh (2.260-2.627 h).
 
 ---
 
@@ -94,11 +94,11 @@ Se tomó el mix PNIEC (Tabla 2.5) y se simuló con el motor del sistema modelado
 | Sistema modelado 2050 | 480 | 0 · 0 · 0 · 0 · 0 | **0 h** | **Sí** |
 | Sistema modelado 2050 | 302 | 0 · 0 · 0 · 0 · 0 | **0 h** | **Sí** |
 
-**Lectura honesta:** el mix PNIEC **no reproduce 0 h** con la muestra 2021-2025 y 302 TWh. La causa no es un fallo del PNIEC sino tres diferencias declaradas:
+**Lectura honesta:** el mix PNIEC **no reproduce 0 h** con la muestra 2021-2025 y 302 TWh. La sensibilidad de la sección 2.4 identifica la causa: es de **firmeza**, robusta a las hipótesis de hidrología y almacén. Tres diferencias declaradas, por orden de peso:
 
-1. **Muestra climática:** REE usa 1982-2016 (35 años, sin la sequía de 2022 ni las calmanzas de 2021/2025); nosotros 2021-2025 (5 años, los más adversos de la serie). parte de la diferencia se explica por aquí.
-2. **Demanda:** REE supuso 290-294 TWh; nosotros 302 TWh (final + pérdidas, Tabla A.20).
-3. **Operación del almacén y despacho:** el PNIEC no publica la composición ni los GWh de su almacén (p.79); se mapeó con bracket (central/bajo) y el resultado apenas cambia entre ambos (183 vs 185 h), porque el déficit es **potencia-limitado en calmanzas prolongadas**, no energía-limitado: el gas (26,6 GW) cubre casi todo, pero no el pico de una calma eólica extrema.
+1. **Firmeza (causa determinante):** los 26,6 GW de ciclo combinado + 3,2 GW nuclear no bastan para los picos en calma del clima 2021-2025. Doblada la firmeza de gas (53,2 GW) el LOLE cae a 0 h. Darle hidrología de tabla fija lo empeora (223 h) y un almacén generoso apenas lo mejora (172 h): es **potencia-limitado, no energía-limitado**.
+2. **Muestra climática:** REE usa 1982-2016 (35 años, sin la sequía de 2022 ni las calmanzas de 2021/2025); nosotros 2021-2025 (los más adversos de la serie). REE alcanza 0 h con una muestra más benigna; bajo el clima reciente más duro, el margen de firmeza del PNIEC es más corto.
+3. **Demanda:** REE supuso 290-294 TWh; nosotros 302 TWh (final + pérdidas, tabla A.20) — algo más alta, así que nuestra recomprobación es más exigente que la suya propia.
 
 **Lo que sí coincide:** el vertido. La simulación PNIEC da 19-39 TWh/año de excedentes (2023: 27,2 TWh), del mismo orden que los **21,7 TWh (7,3 %)** que declara REE (p.630). En excedentes, PNIEC y recomprobación son coherentes.
 
@@ -115,6 +115,23 @@ Se tomó el mix PNIEC (Tabla 2.5) y se simuló con el motor del sistema modelado
 | LOLE (nacional, 2021-2025) | 93-185 h | 0 h |
 
 **Ninguno es gratis.** El PNIEC compra firmeza con gas: CAPEX bajo, pero combustible, emisiones y una fiabilidad que depende de que el gas esté disponible y que la muestra climática no traiga calmas peores que las de 1982-2016. El sistema modelado compra firmeza con sobrecapacidad y almacén: 0 h sin fósil, pero pagando un ~49 % de vertido y un CAPEX mucho mayor.
+
+### 2.4 Sensibilidad: ¿el déficit es nuestro o suyo?
+
+El déficit del PNIEC podría ser un artefacto de cómo hemos montado su sistema. Tres sensitivas lo descartan (mix PNIEC, 302 TWh, ERA5 2021-2025):
+
+| Corrida | LOLE peor año | ¿Cumple 1,5 h? |
+|---|---:|:--:|
+| Hidrología REE medida (referencia) | 183 h | No |
+| **Hidrología de tabla FIJA 28.764 GWh/año** (tabla A.19) | **223 h** | No |
+| **Almacén MUY generoso** (1.600 GWh, con H2) | **172 h** | No |
+| **Firmeza DOBLADA** (53,2 GW gas) | **0 h** | **Sí** |
+
+- **Darle su hidrología de tabla lo empeora** (223 h vs 183 h): el déficit no lo causa la hidrología seca. En 2024 (hidrología 30.117 GWh, sobre la media) el déficit es mayor (223 h) — lo causan las calmanzas (dunkelness), no la sequía.
+- **Un almacén absurdo apenas lo mejora** (172 h vs 183 h): el déficit no lo causa la falta de energía almacenada. Es potencia-limitado, no energía-limitado.
+- **Solo desaparece doblando el gas** (53,2 GW → 0 h): la restricción es la firmeza. Los 26,6 GW CICL + 3,2 GW nuclear del PNIEC no bastan para los picos en calma del clima 2021-2025.
+
+**Conclusión:** el déficit es propiedad del mix del PNIEC (firmeza), robusto a las hipótesis de hidrología y almacén. No es un artefacto nuestro. REE alcanza 0 h con una muestra más benigna (1982-2016); con el clima reciente más duro, el margen de firmeza del PNIEC es más corto. Esta es la causa verificada que referencia la sección 0.
 
 ---
 
@@ -228,7 +245,7 @@ El PNIEC ya prevé **5 GW de interconexión con Francia en 2030 y 8 GW en 2035**
 
 El PNIEC 2030 y el sistema modelado persiguen el mismo fin —fiabilidad— por caminos opuestos. El PNIEC lo logra (bajo sus hipótesis) **manteniendo gas y nuclear y comprando firmeza con combustible**; el sistema modelado lo logra **sin fósil, comprando firmeza con sobrecapacidad y almacén, y pagando vertido y CAPEX**.
 
-Recomprobada la fiabilidad del PNIEC con la muestra climática más adversa reciente (2021-2025) y su propia demanda, **no alcanza 0 h** (93-185 h nacional; 60-67 h por zona): no porque el plan sea inviable, sino porque su firmeza depende de una muestra climática más benigna y de un gas siempre disponible. A demanda de electrificación total (480 TWh), el mix PNIEC colapsa y el sistema modelado aguanta.
+Recomprobada la fiabilidad del PNIEC con la muestra climática más adversa reciente (2021-2025) y su propia demanda, **no alcanza 0 h** (93-183 h nacional; 60-67 h por zona). No es porque el plan sea inviable, sino por su margen de firmeza bajo el clima reciente más duro: la sensibilidad (sección 2.4) muestra que el déficit es **robusto a la hidrología y al almacén, y solo se resuelve doblando la firmeza de gas** — es potencia-limitado, no un artefacto de nuestra montaje. REE alcanza 0 h con una muestra más benigna (1982-2016). A demanda de electrificación total (480 TWh), el mix PNIEC colapsa y el sistema modelado aguanta.
 
 El sistema modelado **cuesta más** (1.117,0 G€ frente a ~166,3 G€ de la parte eléctrica del PNIEC) y **sirve más demanda** (480 frente a 302 TWh). Esa es la comparación honesta: no «quién invierte menos», sino **qué se compra con ese dinero** — firmeza con gas y emisiones, o firmeza con renovables, almacén y vertido.
 

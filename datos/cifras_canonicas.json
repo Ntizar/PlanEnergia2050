@@ -1,1057 +1,1110 @@
 {
- "metadata": {
-  "fuente": "cifras_canonicas.json — UNA FUENTE DE CIFRAS. Si un número está en un documento, debe coincidir con este JSON.",
-  "metodo_lcoe": "CRF(6%, vida_tecnología) por componente, E_anual = 480 TWh (2050) o 430 TWh (2035), reposiciones implícitas en CRF.",
-  "metodo_coste_propiedad": "CAPEX + reposiciones EXPLÍCITAS (perfil escalonado) + OPEX. El LCOE usa CRF con reposiciones IMPLÍCITAS; el coste de propiedad suma reposiciones reales por año. Son dos métricas distintas, no se cuenta dos veces lo mismo.",
-  "ambito": {
-   "peninsula": "todo lo peninsular (islas pendientes)",
-   "nacional": "incluye islas",
-   "plan_2035": "plan renovable 2035 (demanda 430 TWh central, 480 TWh alto)",
-   "plan_2050": "plan renovable 2050 (demanda 480 TWh, diseño zonal)"
+  "metadata": {
+    "fuente": "cifras_canonicas.json — UNA FUENTE DE CIFRAS. Si un número está en un documento, debe coincidir con este JSON.",
+    "metodo_lcoe": "CRF(6%, vida_tecnología) por componente, E_anual = 480 TWh (2050) o 430 TWh (2035), reposiciones implícitas en CRF.",
+    "metodo_coste_propiedad": "CAPEX + reposiciones EXPLÍCITAS (perfil escalonado) + OPEX. El LCOE usa CRF con reposiciones IMPLÍCITAS; el coste de propiedad suma reposiciones reales por año. Son dos métricas distintas, no se cuenta dos veces lo mismo.",
+    "ambito": {
+      "peninsula": "todo lo peninsular (islas pendientes)",
+      "nacional": "incluye islas",
+      "plan_2035": "plan renovable 2035 (demanda 430 TWh central, 480 TWh alto)",
+      "plan_2050": "plan renovable 2050 (demanda 480 TWh, diseño zonal)"
+    },
+    "version": "1.1",
+    "fecha": "2026-12-07"
   },
-  "version": "1.1",
-  "fecha": "2026-12-07"
- },
- "lcoe": {
-  "distribuido_zonal_f40_s15g0": {
-   "valor": 230.0,
-   "unidad": "€/MWh",
-   "metodo": "CRF 6% por tecnología, 480 TWh común, reposiciones implícitas CRF",
-   "fuente": "lcoe_canonico.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula",
-   "notas": "0 h peninsular, islas pendientes. Más caro que A pero único que cumple zonal."
-  },
-  "agregada_candidata_a": {
-   "valor": 162.0,
-   "unidad": "€/MWh",
-   "metodo": "CRF 6% por tecnología, 480 TWh común",
-   "fuente": "costes_distribuido.py + lcoe_canonico.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "0 h nacional, no zonal. Capex total 783 G€."
-  },
-  "nuclear_25gw": {
-   "valor": 98.0,
-   "unidad": "€/MWh",
-   "metodo": "CRF 6% por tecnología, 480 TWh común, nuclear 40 años",
-   "fuente": "lcoe_canonico.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "21 h LOLE (falla). Coste real c/ déficit: 119 €/MWh. UNA SOLA CIFRA."
-  },
-  "iea_7gw_año": {
-   "valor": 51.0,
-   "unidad": "€/MWh",
-   "metodo": "CRF 6%, 30 años, 480 TWh",
-   "fuente": "lcoe_canonico.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "1.398 h LOLE (fracasa). Coste real c/ déficit: 1.384 €/MWh."
-  },
-  "no_hacer_nada": {
-   "valor": null,
-   "unidad": "N/A",
-   "metodo": "no aplica LCOE (déficit estructural)",
-   "fuente": "modelo zonal stress test",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "Coste déficit: ~640 G€/año (aproximado). Parque actual vs demanda revelada."
-  }
- },
- "capex": {
-  "distribuido_zonal_f40_s15g0": {
-   "total_g": 1117.0,
-   "unidad": "G€",
-   "metodo": "suma de componentes × CRF(vida)",
-   "fuente": "finanzas_2050_v2.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula",
-   "componentes": {
-    "eolica_nueva": {
-     "gw": 254.7,
-     "eur_kw": 890,
-     "g": 226.7,
-     "fuente": "IRENA 2023",
-     "nota": "mid 781-1000 €/kW"
+  "lcoe": {
+    "distribuido_zonal_f40_s15g0": {
+      "valor": 230.0,
+      "unidad": "€/MWh",
+      "metodo": "CRF 6% por tecnología, 480 TWh común, reposiciones implícitas CRF",
+      "fuente": "lcoe_canonico.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula",
+      "notas": "0 h peninsular, islas pendientes. Más caro que A pero único que cumple zonal."
     },
-    "solar_nueva": {
-     "gw": 214.8,
-     "eur_kw": 746,
-     "g": 160.2,
-     "fuente": "IRENA 2023",
-     "nota": "mid 642-851 €/kW"
+    "agregada_candidata_a": {
+      "valor": 162.0,
+      "unidad": "€/MWh",
+      "metodo": "CRF 6% por tecnología, 480 TWh común",
+      "fuente": "costes_distribuido.py + lcoe_canonico.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "0 h nacional, no zonal. Capex total 783 G€."
     },
-    "bomb_eo_marino": {
-     "gw": 87.5,
-     "gwh": 1313,
-     "eur_kw": 2500,
-     "g": 218.8,
-     "fuente": "JRC 2024",
-     "nota": "mid 1.500-2.500 €/kW"
+    "nuclear_25gw": {
+      "valor": 98.0,
+      "unidad": "€/MWh",
+      "metodo": "CRF 6% por tecnología, 480 TWh común, nuclear 40 años",
+      "fuente": "lcoe_canonico.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "21 h LOLE (falla). Coste real c/ déficit: 119 €/MWh. UNA SOLA CIFRA."
     },
-    "bomb_eo_cerrado": {
-     "gw": 162.5,
-     "gwh": 2437,
-     "eur_kw": 1500,
-     "g": 243.8,
-     "fuente": "IDAE 2024",
-     "nota": "mid 800-1.500 €/kW"
+    "iea_7gw_año": {
+      "valor": 51.0,
+      "unidad": "€/MWh",
+      "metodo": "CRF 6%, 30 años, 480 TWh",
+      "fuente": "lcoe_canonico.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "1.398 h LOLE (fracasa). Coste real c/ déficit: 1.384 €/MWh."
     },
-    "baterias": {
-     "gwh": 900,
-     "gw": 225,
-     "eur_kwh": 153,
-     "g": 137.7,
-     "fuente": "BloombergNEF 2024",
-     "nota": "mid 128-178 €/kWh"
-    },
-    "h2_electrolizador": {
-     "gw": 40,
-     "eur_kw": 600,
-     "g": 24.0,
-     "fuente": "IEA 2024 / Hydrogen Europe 2023"
-    },
-    "h2_almacen": {
-     "gwh": 400,
-     "eur_kwh": 75,
-     "g": 30.0,
-     "fuente": "IEA 2024"
-    },
-    "h2_turbina": {
-     "gw": 40,
-     "eur_kw": 1000,
-     "g": 40.0,
-     "fuente": "IEA 2024",
-     "nota": "mid 800-1.200 €/kW"
-    },
-    "red_base": {
-     "g": 24.0,
-     "fuente": "costes_distribuido.py",
-     "nota": "REE + refuerzo distribuido"
-    },
-    "red_refuerzo_aerea": {
-     "km": 2000,
-     "eur_km": 574744,
-     "g": 1.1,
-     "fuente": "CNMC Circ. 7/2025 TI-002P"
-    },
-    "red_refuerzo_sub": {
-     "km": 800,
-     "eur_km": 1802928,
-     "g": 1.4,
-     "fuente": "CNMC Circ. 7/2025 TI-012P"
-    },
-    "red_subestaciones": {
-     "pos": 20,
-     "eur_pos": 1075226,
-     "g": 0.02,
-     "fuente": "CNMC Circ. 7/2025 TI-090P"
-    },
-    "desalacion": {
-     "m3_dia": 4666000,
-     "eur_m3d": 2000,
-     "g": 9.3,
-     "fuente": "IDAE 2024 / REE",
-     "nota": "4,7 Mm³/día = 14 TWh/año"
+    "no_hacer_nada": {
+      "valor": null,
+      "unidad": "N/A",
+      "metodo": "no aplica LCOE (déficit estructural)",
+      "fuente": "modelo zonal stress test",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "Coste déficit: ~640 G€/año (aproximado). Parque actual vs demanda revelada."
     }
-   }
   },
-  "agregada_candidata_a": {
-   "total_g": 783.0,
-   "unidad": "G€",
-   "fuente": "costes_distribuido.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "mid 785 (rango 646-924). Bombeo agregado más barato que distribuido."
-  }
- },
- "opex": {
-  "distribuido_zonal_f40_s15g0": {
-   "total_g_año": 26.45,
-   "unidad": "G€/año",
-   "metodo": "O&M fijo + variable por componente",
-   "fuente": "finanzas_2050_v2.py",
-   "año": 2050,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula",
-   "componentes": {
-    "eolica_om": {
-     "g_año": 7.15,
-     "tipo": "fijo",
-     "fuente": "IRENA 2023",
-     "nota": "25 €/kW·año × 286 GW"
+  "capex": {
+    "distribuido_zonal_f40_s15g0": {
+      "total_g": 1117.0,
+      "unidad": "G€",
+      "metodo": "suma de componentes × CRF(vida)",
+      "fuente": "finanzas_2050_v2.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula",
+      "componentes": {
+        "eolica_nueva": {
+          "gw": 254.7,
+          "eur_kw": 890,
+          "g": 226.7,
+          "fuente": "IRENA 2023",
+          "nota": "mid 781-1000 €/kW"
+        },
+        "solar_nueva": {
+          "gw": 214.8,
+          "eur_kw": 746,
+          "g": 160.2,
+          "fuente": "IRENA 2023",
+          "nota": "mid 642-851 €/kW"
+        },
+        "bomb_eo_marino": {
+          "gw": 87.5,
+          "gwh": 1313,
+          "eur_kw": 2500,
+          "g": 218.8,
+          "fuente": "JRC 2024",
+          "nota": "mid 1.500-2.500 €/kW"
+        },
+        "bomb_eo_cerrado": {
+          "gw": 162.5,
+          "gwh": 2437,
+          "eur_kw": 1500,
+          "g": 243.8,
+          "fuente": "IDAE 2024",
+          "nota": "mid 800-1.500 €/kW"
+        },
+        "baterias": {
+          "gwh": 900,
+          "gw": 225,
+          "eur_kwh": 153,
+          "g": 137.7,
+          "fuente": "BloombergNEF 2024",
+          "nota": "mid 128-178 €/kWh"
+        },
+        "h2_electrolizador": {
+          "gw": 40,
+          "eur_kw": 600,
+          "g": 24.0,
+          "fuente": "IEA 2024 / Hydrogen Europe 2023"
+        },
+        "h2_almacen": {
+          "gwh": 400,
+          "eur_kwh": 75,
+          "g": 30.0,
+          "fuente": "IEA 2024"
+        },
+        "h2_turbina": {
+          "gw": 40,
+          "eur_kw": 1000,
+          "g": 40.0,
+          "fuente": "IEA 2024",
+          "nota": "mid 800-1.200 €/kW"
+        },
+        "red_base": {
+          "g": 24.0,
+          "fuente": "costes_distribuido.py",
+          "nota": "REE + refuerzo distribuido"
+        },
+        "red_refuerzo_aerea": {
+          "km": 2000,
+          "eur_km": 574744,
+          "g": 1.1,
+          "fuente": "CNMC Circ. 7/2025 TI-002P"
+        },
+        "red_refuerzo_sub": {
+          "km": 800,
+          "eur_km": 1802928,
+          "g": 1.4,
+          "fuente": "CNMC Circ. 7/2025 TI-012P"
+        },
+        "red_subestaciones": {
+          "pos": 20,
+          "eur_pos": 1075226,
+          "g": 0.02,
+          "fuente": "CNMC Circ. 7/2025 TI-090P"
+        },
+        "desalacion": {
+          "m3_dia": 4666000,
+          "eur_m3d": 2000,
+          "g": 9.3,
+          "fuente": "IDAE 2024 / REE",
+          "nota": "4,7 Mm³/día = 14 TWh/año"
+        }
+      }
     },
-    "solar_om": {
-     "g_año": 2.9,
-     "tipo": "fijo",
-     "fuente": "IRENA 2023",
-     "nota": "12 €/kW·año × 242 GW"
-    },
-    "bomb_eo_om": {
-     "g_año": 11.25,
-     "tipo": "fijo",
-     "fuente": "JRC 2024",
-     "nota": "45 €/kW·año × 250 GW"
-    },
-    "baterias_om": {
-     "g_año": 2.75,
-     "tipo": "variable",
-     "fuente": "BloombergNEF 2024",
-     "nota": "2% CAPEX/año"
-    },
-    "h2_om": {
-     "g_año": 1.0,
-     "tipo": "fijo",
-     "fuente": "IEA 2024",
-     "nota": "10+15 €/kW·año × 80 GW"
-    },
-    "h2_almacen_om": {
-     "g_año": 0.4,
-     "tipo": "fijo",
-     "fuente": "IEA 2024",
-     "nota": "1 €/kWh·año"
-    },
-    "red_peajes": {
-     "g_año": 0.4,
-     "tipo": "variable",
-     "fuente": "CNMC Circ. 7/2025",
-     "nota": "1,5% CAPEX/año"
-    },
-    "desal_om": {
-     "g_año": 0.6,
-     "tipo": "variable",
-     "fuente": "IDAE 2024 / REE",
-     "nota": "0,35 €/m³"
+    "agregada_candidata_a": {
+      "total_g": 783.0,
+      "unidad": "G€",
+      "fuente": "costes_distribuido.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "mid 785 (rango 646-924). Bombeo agregado más barato que distribuido."
     }
-   }
-  }
- },
- "reposiciones": {
-  "distribuido_zonal_f40_s15g0": {
-   "perfil_escalonado": true,
-   "por_componente": {
-    "baterias": {
-     "vida_anos": 12,
-     "cfr": 0.1193,
-     "reemplazo": "cada 12 años",
-     "hasta_2050_g": 245.3,
-     "hasta_2060_g": 245.3,
-     "fuente": "CRF(6%,12)"
-    },
-    "h2_electrolizador": {
-     "vida_anos": 15,
-     "cfr": 0.103,
-     "reemplazo": "cada 15 años",
-     "hasta_2050_g": 24.0,
-     "hasta_2060_g": 24.0,
-     "fuente": "CRF(6%,15)"
-    },
-    "h2_turbina": {
-     "vida_anos": 30,
-     "reemplazo": "cada 30 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,30)"
-    },
-    "eolica": {
-     "vida_anos": 25,
-     "reemplazo": "cada 25 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,25)"
-    },
-    "solar": {
-     "vida_anos": 30,
-     "reemplazo": "cada 30 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,30)"
-    },
-    "bomb_eo": {
-     "vida_anos": 60,
-     "reemplazo": "cada 60-80 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,60-80)"
-    },
-    "red": {
-     "vida_anos": 40,
-     "reemplazo": "cada 40 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,40)"
-    },
-    "desal": {
-     "vida_anos": 30,
-     "reemplazo": "cada 30 años",
-     "hasta_2050_g": 0,
-     "hasta_2060_g": 0,
-     "fuente": "CRF(6%,30)"
+  },
+  "opex": {
+    "distribuido_zonal_f40_s15g0": {
+      "total_g_año": 26.45,
+      "unidad": "G€/año",
+      "metodo": "O&M fijo + variable por componente",
+      "fuente": "finanzas_2050_v2.py",
+      "año": 2050,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula",
+      "componentes": {
+        "eolica_om": {
+          "g_año": 7.15,
+          "tipo": "fijo",
+          "fuente": "IRENA 2023",
+          "nota": "25 €/kW·año × 286 GW"
+        },
+        "solar_om": {
+          "g_año": 2.9,
+          "tipo": "fijo",
+          "fuente": "IRENA 2023",
+          "nota": "12 €/kW·año × 242 GW"
+        },
+        "bomb_eo_om": {
+          "g_año": 11.25,
+          "tipo": "fijo",
+          "fuente": "JRC 2024",
+          "nota": "45 €/kW·año × 250 GW"
+        },
+        "baterias_om": {
+          "g_año": 2.75,
+          "tipo": "variable",
+          "fuente": "BloombergNEF 2024",
+          "nota": "2% CAPEX/año"
+        },
+        "h2_om": {
+          "g_año": 1.0,
+          "tipo": "fijo",
+          "fuente": "IEA 2024",
+          "nota": "10+15 €/kW·año × 80 GW"
+        },
+        "h2_almacen_om": {
+          "g_año": 0.4,
+          "tipo": "fijo",
+          "fuente": "IEA 2024",
+          "nota": "1 €/kWh·año"
+        },
+        "red_peajes": {
+          "g_año": 0.4,
+          "tipo": "variable",
+          "fuente": "CNMC Circ. 7/2025",
+          "nota": "1,5% CAPEX/año"
+        },
+        "desal_om": {
+          "g_año": 0.6,
+          "tipo": "variable",
+          "fuente": "IDAE 2024 / REE",
+          "nota": "0,35 €/m³"
+        }
+      }
     }
-   }
-  }
- },
- "coste_propiedad": {
-  "distribuido_zonal_f40_s15g0": {
-   "capex_instalacion_2026_2050_g": 1117.0,
-   "capex_reposiciones_2051_2060_g": 245.3,
-   "opex_2026_2060_g": 588.0,
-   "total_2026_2060_g": 1950.3,
-   "unidad": "G€",
-   "metodo": "CAPEX + reposiciones + OPEX (todos a valor presente 6%)",
-   "fuente": "finanzas_2050_v2.py",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula",
-   "notas": "Base grid 24 G€ incluida en capex_instalacion. Reposiciones: perfil escalonado (cada lote se reemplaza al final de su vida)."
-  }
- },
- "factura": {
-  "hogar": {
-   "consumo_kwh_año": 3600,
-   "c_kwh": 16.05,
-   "energia_c_kwh": 11.24,
-   "red_c_kwh": 2.02,
-   "impuestos_c_kwh": 2.79,
-   "total_eur_año": 578.0,
-   "total_eur_mens": 48.2,
-   "metodo": "LCOE 11,24 + red 2,02 + impuestos 2,79 = 16,05 c€/kWh",
-   "fuente": "cifras_canonicas.json",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula"
   },
-  "empresa": {
-   "consumo_mwh_año": 50,
-   "c_kwh": 16.05,
-   "total_eur_año": 8025.0,
-   "total_eur_mens": 668.8,
-   "metodo": "LCOE + red + impuestos (misma base)",
-   "fuente": "cifras_canonicas.json",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "peninsula",
-   "notas": "50 MWh/año, consumo empresarial típico."
-  }
- },
- "demanda": {
-  "espana_2050_twh": 480.0,
-  "unidad": "TWh/año",
-  "fuente": "modelo plan 2050",
-  "año": 2050,
-  "medido_o_modelo": "modelo",
-  "ambito": "nacional",
-  "notas": "Demanda modelada (480 TWh, KW_HAB_PICO 2,0)."
- },
- "lole": {
-  "distribuido_zonal_f40_s15g0_peninsula": {
-   "h": 0,
-   "unidad": "horas/año",
-   "notas": "10/10 peninsulares a 0 h en 2021-2025. Canarias y Baleares pendientes (islas)."
+  "reposiciones": {
+    "distribuido_zonal_f40_s15g0": {
+      "perfil_escalonado": true,
+      "por_componente": {
+        "baterias": {
+          "vida_anos": 12,
+          "cfr": 0.1193,
+          "reemplazo": "cada 12 años",
+          "hasta_2050_g": 245.3,
+          "hasta_2060_g": 245.3,
+          "fuente": "CRF(6%,12)"
+        },
+        "h2_electrolizador": {
+          "vida_anos": 15,
+          "cfr": 0.103,
+          "reemplazo": "cada 15 años",
+          "hasta_2050_g": 24.0,
+          "hasta_2060_g": 24.0,
+          "fuente": "CRF(6%,15)"
+        },
+        "h2_turbina": {
+          "vida_anos": 30,
+          "reemplazo": "cada 30 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,30)"
+        },
+        "eolica": {
+          "vida_anos": 25,
+          "reemplazo": "cada 25 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,25)"
+        },
+        "solar": {
+          "vida_anos": 30,
+          "reemplazo": "cada 30 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,30)"
+        },
+        "bomb_eo": {
+          "vida_anos": 60,
+          "reemplazo": "cada 60-80 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,60-80)"
+        },
+        "red": {
+          "vida_anos": 40,
+          "reemplazo": "cada 40 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,40)"
+        },
+        "desal": {
+          "vida_anos": 30,
+          "reemplazo": "cada 30 años",
+          "hasta_2050_g": 0,
+          "hasta_2060_g": 0,
+          "fuente": "CRF(6%,30)"
+        }
+      }
+    }
   },
-  "nuclear_25gw_480twh": {
-   "h": 21,
-   "unidad": "horas/año",
-   "notas": "Falla a 480 TWh (LOLE 21 h > 1,5 h objetivo)."
+  "coste_propiedad": {
+    "distribuido_zonal_f40_s15g0": {
+      "capex_instalacion_2026_2050_g": 1117.0,
+      "capex_reposiciones_2051_2060_g": 245.3,
+      "opex_2026_2060_g": 588.0,
+      "total_2026_2060_g": 1950.3,
+      "unidad": "G€",
+      "metodo": "CAPEX + reposiciones + OPEX (todos a valor presente 6%)",
+      "fuente": "finanzas_2050_v2.py",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula",
+      "notas": "Base grid 24 G€ incluida en capex_instalacion. Reposiciones: perfil escalonado (cada lote se reemplaza al final de su vida)."
+    }
   },
-  "iea_7gw_año": {
-   "h": 1398,
-   "unidad": "horas/año",
-   "notas": "Fracasa (LOLE 1.398 h >> 1,5 h)."
-  }
- },
- "tecnologia": {
-  "capacidad_instalada": {
-   "eolica_nueva_gw": 254.7,
-   "solar_nueva_gw": 214.8,
-   "bomb_eo_marino_gw": 87.5,
-   "bomb_eo_cerrado_gw": 162.5,
-   "bomb_eo_total_gw": 250.0,
-   "bomb_eo_total_gwh": 3750.0,
-   "baterias_gw": 225.0,
-   "baterias_gwh": 900.0,
-   "h2_electrolizador_gw": 40.0,
-   "h2_almacen_gwh": 400.0,
-   "h2_turbina_gw": 40.0,
-   "red_km_aerea": 2000,
-   "red_km_sub": 800,
-   "red_subestaciones_pos": 20,
-   "desal_m3_dia": 4666000,
-   "notas": "Capacidades del plan distribuido f40_s15g0 (peninsular)."
-  }
- },
- "vidas_util": {
-  "eolica": 25,
-  "solar": 30,
-  "bomb_eo_marino": 80,
-  "bomb_eo_cerrado": 60,
-  "baterias": 12,
-  "h2_electrolizador": 15,
-  "h2_almacen": 40,
-  "h2_turbina": 30,
-  "red": 40,
-  "desal": 30,
-  "nuclear": 40,
-  "fuente": "documento §2, tabla vidas útiles 2050"
- },
- "plan_2035": {
+  "factura": {
+    "hogar": {
+      "consumo_kwh_año": 3600,
+      "c_kwh": 16.05,
+      "energia_c_kwh": 11.24,
+      "red_c_kwh": 2.02,
+      "impuestos_c_kwh": 2.79,
+      "total_eur_año": 578.0,
+      "total_eur_mens": 48.2,
+      "metodo": "LCOE 11,24 + red 2,02 + impuestos 2,79 = 16,05 c€/kWh",
+      "fuente": "cifras_canonicas.json",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula"
+    },
+    "empresa": {
+      "consumo_mwh_año": 50,
+      "c_kwh": 16.05,
+      "total_eur_año": 8025.0,
+      "total_eur_mens": 668.8,
+      "metodo": "LCOE + red + impuestos (misma base)",
+      "fuente": "cifras_canonicas.json",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "peninsula",
+      "notas": "50 MWh/año, consumo empresarial típico."
+    }
+  },
   "demanda": {
-   "central_twh": 430.0,
-   "alto_twh": 480.0,
-   "rango_twh": [
-    377,
-    480
-   ],
-   "fuente": "EY/IIT escenario alto; 430 TWh central (documento del plan 2035)",
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional"
+    "espana_2050_twh": 480.0,
+    "unidad": "TWh/año",
+    "fuente": "modelo plan 2050",
+    "año": 2050,
+    "medido_o_modelo": "modelo",
+    "ambito": "nacional",
+    "notas": "Demanda modelada (480 TWh, KW_HAB_PICO 2,0)."
   },
-  "presupuesto": {
-   "total_g": [
-    255.0,
-    454.0
-   ],
-   "unidad": "G€",
-   "configuracion": "electrolizadores 25 GW, almacén H₂ 2.500 GWh, turbinas 45 GW, red 3,0-5,2 G€",
-   "fuente": "presupuesto_v2.json (scratch/plan2035/)",
-   "año": 2026,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "componentes": {
-    "eolica_terrestre_nueva": {
-     "gw": 53,
-     "g": [
-      50.9,
-      64.1
-     ],
-     "fuente": "IRENA 2024"
+  "lole": {
+    "distribuido_zonal_f40_s15g0_peninsula": {
+      "h": 0,
+      "unidad": "horas/año",
+      "notas": "10/10 peninsulares a 0 h en 2021-2025. Canarias y Baleares pendientes (islas)."
     },
-    "repowering_eolico": {
-     "gw": 43,
-     "g": [
-      23.6,
-      32.2
-     ],
-     "fuente": "estimación s/TIC IRENA"
+    "nuclear_25gw_480twh": {
+      "h": 21,
+      "unidad": "horas/año",
+      "notas": "Falla a 480 TWh (LOLE 21 h > 1,5 h objetivo)."
     },
-    "solar_fv_utility": {
-     "gw": 67,
-     "g": [
-      42.9,
-      57.0
-     ],
-     "fuente": "IRENA 2024"
-    },
-    "baterias_bess": {
-     "gwh": 180,
-     "g": [
-      23.2,
-      31.9
-     ],
-     "fuente": "BNEF 2025 / IRENA 2024"
-    },
-    "bombeo_potencia": {
-     "gw": 12,
-     "g": [
-      4.4,
-      13.2
-     ],
-     "fuente": "BORALMAC2 / IDAE"
-    },
-    "bombeo_energia": {
-     "gwh": 150,
-     "g": [
-      5.4,
-      22.5
-     ],
-     "fuente": "BORALMAC2 / IDAE"
-    },
-    "csp_almacen": {
-     "gw": 2.7,
-     "g": 9.2,
-     "fuente": "IRENA 2024"
-    },
-    "electrolizadores_h2": {
-     "gw": 25,
-     "g": 40.0,
-     "fuente": "Enagás 2025"
-    },
-    "h2_almacen": {
-     "gwh": 2500,
-     "g": [
-      25,
-      125
-     ],
-     "fuente": "estimación"
-    },
-    "h2_turbinas": {
-     "gw": 45,
-     "g": [
-      27,
-      54
-     ],
-     "fuente": "estimación"
-    },
-    "red": {
-     "g": [
-      3.0,
-      5.2
-     ],
-     "fuente": "CNMC"
+    "iea_7gw_año": {
+      "h": 1398,
+      "unidad": "horas/año",
+      "notas": "Fracasa (LOLE 1.398 h >> 1,5 h)."
     }
-   }
   },
-  "mix_2035": {
-   "eolica_gw": 130.0,
-   "solar_gw": 110.0,
-   "nuclear_gw": 7.1,
-   "nuclear_nota": "nuclear existente como puente hasta fin de vida (~2032)",
-   "almacen_gwh": [
-    2380,
-    2880
-   ],
-   "fuente": "resumen-ejecutivo.md",
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional"
+  "tecnologia": {
+    "capacidad_instalada": {
+      "eolica_nueva_gw": 254.7,
+      "solar_nueva_gw": 214.8,
+      "bomb_eo_marino_gw": 87.5,
+      "bomb_eo_cerrado_gw": 162.5,
+      "bomb_eo_total_gw": 250.0,
+      "bomb_eo_total_gwh": 3750.0,
+      "baterias_gw": 225.0,
+      "baterias_gwh": 900.0,
+      "h2_electrolizador_gw": 40.0,
+      "h2_almacen_gwh": 400.0,
+      "h2_turbina_gw": 40.0,
+      "red_km_aerea": 2000,
+      "red_km_sub": 800,
+      "red_subestaciones_pos": 20,
+      "desal_m3_dia": 4666000,
+      "notas": "Capacidades del plan distribuido f40_s15g0 (peninsular)."
+    }
   },
-  "lole_2035": {
-   "plan_renoovable_100": {
-    "h": [
-     272,
-     693
-    ],
-    "unidad": "horas/año",
-    "notas": "NO cumple estándar 1,5 h. Causa: calma renovable invernal (422-737 h/año).",
-    "fuente": "informe-final.md, ERA5 2021-2025"
-   },
-   "escenario_alto_480twh": {
-    "h": 1177,
-    "unidad": "horas/año",
-    "notas": "Escenario alto de demanda (480 TWh): LOLE 1.177 h, EENS 21.990 GWh (4,6 %).",
-    "fuente": "gantt-y-costes.md, reejecucion_completa_v3.json"
-   },
-   "con_nuclear_25gw": {
-    "h": 0,
-    "unidad": "horas/año",
-    "notas": "Con 25 GW nuclear nueva: 0 h en los 5 años. Pero tarda 11-18 años (llega 2038-2045).",
-    "fuente": "gantt-y-costes.md, sweep_f5.json"
-   },
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional"
+  "vidas_util": {
+    "eolica": 25,
+    "solar": 30,
+    "bomb_eo_marino": 80,
+    "bomb_eo_cerrado": 60,
+    "baterias": 12,
+    "h2_electrolizador": 15,
+    "h2_almacen": 40,
+    "h2_turbina": 30,
+    "red": 40,
+    "desal": 30,
+    "nuclear": 40,
+    "fuente": "documento §2, tabla vidas útiles 2050"
   },
-  "voll": {
-   "valor": 22879,
-   "unidad": "€/MWh",
-   "fuente": "BOE-A-2025-14438 (estándar LOLE 1,5 h/año; VOLL)",
-   "año": 2025,
-   "medido_o_modelo": "medido (norma)",
-   "ambito": "nacional"
-  },
-  "factura_2035": {
-   "actual_c_kwh": 25.09,
-   "plan_c_kwh": 16.41,
-   "reduccion_c_kwh": 8.68,
-   "reduccion_pct": 34.6,
-   "metodo": "LCOE sistema + red + impuestos",
-   "fuente": "gantt-y-costes.md",
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional"
-  },
-  "coste_deficit_2035": {
-   "por_año_g": [
-    138,
-    280
-   ],
-   "unidad": "G€/año",
-   "metodo": "EENS × VOLL 22.879 €/MWh",
-   "fuente": "gantt-y-costes.md",
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "Coste de NO invertir: 138-280 G€/año (peor que el presupuesto 255-454 G€ en 10 años)."
-  },
-  "plazos_2035": {
-   "construccion_renoovable": "6-10 GW/año (tasa real España 2022-2025, REE)",
-   "nuclear_nueva": "11-18 años (llega 2038-2045, no 2035)",
-   "ccgt": "3-5 años",
-   "fuente": "informe-final.md, gantt-y-costes.md",
-   "año": 2035,
-   "medido_o_modelo": "modelo",
-   "ambito": "nacional",
-   "notas": "El cuello no es la física: es el plazo de despliegue. La ruta ×3 es viable en 2060-2090, no 2035."
-  }
- },
- "islas": {
-  "Canarias": {
-   "mbito": "nacional",
-   "demanda_2050_gwh": 16871,
-   "fuente_demanda": "REE 2025 (8.998 GWh) × 1,875 (factor crecimiento nacional)",
-   "generacion_anual_gwh": 23466,
-   "cobertura_pct": 139.1,
-   "cf_viento": 0.2101,
-   "cf_fv": 0.0499,
-   "dimensionado": {
-    "viento_gw": 12.0,
-    "fv_gw": 3.0,
-    "baterias_gwh": 5.0,
-    "h2_gwh": 150.0,
-    "h2_gw": 3.0
-   },
-   "lole_por_año": {
-    "2021": 69,
-    "2022": 98,
-    "2023": 127,
-    "2024": 272,
-    "2025": 203
-   },
-   "eens_por_año_gwh": {
-    "2021": 64,
-    "2022": 82,
-    "2023": 85,
-    "2024": 240,
-    "2025": 188
-   },
-   "peor_año": "2024",
-   "lole_peor": 272,
-   "eens_peor_gwh": 240,
-   "cumple_1_5h": false,
-   "brecha": {
-    "h2_gwh_almacen_adicional": 250.0,
-    "h2_gw_turbina_adicional": 2.0,
-    "coste_adicional_g": 20.8,
-    "unitarios": {
-     "almacen_h2_gwh": 0.075,
-     "turbina_h2_gw": 1.0
+  "plan_2035": {
+    "demanda": {
+      "central_twh": 430.0,
+      "alto_twh": 480.0,
+      "rango_twh": [
+        377,
+        480
+      ],
+      "fuente": "EY/IIT escenario alto; 430 TWh central (documento del plan 2035)",
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional"
     },
-    "nota": "CERRABLE: excedente existe (5.864 GWh vertidos); +250 GWh almacén (18,8 G€) + 2 GW turbina (2,0 G€) ≈ 21 G€. Descarga proporcional (2 GW para pico 4,4 GW, NO 40 GW electrolizador+turbina=54 G€ que estaba mal escalado 20× la demanda media 1,9 GW). Cierre a ≤1,5 h estimado; dimensionado exacto requeriría optimización."
-   },
-   "estado": "CERRABLE CON ALMACÉN (~21 G€) — excedente de energía existe, hueco es de timing (calma 53 h)",
-   "ambito": "islas",
-   "posicionamiento": "recurso (viento donde sopla — islas aisladas, sin corredor)",
-   "cobertura_neta_pct": 104.3,
-   "vertido_anual_gwh": 5864,
-   "h_limitadas_potencia": 105,
-   "calma_max_h": 53
-  },
-  "Baleares": {
-   "ambito": "islas",
-   "demanda_2050_gwh": 11837,
-   "fuente_demanda": "REE 2025 (6.313 GWh) × 1,875 (factor crecimiento nacional)",
-   "generacion_anual_gwh": 12254,
-   "cobertura_pct": 103.5,
-   "cf_viento": 0.2188,
-   "cf_fv": 0.043,
-   "dimensionado": {
-    "viento_gw": 6.0,
-    "fv_gw": 2.0,
-    "baterias_gwh": 3.0,
-    "h2_gwh": 80.0,
-    "h2_gw": 2.0
-   },
-   "lole_por_año": {
-    "2021": 953,
-    "2022": 1671,
-    "2023": 1719,
-    "2024": 1163,
-    "2025": 1620
-   },
-   "eens_por_año_gwh": {
-    "2021": 485,
-    "2022": 919,
-    "2023": 1018,
-    "2024": 626,
-    "2025": 890
-   },
-   "peor_año": "2023",
-   "lole_peor": 1719,
-   "eens_peor_gwh": 1018,
-   "cumple_1_5h": false,
-   "brecha": {
-    "potencia_descarga_gw": 2.0,
-    "coste_arreglo_potencia_g": 3.2,
-    "nota": "ARREGLO PARCIAL: +2 GW potencia descarga (~3,2 G€) reduce el déficit de las 761 h limitadas pero NO lo elimina (recurso marginal, cobertura neta ~98 %). Cierre pleno exigiría ~1.000 GWh H₂ (~75 G€, desproporcionado p/ sistema 1,35 GW medios) o cable submarino a red peninsular."
-   },
-   "estado": "LÍMITE DECLARADO — problema de POTENCIA (761 h limitadas); potencia descarga ≈2 GW; arreglo ≈3,2 G€ parcial; cierre pleno exige cable submarino",
-   "posicionamiento": "recurso (viento donde sopla — islas aisladas, sin corredor)",
-   "cobertura_neta_pct": 97.8,
-   "vertido_anual_gwh": 681,
-   "h_limitadas_potencia": 761,
-   "brecha_potencia_gwh": 283,
-   "calma_max_h": 92,
-   "potencia_descarga_gw": 2.0
-  },
-  "metodo": {
-   "descripcion": "Sistemas aislados (ISLAND_NO_POOL=1), ERA5 real 7 islas Canarias + 4 Baleares, demanda REE 2025 ×1,875, viento+FV+baterías+H₂ verde local, sin bombeo (sin base hidro). POSICIONAMIENTO POR RECURSO (viento donde sopla): correcto en islas aisladas (sin corredor que evacue excedente), a diferencia de la península donde gana el reparto por demanda (§3.5).",
-   "fuente": "sim_islas_diag.py (islas_diag_result.json), pasada única 2026-12-07",
-   "nota": "Una pasada, no iterado. Canarias cerrable con almacén (~21 G€); Baleares límite declarado (potencia)."
-  }
- },
- "pniec_2030": {
-  "ambito": "pniec_2030",
-  "fuente": "PNIEC 2023-2030 (RD 986/2024; MITECO 24-sep-2024, NIPO 665-20-021-X)",
-  "potencia_objetivos_2030_mw": {
-   "fotovoltaica": 76277,
-   "eolica_terraza_marina": 62054,
-   "termosolar": 4804,
-   "nuclear": 3181,
-   "hidraulica": 14511,
-   "ciclo_combinado": 26612,
-   "cogeneracion_gas": 13475,
-   "almacenamiento": 18913,
-   "electrolizadores": 12000
-  },
-  "fuente_potencia": "Tabla 2.5, p.75 (almacenamiento 18.913 MW -> 22,5 GW con termosolar, p.76)",
-  "demanda_gwh_2030": {
-   "final": 273805,
-   "perdidas": 28069,
-   "final_mas_perdidas": 301874,
-   "barras_de_central": 357697,
-   "transformacion_electrolisis": 55823
-  },
-  "fuente_demanda": "Tabla A.20, p.514 (barras de central = final + pérdidas + transformación)",
-  "generacion_2030_twh": {
-   "eolica": 130.102,
-   "fotovoltaica": 138.307,
-   "termosolar": 11.945,
-   "hidraulica": 28.764,
-   "ciclo_combinado": 20.153,
-   "cogeneracion_gas": 13.475,
-   "almacenamiento_bombeo": 25.099
-  },
-  "fuente_generacion": "Tabla A.19, p.513",
-  "fiabilidad_ree_declarada": {
-   "lole_h": 0.0,
-   "eens_gwh": 0.0,
-   "muestra_climatica": "35 años climáticos 1982-2016",
-   "liston_h": 0.94,
-   "demanda_supuesto_twh": "290-294",
-   "horas_calma": "n/d",
-   "fuente": "REE, Anexo D del PNIEC, pp.634-638"
-  },
-  "excedentes_declarados": {
-   "twh": 21.7,
-   "pct_renable_despachable": 7.3,
-   "fuente": "Anexo D, p.630"
-  },
-  "interconexion_francia_gw": {
-   "2030": 5.0,
-   "2035": 8.0,
-   "fuente": "pp.60-61 (NTC España-Francia)"
-  },
-  "inversion_total_2021_2030_mdec": 308000,
-  "inversion_adicional_vs_tendencial_mdec": 263000,
-  "inversion_desglose_pct": {
-   "renovables_incl_h2": 37,
-   "ahorro_eficiencia": 28,
-   "redes": 17,
-   "electrificacion": 17,
-   "otras": 1
-  },
-  "inversion_origen_pct": {
-   "privada": 82,
-   "publica": 18,
-   "publica_europea_del_total": 13
-  },
-  "inversion_fuente": "pp.37-38 (Resumen Ejecutivo) y §4.3 pp.476-477 (Figura 4.2); precios constantes 2014 (nota 9 p.478); adicional vs tendencial 263.000 M€ (nota 6 p.476)",
-  "liston_vigente_h": 1.5,
-  "liston_fuente": "BOE-A-2025-14438, 7-jul-2025 (VOLL 22.879 €/MWh)"
- },
- "pniec_sim_2026": {
-  "ambito": "pniec_sim",
-  "metodo": "sim_pniec.py (réplica sim_v4 + firm_gw CCGT; regresión R1 exacta contra publicados) y sim_pniec_zonal.py (copia sim_param con parámetros PNIEC)",
-  "muestra_climatica": "ERA5 2021-2025 (mismos 5 años que el plan publicado)",
-  "años": [
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "nacional_lole_h_por_año": {
-   "R1_regresion_A_sin_nuclear_430": [
-    272.0,
-    464.0,
-    357.0,
-    568.0,
-    443.0
-   ],
-   "N1_pniec_central_302twh": [
-    93.0,
-    169.0,
-    114.0,
-    183.0,
-    116.0
-   ],
-   "N2_pniec_bajo_302twh": [
-    97.0,
-    171.0,
-    117.0,
-    185.0,
-    121.0
-   ],
-   "N3_pniec_central_480twh": [
-    2314.0,
-    2594.0,
-    2400.0,
-    2260.0,
-    2627.0
-   ],
-   "N4_nuestro2050_480twh": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "N5_nuestro2050_302twh": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "nacional_resumen": {
-   "N1_pniec_central_302twh": {
-    "peor_lole_h": 183.0,
-    "cumple_1_5h": false,
-    "vertido_twh_por_año": [
-     26.0,
-     18.7,
-     27.2,
-     39.0,
-     22.8
-    ],
-    "firmes_gwh_por_año": [
-     26984,
-     36271,
-     29780,
-     29657,
-     33255
-    ]
-   },
-   "N2_pniec_bajo_302twh": {
-    "peor_lole_h": 185.0,
-    "cumple_1_5h": false,
-    "vertido_twh_por_año": [
-     37.5,
-     33.1,
-     41.5,
-     46.6,
-     32.4
-    ],
-    "firmes_gwh_por_año": [
-     35229,
-     46616,
-     39531,
-     35116,
-     40654
-    ]
-   },
-   "N3_pniec_central_480twh": {
-    "peor_lole_h": 2627.0,
-    "cumple_1_5h": false,
-    "vertido_twh_por_año": [
-     0.6,
-     0.3,
-     0.6,
-     1.0,
-     0.2
-    ],
-    "firmes_gwh_por_año": [
-     131057,
-     141060,
-     129256,
-     122790,
-     136940
-    ]
-   },
-   "N4_nuestro2050_480twh": {
-    "peor_lole_h": 0.0,
-    "cumple_1_5h": true,
-    "vertido_twh_por_año": [
-     508.2,
-     485.8,
-     525.4,
-     524.7,
-     444.1
-    ],
-    "firmes_gwh_por_año": [
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "N5_nuestro2050_302twh": {
-    "peor_lole_h": 0.0,
-    "cumple_1_5h": true,
-    "vertido_twh_por_año": [
-     671.8,
-     654.0,
-     691.9,
-     688.4,
-     602.5
-    ],
-    "firmes_gwh_por_año": [
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  "zonal_pniec_302twh": {
-   "peor_lole_zona_h": 67,
-   "por_zona": {
-    "Nordeste atlántico": {
-     "lole_h_peor": 66,
-     "eens_gwh_peor": 13.45,
-     "congestion_h": 0
+    "presupuesto": {
+      "total_g": [
+        255.0,
+        454.0
+      ],
+      "unidad": "G€",
+      "configuracion": "electrolizadores 25 GW, almacén H₂ 2.500 GWh, turbinas 45 GW, red 3,0-5,2 G€",
+      "fuente": "presupuesto_v2.json (scratch/plan2035/)",
+      "año": 2026,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "componentes": {
+        "eolica_terrestre_nueva": {
+          "gw": 53,
+          "g": [
+            50.9,
+            64.1
+          ],
+          "fuente": "IRENA 2024"
+        },
+        "repowering_eolico": {
+          "gw": 43,
+          "g": [
+            23.6,
+            32.2
+          ],
+          "fuente": "estimación s/TIC IRENA"
+        },
+        "solar_fv_utility": {
+          "gw": 67,
+          "g": [
+            42.9,
+            57.0
+          ],
+          "fuente": "IRENA 2024"
+        },
+        "baterias_bess": {
+          "gwh": 180,
+          "g": [
+            23.2,
+            31.9
+          ],
+          "fuente": "BNEF 2025 / IRENA 2024"
+        },
+        "bombeo_potencia": {
+          "gw": 12,
+          "g": [
+            4.4,
+            13.2
+          ],
+          "fuente": "BORALMAC2 / IDAE"
+        },
+        "bombeo_energia": {
+          "gwh": 150,
+          "g": [
+            5.4,
+            22.5
+          ],
+          "fuente": "BORALMAC2 / IDAE"
+        },
+        "csp_almacen": {
+          "gw": 2.7,
+          "g": 9.2,
+          "fuente": "IRENA 2024"
+        },
+        "electrolizadores_h2": {
+          "gw": 25,
+          "g": 40.0,
+          "fuente": "Enagás 2025"
+        },
+        "h2_almacen": {
+          "gwh": 2500,
+          "g": [
+            25,
+            125
+          ],
+          "fuente": "estimación"
+        },
+        "h2_turbinas": {
+          "gw": 45,
+          "g": [
+            27,
+            54
+          ],
+          "fuente": "estimación"
+        },
+        "red": {
+          "g": [
+            3.0,
+            5.2
+          ],
+          "fuente": "CNMC"
+        }
+      }
     },
-    "País Vasco–Navarra": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 11.94,
-     "congestion_h": 0
+    "mix_2035": {
+      "eolica_gw": 130.0,
+      "solar_gw": 110.0,
+      "nuclear_gw": 7.1,
+      "nuclear_nota": "nuclear existente como puente hasta fin de vida (~2032)",
+      "almacen_gwh": [
+        2380,
+        2880
+      ],
+      "fuente": "resumen-ejecutivo.md",
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional"
     },
-    "Aragón": {
-     "lole_h_peor": 62,
-     "eens_gwh_peor": 5.76,
-     "congestion_h": 0
+    "lole_2035": {
+      "plan_renoovable_100": {
+        "h": [
+          272,
+          693
+        ],
+        "unidad": "horas/año",
+        "notas": "NO cumple estándar 1,5 h. Causa: calma renovable invernal (422-737 h/año).",
+        "fuente": "informe-final.md, ERA5 2021-2025"
+      },
+      "escenario_alto_480twh": {
+        "h": 1177,
+        "unidad": "horas/año",
+        "notas": "Escenario alto de demanda (480 TWh): LOLE 1.177 h, EENS 21.990 GWh (4,6 %).",
+        "fuente": "gantt-y-costes.md, reejecucion_completa_v3.json"
+      },
+      "con_nuclear_25gw": {
+        "h": 0,
+        "unidad": "horas/año",
+        "notas": "Con 25 GW nuclear nueva: 0 h en los 5 años. Pero tarda 11-18 años (llega 2038-2045).",
+        "fuente": "gantt-y-costes.md, sweep_f5.json"
+      },
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional"
     },
-    "Castilla y León": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 6.1,
-     "congestion_h": 0
+    "voll": {
+      "valor": 22879,
+      "unidad": "€/MWh",
+      "fuente": "BOE-A-2025-14438 (estándar LOLE 1,5 h/año; VOLL)",
+      "año": 2025,
+      "medido_o_modelo": "medido (norma)",
+      "ambito": "nacional"
     },
-    "Madrid–Mancha": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 39.67,
-     "congestion_h": 0
+    "factura_2035": {
+      "actual_c_kwh": 25.09,
+      "plan_c_kwh": 16.41,
+      "reduccion_c_kwh": 8.68,
+      "reduccion_pct": 34.6,
+      "metodo": "LCOE sistema + red + impuestos",
+      "fuente": "gantt-y-costes.md",
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional"
     },
-    "Extremadura": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 2.22,
-     "congestion_h": 0
+    "coste_deficit_2035": {
+      "por_año_g": [
+        138,
+        280
+      ],
+      "unidad": "G€/año",
+      "metodo": "EENS × VOLL 22.879 €/MWh",
+      "fuente": "gantt-y-costes.md",
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "Coste de NO invertir: 138-280 G€/año (peor que el presupuesto 255-454 G€ en 10 años)."
     },
-    "Sur (Atlántico)": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 18.81,
-     "congestion_h": 0
-    },
-    "Sureste (Med)": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 17.96,
-     "congestion_h": 0
-    },
-    "Levante–Balears": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 35.57,
-     "congestion_h": 0
-    },
-    "Cataluña": {
-     "lole_h_peor": 67,
-     "eens_gwh_peor": 32.9,
-     "congestion_h": 0
-    },
+    "plazos_2035": {
+      "construccion_renoovable": "6-10 GW/año (tasa real España 2022-2025, REE)",
+      "nuclear_nueva": "11-18 años (llega 2038-2045, no 2035)",
+      "ccgt": "3-5 años",
+      "fuente": "informe-final.md, gantt-y-costes.md",
+      "año": 2035,
+      "medido_o_modelo": "modelo",
+      "ambito": "nacional",
+      "notas": "El cuello no es la física: es el plazo de despliegue. La ruta ×3 es viable en 2060-2090, no 2035."
+    }
+  },
+  "islas": {
     "Canarias": {
-     "lole_h_peor": 60,
-     "eens_gwh_peor": 3.5,
-     "congestion_h": 0
+      "mbito": "nacional",
+      "demanda_2050_gwh": 16871,
+      "fuente_demanda": "REE 2025 (8.998 GWh) × 1,875 (factor crecimiento nacional)",
+      "generacion_anual_gwh": 23466,
+      "cobertura_pct": 139.1,
+      "cf_viento": 0.2101,
+      "cf_fv": 0.0499,
+      "dimensionado": {
+        "viento_gw": 12.0,
+        "fv_gw": 3.0,
+        "baterias_gwh": 5.0,
+        "h2_gwh": 150.0,
+        "h2_gw": 3.0
+      },
+      "lole_por_año": {
+        "2021": 69,
+        "2022": 98,
+        "2023": 127,
+        "2024": 272,
+        "2025": 203
+      },
+      "eens_por_año_gwh": {
+        "2021": 64,
+        "2022": 82,
+        "2023": 85,
+        "2024": 240,
+        "2025": 188
+      },
+      "peor_año": "2024",
+      "lole_peor": 272,
+      "eens_peor_gwh": 240,
+      "cumple_1_5h": false,
+      "brecha": {
+        "h2_gwh_almacen_adicional": 250.0,
+        "h2_gw_turbina_adicional": 2.0,
+        "coste_adicional_g": 20.8,
+        "unitarios": {
+          "almacen_h2_gwh": 0.075,
+          "turbina_h2_gw": 1.0
+        },
+        "nota": "CERRABLE: excedente existe (5.864 GWh vertidos); +250 GWh almacén (18,8 G€) + 2 GW turbina (2,0 G€) ≈ 21 G€. Descarga proporcional (2 GW para pico 4,4 GW, NO 40 GW electrolizador+turbina=54 G€ que estaba mal escalado 20× la demanda media 1,9 GW). Cierre a ≤1,5 h estimado; dimensionado exacto requeriría optimización."
+      },
+      "estado": "CERRABLE CON ALMACÉN (~21 G€) — excedente de energía existe, hueco es de timing (calma 53 h)",
+      "ambito": "islas",
+      "posicionamiento": "recurso (viento donde sopla — islas aisladas, sin corredor)",
+      "cobertura_neta_pct": 104.3,
+      "vertido_anual_gwh": 5864,
+      "h_limitadas_potencia": 105,
+      "calma_max_h": 53
+    },
+    "Baleares": {
+      "ambito": "islas",
+      "demanda_2050_gwh": 11837,
+      "fuente_demanda": "REE 2025 (6.313 GWh) × 1,875 (factor crecimiento nacional)",
+      "generacion_anual_gwh": 12254,
+      "cobertura_pct": 103.5,
+      "cf_viento": 0.2188,
+      "cf_fv": 0.043,
+      "dimensionado": {
+        "viento_gw": 6.0,
+        "fv_gw": 2.0,
+        "baterias_gwh": 3.0,
+        "h2_gwh": 80.0,
+        "h2_gw": 2.0
+      },
+      "lole_por_año": {
+        "2021": 953,
+        "2022": 1671,
+        "2023": 1719,
+        "2024": 1163,
+        "2025": 1620
+      },
+      "eens_por_año_gwh": {
+        "2021": 485,
+        "2022": 919,
+        "2023": 1018,
+        "2024": 626,
+        "2025": 890
+      },
+      "peor_año": "2023",
+      "lole_peor": 1719,
+      "eens_peor_gwh": 1018,
+      "cumple_1_5h": false,
+      "brecha": {
+        "potencia_descarga_gw": 2.0,
+        "coste_arreglo_potencia_g": 3.2,
+        "nota": "ARREGLO PARCIAL: +2 GW potencia descarga (~3,2 G€) reduce el déficit de las 761 h limitadas pero NO lo elimina (recurso marginal, cobertura neta ~98 %). Cierre pleno exigiría ~1.000 GWh H₂ (~75 G€, desproporcionado p/ sistema 1,35 GW medios) o cable submarino a red peninsular."
+      },
+      "estado": "LÍMITE DECLARADO — problema de POTENCIA (761 h limitadas); potencia descarga ≈2 GW; arreglo ≈3,2 G€ parcial; cierre pleno exige cable submarino",
+      "posicionamiento": "recurso (viento donde sopla — islas aisladas, sin corredor)",
+      "cobertura_neta_pct": 97.8,
+      "vertido_anual_gwh": 681,
+      "h_limitadas_potencia": 761,
+      "brecha_potencia_gwh": 283,
+      "calma_max_h": 92,
+      "potencia_descarga_gw": 2.0
+    },
+    "metodo": {
+      "descripcion": "Sistemas aislados (ISLAND_NO_POOL=1), ERA5 real 7 islas Canarias + 4 Baleares, demanda REE 2025 ×1,875, viento+FV+baterías+H₂ verde local, sin bombeo (sin base hidro). POSICIONAMIENTO POR RECURSO (viento donde sopla): correcto en islas aisladas (sin corredor que evacue excedente), a diferencia de la península donde gana el reparto por demanda (§3.5).",
+      "fuente": "sim_islas_diag.py (islas_diag_result.json), pasada única 2026-12-07",
+      "nota": "Una pasada, no iterado. Canarias cerrable con almacén (~21 G€); Baleares límite declarado (potencia)."
     }
-   }
   },
-  "zonal_pniec_480twh": {
-   "peor_lole_zona_h": 2637,
-   "por_zona": {
-    "Nordeste atlántico": {
-     "lole_h_peor": 2434,
-     "eens_gwh_peor": 1619.97,
-     "congestion_h": 0
+  "pniec_2030": {
+    "ambito": "pniec_2030",
+    "fuente": "PNIEC 2023-2030 (RD 986/2024; MITECO 24-sep-2024, NIPO 665-20-021-X)",
+    "potencia_objetivos_2030_mw": {
+      "fotovoltaica": 76277,
+      "eolica_terraza_marina": 62054,
+      "termosolar": 4804,
+      "nuclear": 3181,
+      "hidraulica": 14511,
+      "ciclo_combinado": 26612,
+      "cogeneracion_gas": 13475,
+      "almacenamiento": 18913,
+      "electrolizadores": 12000
     },
-    "País Vasco–Navarra": {
-     "lole_h_peor": 2592,
-     "eens_gwh_peor": 1469.51,
-     "congestion_h": 0
+    "fuente_potencia": "Tabla 2.5, p.75 (almacenamiento 18.913 MW -> 22,5 GW con termosolar, p.76)",
+    "demanda_gwh_2030": {
+      "final": 273805,
+      "perdidas": 28069,
+      "final_mas_perdidas": 301874,
+      "barras_de_central": 357697,
+      "transformacion_electrolisis": 55823
     },
-    "Aragón": {
-     "lole_h_peor": 2334,
-     "eens_gwh_peor": 644.67,
-     "congestion_h": 0
+    "fuente_demanda": "Tabla A.20, p.514 (barras de central = final + pérdidas + transformación)",
+    "generacion_2030_twh": {
+      "eolica": 130.102,
+      "fotovoltaica": 138.307,
+      "termosolar": 11.945,
+      "hidraulica": 28.764,
+      "ciclo_combinado": 20.153,
+      "cogeneracion_gas": 13.475,
+      "almacenamiento_bombeo": 25.099
     },
-    "Castilla y León": {
-     "lole_h_peor": 2346,
-     "eens_gwh_peor": 701.7,
-     "congestion_h": 0
+    "fuente_generacion": "Tabla A.19, p.513",
+    "fiabilidad_ree_declarada": {
+      "lole_h": 0.0,
+      "eens_gwh": 0.0,
+      "muestra_climatica": "35 años climáticos 1982-2016",
+      "liston_h": 0.94,
+      "demanda_supuesto_twh": "290-294",
+      "horas_calma": "n/d",
+      "fuente": "REE, Anexo D del PNIEC, pp.634-638"
     },
-    "Madrid–Mancha": {
-     "lole_h_peor": 2605,
-     "eens_gwh_peor": 4379.8,
-     "congestion_h": 0
+    "excedentes_declarados": {
+      "twh": 21.7,
+      "pct_renable_despachable": 7.3,
+      "fuente": "Anexo D, p.630"
     },
-    "Extremadura": {
-     "lole_h_peor": 2378,
-     "eens_gwh_peor": 357.04,
-     "congestion_h": 0
+    "interconexion_francia_gw": {
+      "2030": 5.0,
+      "2035": 8.0,
+      "fuente": "pp.60-61 (NTC España-Francia)"
     },
-    "Sur (Atlántico)": {
-     "lole_h_peor": 2613,
-     "eens_gwh_peor": 2311.78,
-     "congestion_h": 0
+    "inversion_total_2021_2030_mdec": 308000,
+    "inversion_adicional_vs_tendencial_mdec": 263000,
+    "inversion_desglose_pct": {
+      "renovables_incl_h2": 37,
+      "ahorro_eficiencia": 28,
+      "redes": 17,
+      "electrificacion": 17,
+      "otras": 1
     },
-    "Sureste (Med)": {
-     "lole_h_peor": 2636,
-     "eens_gwh_peor": 2356.67,
-     "congestion_h": 0
+    "inversion_origen_pct": {
+      "privada": 82,
+      "publica": 18,
+      "publica_europea_del_total": 13
     },
-    "Levante–Balears": {
-     "lole_h_peor": 2637,
-     "eens_gwh_peor": 4514.68,
-     "congestion_h": 0
+    "inversion_fuente": "pp.37-38 (Resumen Ejecutivo) y §4.3 pp.476-477 (Figura 4.2); precios constantes 2014 (nota 9 p.478); adicional vs tendencial 263.000 M€ (nota 6 p.476)",
+    "liston_vigente_h": 1.5,
+    "liston_fuente": "BOE-A-2025-14438, 7-jul-2025 (VOLL 22.879 €/MWh)"
+  },
+  "pniec_sim_2026": {
+    "ambito": "pniec_sim",
+    "metodo": "sim_pniec.py (réplica sim_v4 + firm_gw CCGT; regresión R1 exacta contra publicados) y sim_pniec_zonal.py (copia sim_param con parámetros PNIEC)",
+    "muestra_climatica": "ERA5 2021-2025 (mismos 5 años que el plan publicado)",
+    "años": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "nacional_lole_h_por_año": {
+      "R1_regresion_A_sin_nuclear_430": [
+        272.0,
+        464.0,
+        357.0,
+        568.0,
+        443.0
+      ],
+      "N1_pniec_central_302twh": [
+        93.0,
+        169.0,
+        114.0,
+        183.0,
+        116.0
+      ],
+      "N2_pniec_bajo_302twh": [
+        97.0,
+        171.0,
+        117.0,
+        185.0,
+        121.0
+      ],
+      "N3_pniec_central_480twh": [
+        2314.0,
+        2594.0,
+        2400.0,
+        2260.0,
+        2627.0
+      ],
+      "N4_nuestro2050_480twh": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "N5_nuestro2050_302twh": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
     },
-    "Cataluña": {
-     "lole_h_peor": 2624,
-     "eens_gwh_peor": 4122.6,
-     "congestion_h": 0
+    "nacional_resumen": {
+      "N1_pniec_central_302twh": {
+        "peor_lole_h": 183.0,
+        "cumple_1_5h": false,
+        "vertido_twh_por_año": [
+          26.0,
+          18.7,
+          27.2,
+          39.0,
+          22.8
+        ],
+        "firmes_gwh_por_año": [
+          26984,
+          36271,
+          29780,
+          29657,
+          33255
+        ]
+      },
+      "N2_pniec_bajo_302twh": {
+        "peor_lole_h": 185.0,
+        "cumple_1_5h": false,
+        "vertido_twh_por_año": [
+          37.5,
+          33.1,
+          41.5,
+          46.6,
+          32.4
+        ],
+        "firmes_gwh_por_año": [
+          35229,
+          46616,
+          39531,
+          35116,
+          40654
+        ]
+      },
+      "N3_pniec_central_480twh": {
+        "peor_lole_h": 2627.0,
+        "cumple_1_5h": false,
+        "vertido_twh_por_año": [
+          0.6,
+          0.3,
+          0.6,
+          1.0,
+          0.2
+        ],
+        "firmes_gwh_por_año": [
+          131057,
+          141060,
+          129256,
+          122790,
+          136940
+        ]
+      },
+      "N4_nuestro2050_480twh": {
+        "peor_lole_h": 0.0,
+        "cumple_1_5h": true,
+        "vertido_twh_por_año": [
+          508.2,
+          485.8,
+          525.4,
+          524.7,
+          444.1
+        ],
+        "firmes_gwh_por_año": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "N5_nuestro2050_302twh": {
+        "peor_lole_h": 0.0,
+        "cumple_1_5h": true,
+        "vertido_twh_por_año": [
+          671.8,
+          654.0,
+          691.9,
+          688.4,
+          602.5
+        ],
+        "firmes_gwh_por_año": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
     },
-    "Canarias": {
-     "lole_h_peor": 2570,
-     "eens_gwh_peor": 791.83,
-     "congestion_h": 0
+    "zonal_pniec_302twh": {
+      "peor_lole_zona_h": 67,
+      "por_zona": {
+        "Nordeste atlántico": {
+          "lole_h_peor": 66,
+          "eens_gwh_peor": 13.45,
+          "congestion_h": 0
+        },
+        "País Vasco–Navarra": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 11.94,
+          "congestion_h": 0
+        },
+        "Aragón": {
+          "lole_h_peor": 62,
+          "eens_gwh_peor": 5.76,
+          "congestion_h": 0
+        },
+        "Castilla y León": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 6.1,
+          "congestion_h": 0
+        },
+        "Madrid–Mancha": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 39.67,
+          "congestion_h": 0
+        },
+        "Extremadura": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 2.22,
+          "congestion_h": 0
+        },
+        "Sur (Atlántico)": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 18.81,
+          "congestion_h": 0
+        },
+        "Sureste (Med)": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 17.96,
+          "congestion_h": 0
+        },
+        "Levante–Balears": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 35.57,
+          "congestion_h": 0
+        },
+        "Cataluña": {
+          "lole_h_peor": 67,
+          "eens_gwh_peor": 32.9,
+          "congestion_h": 0
+        },
+        "Canarias": {
+          "lole_h_peor": 60,
+          "eens_gwh_peor": 3.5,
+          "congestion_h": 0
+        }
+      }
+    },
+    "zonal_pniec_480twh": {
+      "peor_lole_zona_h": 2637,
+      "por_zona": {
+        "Nordeste atlántico": {
+          "lole_h_peor": 2434,
+          "eens_gwh_peor": 1619.97,
+          "congestion_h": 0
+        },
+        "País Vasco–Navarra": {
+          "lole_h_peor": 2592,
+          "eens_gwh_peor": 1469.51,
+          "congestion_h": 0
+        },
+        "Aragón": {
+          "lole_h_peor": 2334,
+          "eens_gwh_peor": 644.67,
+          "congestion_h": 0
+        },
+        "Castilla y León": {
+          "lole_h_peor": 2346,
+          "eens_gwh_peor": 701.7,
+          "congestion_h": 0
+        },
+        "Madrid–Mancha": {
+          "lole_h_peor": 2605,
+          "eens_gwh_peor": 4379.8,
+          "congestion_h": 0
+        },
+        "Extremadura": {
+          "lole_h_peor": 2378,
+          "eens_gwh_peor": 357.04,
+          "congestion_h": 0
+        },
+        "Sur (Atlántico)": {
+          "lole_h_peor": 2613,
+          "eens_gwh_peor": 2311.78,
+          "congestion_h": 0
+        },
+        "Sureste (Med)": {
+          "lole_h_peor": 2636,
+          "eens_gwh_peor": 2356.67,
+          "congestion_h": 0
+        },
+        "Levante–Balears": {
+          "lole_h_peor": 2637,
+          "eens_gwh_peor": 4514.68,
+          "congestion_h": 0
+        },
+        "Cataluña": {
+          "lole_h_peor": 2624,
+          "eens_gwh_peor": 4122.6,
+          "congestion_h": 0
+        },
+        "Canarias": {
+          "lole_h_peor": 2570,
+          "eens_gwh_peor": 791.83,
+          "congestion_h": 0
+        }
+      }
+    },
+    "zonal_nota": "LOLE zonal por zona ≠ LOLE nacional; corredor 16 GW (misma red que corrida canónica f40); islas fuera del pool de firmeza",
+    "regresion_R1": {
+      "obtenido": [
+        272.0,
+        464.0,
+        357.0,
+        568.0,
+        443.0
+      ],
+      "publicado": [
+        272.0,
+        464.0,
+        357.0,
+        568.0,
+        443.0
+      ],
+      "ok": true
     }
-   }
   },
-  "zonal_nota": "LOLE zonal por zona ≠ LOLE nacional; corredor 16 GW (misma red que corrida canónica f40); islas fuera del pool de firmeza",
-  "regresion_R1": {
-   "obtenido": [
-    272.0,
-    464.0,
-    357.0,
-    568.0,
-    443.0
-   ],
-   "publicado": [
-    272.0,
-    464.0,
-    357.0,
-    568.0,
-    443.0
-   ],
-   "ok": true
+  "pniec_sensibilidad_2026": {
+    "nota": "Sensibilidad del déficit PNIEC (mix PNIEC, 302 TWh, ERA5 2021-2025): ¿es nuestro o suyo?",
+    "motor": "motores/sensibilidad_pniec.py",
+    "fecha": "2026-12-08",
+    "referencia_hidrologia_ree": {
+      "lole_por_anio_h": [
+        93,
+        169,
+        114,
+        183,
+        116
+      ],
+      "peor_h": 183,
+      "cumple_1_5h": false
+    },
+    "hidrologia_tabla_fija_28764": {
+      "lole_por_anio_h": [
+        93,
+        131,
+        102,
+        223,
+        118
+      ],
+      "peor_h": 223,
+      "cumple_1_5h": false,
+      "lectura": "darle su hidrología de tabla LO EMPEORA: el déficit no es de hidrología seca"
+    },
+    "almacen_generoso_1600gwh": {
+      "lole_por_anio_h": [
+        83,
+        154,
+        101,
+        172,
+        108
+      ],
+      "peor_h": 172,
+      "cumple_1_5h": false,
+      "lectura": "almacén absurdo apenas mejora: potencia-limitado, no energía-limitado"
+    },
+    "firmeza_doblada_53gw": {
+      "lole_por_anio_h": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peor_h": 0,
+      "cumple_1_5h": true,
+      "lectura": "solo desaparece doblando el gas: el déficit es de FIRMEZA (potencia-limitado en calmanzas)"
+    },
+    "conclusion": "El déficit es propiedad del mix PNIEC (firmeza 26,6 GW CICL + 3,2 GW nuclear), robusto a hidrología y almacén. No es artefacto nuestro."
   }
- }
 }
