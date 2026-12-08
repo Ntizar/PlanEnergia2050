@@ -11,7 +11,7 @@ Documentos finales del plan en markdown (la fuente auditable, línea a línea) y
 | `plan-renovable-2035/ruta-embalses.md` | ¿Puede una ruta de hidroexpansión sustituir a la nuclear nueva y cumplir LOLE ≤ 1,5 h? |
 | `plan-alternativo-2050/plan-alternativo-2050.md` | Diseño zonal 2050: 10 zonas peninsulares, islas, emplazamiento por recurso vs demanda |
 | `estudio-interconexion-italia.md` | Estudio de interconexión con la península italiana (Terna) |
-| `comparativa-pniec.md` | PNIEC 2030 vs sistema modelado: fiabilidad (LOLE), coste, desglose zonal y sensibilidad firmeza/hidrología/almacén. El PNIEC declara 0 h con su muestra (REE 1982-2016); con ERA5 2021-2025 no se reproduce y el déficit es de firmeza (robusto a demanda, hidrología y almacén) |
+| `comparativa-pniec.md` | PNIEC 2030 vs sistema modelado. El PNIEC declara 0 h (REE, muestra 1982-2016); con ERA5 2021-2025 **no se reproduce: 93-183 h nacional, 60-67 h la peor zona**, y **falla con su propia demanda REE (290-294 TWh → 132-149 h)**. Déficit de **firmeza**, robusto a hidrología y almacén (solo se resuelve doblando el gas a 53,2 GW). Coste sistema modelado **1.117,0 G€** vs **308,0 G€** del plan PNIEC (2021-2030, precios 2014). PDF desktop y móvil en `docs/` |
 
 ## Compilación a PDF
 
