@@ -22,7 +22,7 @@ categoria,indicador,valor,unidad,anio,fuente,fiabilidad,nota
 3. Empleo y economía,PIB total,316193,M€,2024,Eurostat nama_10r_2gdp,V,316.193 M€
 3. Empleo y economía,PIB por habitante,44700,€/hab,2024,Eurostat,V,El más alto de España
 3. Empleo y economía,"PIB pc (PPA, base EU27=100)",125,%,2024,Eurostat,V,
-3. Empleo y economía,PIB pc 2000 (serie),21200,€/hab,2000,Eurostat,V,21.200→44.700 en 24 años
+3. Empleo y economía,PIB pc 2000 (serie),21200,€/hab,2000,Eurostat,V,"Serie nominal Eurostat (nama_10r_2gdp), a precios corrientes — ×2,1 en 24 años"
 3. Empleo y economía,Paro registrado,287334,personas,2026-10,SEPE (OpenInfraES),V,
 3. Empleo y economía,Paro joven (<25),11886,personas,2026-10,SEPE (OpenInfraES),V,
 3. Empleo y economía,Tasa de actividad / empleo (EPA),,%,,INE EPA,GAP,Falta tabla EPA por CCAA
@@ -38,33 +38,33 @@ categoria,indicador,valor,unidad,anio,fuente,fiabilidad,nota
 4. Agua,ETAP (potabilizadoras),95,potabilizadoras,2025,OpenInfraES (OSM),A,filtro box aproximado
 4. Agua,Consumo de agua (m³/año y hab·día),,,,Canal de Isabel II,GAP,"Fuente JS, falta extraer"
 4. Agua,Población servida por Canal,,habitantes,,Canal de Isabel II,GAP,Falta fuente
-5. Energía,Plantas eléctricas (registro),94,plantas,2025,OpenInfraES ELECTRA/RAIPEE,A,"426,6 MW registro parcial: cogeneración 286,7, hidro 108,5, solar 31,4"
+5. Energía,Plantas eléctricas (registro),94,plantas,2025,OpenInfraES ELECTRA/RAIPEE,A,"REGISTRO PARCIAL OpenInfraES (ELECTRA/RAIPEE); capacidad real FV Madrid se mide en GW, no 426 MW — verificar REE"
 5. Energía,Gasoductos (tramos),76,tramos,2025,OpenInfraES (OSM),A,filtro box aproximado
 5. Energía,Demanda eléctrica Madrid (GWh/año),,GWh,,REE / ESIOS,GAP,Falta por CCAA
 5. Energía,Potencia instalada por tecnología (GW),,GW,,REE,GAP,Falta por CCAA
 5. Energía,% renovable / autarquía,,%,,REE,GAP,Falta
 6. CO₂ y clima,Estaciones calidad del aire,39,estaciones,2025,MITECO/AEMET (OpenInfraES),V,
-6. CO₂ y clima,Índice O3 (en vivo 08-dic-2026),1.7,índice 1-5,2026,MITECO (OpenInfraES),V,16 estaciones Madrid
-6. CO₂ y clima,Índice NO2 (en vivo),1.0,índice 1-5,2026,MITECO (OpenInfraES),V,
-6. CO₂ y clima,Índice PM10 (en vivo),1.5,índice 1-5,2026,MITECO (OpenInfraES),V,
-6. CO₂ y clima,Índice PM2.5 (en vivo),1.6,índice 1-5,2026,MITECO (OpenInfraES),V,
-6. CO₂ y clima,Temperatura actual,10.9,°C,2026-12-08,Open-Meteo (OpenInfraES),V,"instantánea, no estadística"
+6. CO₂ y clima,Índice O3 (en vivo 08-dic-2026),1.7,índice 1-5,2026,MITECO (OpenInfraES),V,"16 estaciones Madrid · foto instantánea 08-dic, NO estadística anual"
+6. CO₂ y clima,Índice NO2 (en vivo),1.0,índice 1-5,2026,MITECO (OpenInfraES),V,"foto instantánea 08-dic, NO estadística anual"
+6. CO₂ y clima,Índice PM10 (en vivo),1.5,índice 1-5,2026,MITECO (OpenInfraES),V,"foto instantánea 08-dic, NO estadística anual"
+6. CO₂ y clima,Índice PM2.5 (en vivo),1.6,índice 1-5,2026,MITECO (OpenInfraES),V,"foto instantánea 08-dic, NO estadística anual"
+6. CO₂ y clima,Temperatura actual,10.9,°C,2026-12-08,Open-Meteo (OpenInfraES),V,"instantánea, no estadística · foto instantánea 08-dic, NO estadística anual"
 6. CO₂ y clima,Emisiones CO₂ (Mt CO₂eq),,Mt,,Inventario GGEI Comunidad de Madrid,GAP,madrid.es bloquea (403)
 6. CO₂ y clima,Emisiones por sector / per cápita,,,,Inventario GGEI,GAP,Falta
 6. CO₂ y clima,Días de ola de calor / anomalía,,,,AEMET,GAP,Falta normals AEMET
 7. Transporte y movilidad,Red carretera en Madrid,747.5,km,2021,MITMA IMD (OpenInfraES),V,
-7. Transporte y movilidad,Tráfico medio (IMD ponderado),56110,veh/día,2021,MITMA (OpenInfraES),V,
+7. Transporte y movilidad,Tráfico medio (IMD ponderado),56110,veh/día,2021,MITMA (OpenInfraES),V,último IMD disponible (2021)
 7. Transporte y movilidad,Peso de pesados,9.7,%,2021,MITMA (OpenInfraES),V,
-7. Transporte y movilidad,Tramo más saturado (M-40),184006,veh/día,2021,MITMA (OpenInfraES),V,
+7. Transporte y movilidad,Tramo más saturado (M-40),184006,veh/día,2021,MITMA (OpenInfraES),V,último IMD disponible (2021)
 7. Transporte y movilidad,A-1 (tramo máx),183647,veh/día,2021,MITMA (OpenInfraES),V,
 7. Transporte y movilidad,A-2 (tramo máx),170394,veh/día,2021,MITMA (OpenInfraES),V,
-7. Transporte y movilidad,Líneas de metro,12,líneas,2025,Metro Madrid / nap (OpenInfraES),V,30 ramales
-7. Transporte y movilidad,Estaciones de Cercanías,90,estaciones,2025,OpenInfraES (Renfe/nap),A,filtro box; real ~50-60
+7. Transporte y movilidad,Líneas de metro,12,líneas,2025,Metro Madrid / nap (OpenInfraES),V,"12 líneas Metro de Madrid (ramales exóticos, mejor quedarse en líneas)"
+7. Transporte y movilidad,Estaciones de Cercanías,,estaciones,2025,OpenInfraES (Renfe/nap),GAP,Filtro box sobrecontaba; real ~50-60 estaciones Renfe Cercanías Madrid (verificar con Renfe)
 7. Transporte y movilidad,Paradas AVE/Renfe,74,paradas,2025,OpenInfraES (nap),A,filtro box aproximado
 7. Transporte y movilidad,Gasolineras,890,estaciones,2025,OpenInfraES,V,provincia Madrid
 7. Transporte y movilidad,Cámaras DGT,365,cámaras,2025,DGT (OpenInfraES),V,
 7. Transporte y movilidad,Paneles de mensaje variable DGT,191,paneles,2025,DGT (OpenInfraES),V,
-7. Transporte y movilidad,Puntos de recarga VE,1385,puntos,2025,DGT electrolineras (OpenInfraES),V,"5.507 conectores, máx 750 kW"
+7. Transporte y movilidad,Electrolineras rápida DGT (no total Madrid),1385,puntos,2025,DGT electrolineras (OpenInfraES),V,Subconjunto red rápida carretera; total Madrid (destino+lento) es decenas de miles (IDAE/MOVES III)
 7. Transporte y movilidad,Pasajeros Barajas,,pasajeros/año,,AENA,GAP,AENA bloquea; falta fuente
 7. Transporte y movilidad,Viajeros Metro,,viajeros/año,,Metro de Madrid,GAP,Fuente JS
 7. Transporte y movilidad,Reparto modal transporte público/coche,,%,,EPA movilidad / Ayuntamientos,GAP,Falta
@@ -76,6 +76,6 @@ categoria,indicador,valor,unidad,anio,fuente,fiabilidad,nota
 9. Equipamientos e infraestructuras,Centros sanitarios,359,centros,2025,OpenInfraES (sanidad_ign),V,
 9. Equipamientos e infraestructuras,Centros educativos,3992,centros,2025,OpenInfraES (ciudad_docencia),V,
 9. Equipamientos e infraestructuras,Cementerios,261,cementerios,2025,OpenInfraES,V,
-9. Equipamientos e infraestructuras,Residencias (mayores),54,residencias,2025,OpenInfraES,V,
-9. Equipamientos e infraestructuras,Espacios protegidos,2,espacios,2025,OpenInfraES,V,
+9. Equipamientos e infraestructuras,Residencias (mayores),54,residencias,2025,OpenInfraES,A,Subconteo registro parcial OpenInfraES; CAM tiene cientos de convenios (verificar Servicios Sociales)
+9. Equipamientos e infraestructuras,Espacios protegidos,2,espacios,2025,OpenInfraES,A,Subconteo probable (Guadarrama + parques regionales); verificar categoría MITECO/CAM
 9. Equipamientos e infraestructuras,Aeropuerto Barajas,"MAD / LEMD, 609 m, internacional",,2025,AENA/OurAirports (OpenInfraES),V,

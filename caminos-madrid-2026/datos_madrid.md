@@ -3,7 +3,7 @@
 **Informe de datos para la reunión de Caminos Madrid (9-dic-2026, Colegio de Ingenieros de Caminos).**
 **Legislatura 2027-2031 · enfoque: energía + IA sobre infraestructura real.**
 
-**Recuento: 80 indicadores → 45 verificados (fuente oficial/filtro limpio) + 9 aproximados (registro parcial o filtro espacial) + 26 huecos declarados (fuente identificada, sin extraer).**
+**Recuento: 80 indicadores → 43 verificados (fuente oficial/filtro limpio) + 10 aproximados (registro parcial o filtro espacial) + 27 huecos declarados (fuente identificada, sin extraer).**
 
 > Regla: **ninguna cifra inventada.** Los huecos se declaran con su fuente exacta para su posterior cobertura. Fiabilidad antes que espectáculo.
 
@@ -46,7 +46,7 @@
 | PIB total | 316.193 M€ | 2024 | Eurostat nama_10r_2gdp | ✅ V | 316.193 M€ |
 | PIB por habitante | 44.700 €/hab | 2024 | Eurostat | ✅ V | El más alto de España |
 | PIB pc (PPA, base EU27=100) | 125 % | 2024 | Eurostat | ✅ V |  |
-| PIB pc 2000 (serie) | 21.200 €/hab | 2000 | Eurostat | ✅ V | 21.200→44.700 en 24 años |
+| PIB pc 2000 (serie) | 21.200 €/hab | 2000 | Eurostat | ✅ V | Serie nominal Eurostat (nama_10r_2gdp), a precios corrientes — ×2,1 en 24 años |
 | Paro registrado | 287.334 personas | 2026-10 | SEPE (OpenInfraES) | ✅ V |  |
 | Paro joven (<25) | 11.886 personas | 2026-10 | SEPE (OpenInfraES) | ✅ V |  |
 | Tasa de actividad / empleo (EPA) | — (hueco) | — | INE EPA | 🔴 GAP | Falta tabla EPA por CCAA |
@@ -72,7 +72,7 @@
 
 | Indicador | Valor | Año | Fuente | Fiab. | Nota |
 |---|---|---|---|---|---|
-| Plantas eléctricas (registro) | 94 plantas | 2025 | OpenInfraES ELECTRA/RAIPEE | 🟡 A | 426,6 MW registro parcial: cogeneración 286,7, hidro 108,5, solar 31,4 |
+| Plantas eléctricas (registro) | 94 plantas | 2025 | OpenInfraES ELECTRA/RAIPEE | 🟡 A | REGISTRO PARCIAL OpenInfraES (ELECTRA/RAIPEE); capacidad real FV Madrid se mide en GW, no 426 MW — verificar REE |
 | Gasoductos (tramos) | 76 tramos | 2025 | OpenInfraES (OSM) | 🟡 A | filtro box aproximado |
 | Demanda eléctrica Madrid (GWh/año) | — (hueco) | — | REE / ESIOS | 🔴 GAP | Falta por CCAA |
 | Potencia instalada por tecnología (GW) | — (hueco) | — | REE | 🔴 GAP | Falta por CCAA |
@@ -83,11 +83,11 @@
 | Indicador | Valor | Año | Fuente | Fiab. | Nota |
 |---|---|---|---|---|---|
 | Estaciones calidad del aire | 39 estaciones | 2025 | MITECO/AEMET (OpenInfraES) | ✅ V |  |
-| Índice O3 (en vivo 08-dic-2026) | 1,70 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V | 16 estaciones Madrid |
-| Índice NO2 (en vivo) | 1,00 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V |  |
-| Índice PM10 (en vivo) | 1,50 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V |  |
-| Índice PM2.5 (en vivo) | 1,60 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V |  |
-| Temperatura actual | 10,90 °C | 2026-12-08 | Open-Meteo (OpenInfraES) | ✅ V | instantánea, no estadística |
+| Índice O3 (en vivo 08-dic-2026) | 1,70 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V | 16 estaciones Madrid · foto instantánea 08-dic, NO estadística anual |
+| Índice NO2 (en vivo) | 1,00 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V | foto instantánea 08-dic, NO estadística anual |
+| Índice PM10 (en vivo) | 1,50 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V | foto instantánea 08-dic, NO estadística anual |
+| Índice PM2.5 (en vivo) | 1,60 índice 1-5 | 2026 | MITECO (OpenInfraES) | ✅ V | foto instantánea 08-dic, NO estadística anual |
+| Temperatura actual | 10,90 °C | 2026-12-08 | Open-Meteo (OpenInfraES) | ✅ V | instantánea, no estadística · foto instantánea 08-dic, NO estadística anual |
 | Emisiones CO₂ (Mt CO₂eq) | — (hueco) | — | Inventario GGEI Comunidad de Madrid | 🔴 GAP | madrid.es bloquea (403) |
 | Emisiones por sector / per cápita | — (hueco) | — | Inventario GGEI | 🔴 GAP | Falta |
 | Días de ola de calor / anomalía | — (hueco) | — | AEMET | 🔴 GAP | Falta normals AEMET |
@@ -97,18 +97,18 @@
 | Indicador | Valor | Año | Fuente | Fiab. | Nota |
 |---|---|---|---|---|---|
 | Red carretera en Madrid | 747,50 km | 2021 | MITMA IMD (OpenInfraES) | ✅ V |  |
-| Tráfico medio (IMD ponderado) | 56.110 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V |  |
+| Tráfico medio (IMD ponderado) | 56.110 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V | último IMD disponible (2021) |
 | Peso de pesados | 9,70 % | 2021 | MITMA (OpenInfraES) | ✅ V |  |
-| Tramo más saturado (M-40) | 184.006 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V |  |
+| Tramo más saturado (M-40) | 184.006 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V | último IMD disponible (2021) |
 | A-1 (tramo máx) | 183.647 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V |  |
 | A-2 (tramo máx) | 170.394 veh/día | 2021 | MITMA (OpenInfraES) | ✅ V |  |
-| Líneas de metro | 12 líneas | 2025 | Metro Madrid / nap (OpenInfraES) | ✅ V | 30 ramales |
-| Estaciones de Cercanías | 90 estaciones | 2025 | OpenInfraES (Renfe/nap) | 🟡 A | filtro box; real ~50-60 |
+| Líneas de metro | 12 líneas | 2025 | Metro Madrid / nap (OpenInfraES) | ✅ V | 12 líneas Metro de Madrid (ramales exóticos, mejor quedarse en líneas) |
+| Estaciones de Cercanías | — (hueco) | 2025 | OpenInfraES (Renfe/nap) | 🔴 GAP | Filtro box sobrecontaba; real ~50-60 estaciones Renfe Cercanías Madrid (verificar con Renfe) |
 | Paradas AVE/Renfe | 74 paradas | 2025 | OpenInfraES (nap) | 🟡 A | filtro box aproximado |
 | Gasolineras | 890 estaciones | 2025 | OpenInfraES | ✅ V | provincia Madrid |
 | Cámaras DGT | 365 cámaras | 2025 | DGT (OpenInfraES) | ✅ V |  |
 | Paneles de mensaje variable DGT | 191 paneles | 2025 | DGT (OpenInfraES) | ✅ V |  |
-| Puntos de recarga VE | 1.385 puntos | 2025 | DGT electrolineras (OpenInfraES) | ✅ V | 5.507 conectores, máx 750 kW |
+| Electrolineras rápida DGT (no total Madrid) | 1.385 puntos | 2025 | DGT electrolineras (OpenInfraES) | ✅ V | Subconjunto red rápida carretera; total Madrid (destino+lento) es decenas de miles (IDAE/MOVES III) |
 | Pasajeros Barajas | — (hueco) | — | AENA | 🔴 GAP | AENA bloquea; falta fuente |
 | Viajeros Metro | — (hueco) | — | Metro de Madrid | 🔴 GAP | Fuente JS |
 | Reparto modal transporte público/coche | — (hueco) | — | EPA movilidad / Ayuntamientos | 🔴 GAP | Falta |
@@ -130,8 +130,8 @@
 | Centros sanitarios | 359 centros | 2025 | OpenInfraES (sanidad_ign) | ✅ V |  |
 | Centros educativos | 3.992 centros | 2025 | OpenInfraES (ciudad_docencia) | ✅ V |  |
 | Cementerios | 261 cementerios | 2025 | OpenInfraES | ✅ V |  |
-| Residencias (mayores) | 54 residencias | 2025 | OpenInfraES | ✅ V |  |
-| Espacios protegidos | 2 espacios | 2025 | OpenInfraES | ✅ V |  |
+| Residencias (mayores) | 54 residencias | 2025 | OpenInfraES | 🟡 A | Subconteo registro parcial OpenInfraES; CAM tiene cientos de convenios (verificar Servicios Sociales) |
+| Espacios protegidos | 2 espacios | 2025 | OpenInfraES | 🟡 A | Subconteo probable (Guadarrama + parques regionales); verificar categoría MITECO/CAM |
 | Aeropuerto Barajas | MAD / LEMD, 609 m, internacional | 2025 | AENA/OurAirports (OpenInfraES) | ✅ V |  |
 
 ---
