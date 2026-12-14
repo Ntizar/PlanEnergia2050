@@ -119,7 +119,7 @@ for pr in pres["top_proyectos"]:
 KPIS = [
     ("1. De cada 100 € de presupuesto, ¿cuántos llegan a obra?", "4,7 € (1.554,7/33.271,7 M€)", "V",
      "Presupuestos 2026 (JSON auditado)", "8–10 € como objetivo de pacto"),
-    ("2. Ejecución por materia (acum. oct-2026, base crédito actual)", "Cap.6 inversiones reales: 48,0 % · Vivienda/rehab.: 19,1 % (7,1 % sobre crédito inicial) · Carreteras: 67,8 % · CRTM: 79,1 %", "V",
+    ("2. Ejecución por materia (acum. oct-2026, base crédito actual)", "Cap.6 inversiones reales: 48,0 % · Vivienda/rehab.: 19,1 % (7,1 % sobre crédito inicial) · Carreteras: 67,8 % (72,2 % sobre crédito inicial) · CRTM: 79,1 % (87,3 % sobre crédito inicial)", "V",
      "CSV oficial comunidad.madrid (g-capitulo-m10-2026) — obligaciones/crédito actual, la base que publica la propia Comunidad cada mes", "Publicada y auditada cada mes"),
     ("3. Plazas de guardería / 1.000 hab.", "Red municipal Madrid: 77 centros, 4.131 plazas (8.758 alumnos) ≈ 2,7/1.000 · Red Comunidad + listas de espera: GAP", "A",
      "diario.madrid.es 7-abr-2026 (red municipal) · cierre: directorio regional de guarderías + Plan de Natalidad y Conciliación", "Piloto: intercambiadores (Conde de Casal); red municipal llega a 80 centros (Francisco Remiro)"),
