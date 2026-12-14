@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madrid 2051 · Resumen ejecutivo</title>
+<style>
+  @page { size: A4; margin: 11mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.5px/1.35 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #111; background: #fff; padding: 10mm; max-width: 190mm; }
+  h1 { font-size: 16px; margin-bottom: 2px; }
+  .sub { color: #555; font-size: 9px; margin-bottom: 8px; }
+  h2 { font-size: 11px; margin: 8px 0 3px; border-bottom: 1.5px solid #111; padding-bottom: 2px; text-transform: uppercase; letter-spacing: .4px; }
+  p { margin-bottom: 4px; }
+  ul, ol { margin: 0 0 4px 14px; }
+  li { margin-bottom: 1.5px; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.5px; }
+  th, td { border: 1px solid #bbb; padding: 2px 4px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  td.est { text-align: center; font-weight: 700; white-space: nowrap; }
+  .check li { list-style: none; margin-left: -10px; }
+  .check li::before { content: "☑ "; }
+  .cierre { margin-top: 8px; padding: 6px 8px; border: 1.5px solid #111; font-size: 11px; font-weight: 700; text-align: center; }
+  .fuentes { margin-top: 6px; font-size: 7.5px; color: #666; }
+  .doscol { display: flex; gap: 10px; }
+  .doscol > div { flex: 1; min-width: 0; }
+  @media print { body { padding: 0; } .no-print { display: none; } }
+</style>
+</head>
+<body>
+<h1>Madrid 2051 · Resumen ejecutivo</h1>
+<p class="sub">Proyecto de infraestructuras para los próximos 5 y 25 años · Tauro (ingeniero de caminos) + Virgo (político) · Diciembre 2026 · 1 página imprimible</p>
+
+<h2>Objetivo</h2>
+<p>Cambiar la escala del tiempo de las infraestructuras de Madrid: hoy de cada 100 € de presupuesto llegan <b>4,7 €</b> a obra. El proyecto fija <b>líneas presupuestarias plurianuales comprometidas</b>, un <b>cuadro de mando con dato oficial</b> y un <b>piloto que empieza en 2026</b>. Ejecución real acum. oct-2026 (CSV oficial de la Comunidad): inversiones reales (cap. 6) al <b>48.9 %</b>, vivienda/rehabilitación al <b>7,1 %</b>, carreteras al <b>72,2 %</b>.</p>
+
+<h2>Criterio de terminado</h2>
+<ul class="check">
+  <li>HTML con base IGN (teselas &gt;5 KB verificadas, 0 errores JS, sin desborde 320–1440 px) renderizado headless</li>
+  <li>Cada KPI con etiqueta V/A/GAP y fuente, o GAP con vía de cierre nombrada</li>
+  <li>GAP #1 (ejecución) cerrado con dato oficial: CSV mes 10-2026 mapeado por código funcional (15/15 materias)</li>
+  <li>Piloto viable técnicamente: Conde de Casal — espacio (300–500 m²), accesibilidad infantil, operación con acústica y aire presupuestados</li>
+  <li>Financiación con partidas reales del presupuesto 2026 (sin partidas fantasma)</li>
+</ul>
+
+<div class="doscol">
+<div>
+<h2>5 años (2026–2031)</h2>
+<ol><li><b>Piloto de guarderías en Conde de Casal + 2 intercambiadores más</b> — 18 meses (Comunidad + Ayuntamiento)</li><li><b>Plan de calor antes del verano 2027</b> — 12 meses (Medio Ambiente + Ayuntamientos)</li><li><b>Cerrar los GAP del cuadro de mando</b> — 12 meses (Cuadro de mando)</li><li><b>Vivienda social entregada</b> — 24 meses (Vivienda)</li><li><b>Deshacer el recorte energético (−51,3 %)</b> — Immediate (Transición energética)</li><li><b>Pacto municipal firmado con los 179</b> — 6 meses (Presidencia + Ayuntamientos)</li><li><b>Mesa de Cercanías con el Estado</b> — 12 meses (Transporte)</li><li><b>Líneas presupuestarias plurianuales comprometidas</b> — En la ley de presupuestos 2027 (Pacto Asamblea)</li></ol>
+</div>
+<div>
+<h2>25 años (hasta 2051)</h2>
+<ol><li><b>Pacto metropolitano: Cercanías + orbitales cuando toque</b> — M-45 peaje 98,66 M€ · M-407 10,95 M€ · obra ya: M-607 22,40 M€</li><li><b>Autarquía hídrica</b> — Reutilización de las 258 EDAR + red sin fugas; desalación descartada (Madrid sin costa)</li><li><b>Red eléctrica + almacenamiento para la carga real</b> — IA/data centers: competitividad industrial es la única materia que duplica (+132 %, 19,5→45,3 M€)</li><li><b>Adaptación al clima</b> — Infraestructura verde, resiliencia de ola de calor para 1,34 M de mayores</li><li><b>Intercambiadores como nodos de barrio (TOD)</b> — Guardería, salud (359 centros) y educación (3.992) en el nodo de transporte</li><li><b>Red completa de metro/Cercanías</b> — Capacidad + cobertura para 7,14 M de habitantes y el área metropolitana</li></ol>
+</div>
+</div>
+
+<h2>KPIs por los que un político debería responder</h2>
+<table>
+  <thead><tr><th>KPI</th><th>Base verificada o GAP</th><th>Estado</th></tr></thead>
+  <tbody><tr><td>De cada 100 € de presupuesto, ¿cuántos llegan a obra?</td><td>4,7 € (1.554,7/33.271,7 M€)</td><td class='est'>V</td></tr><tr><td>Ejecución por materia (acum. oct-2026)</td><td>Cap.6 inversiones reales: 48,9 % · Vivienda/rehab.: 7,1 % · Carreteras: 72,2 % · CRTM: 87,3 %</td><td class='est'>V</td></tr><tr><td>Plazas de guardería / 1.000 hab.</td><td>Base: 0,56 centros educativos/mil</td><td class='est'>GAP</td></tr><tr><td>Litros/hab·día y % reutilización</td><td>Nitratos 17,72 mg/L (cumple)</td><td class='est'>GAP</td></tr><tr><td>Días con NO2/PM2.5/O3 por encima de límite</td><td>39 estaciones de medida</td><td class='est'>GAP</td></tr><tr><td>Vivienda entregada (no anunciada)</td><td>13.416 viv. turísticas / 51.335 plazas; viv. social ejec. 50,8 % oct-26</td><td class='est'>GAP</td></tr><tr><td>Calor: días de alerta y mayores protegidos</td><td>1.342.648 mayores de 65</td><td class='est'>PARCIAL</td></tr><tr><td>Pacto territorial: municipios con plan firmado</td><td>179 municipios · 15 M€ de ayudas</td><td class='est'>GAP</td></tr><tr><td>Tarifa como % del ingreso medio</td><td>Tarifa de equilibrio 1.889,9 M€</td><td class='est'>GAP</td></tr><tr><td>Valor por dinero: €/km por línea</td><td>L11: 180,7 M€ (mayor proyecto)</td><td class='est'>V</td></tr><tr><td>Encender el cuadro de mando</td><td>26 GAP de 82 indicadores</td><td class='est'>GAP</td></tr></tbody>
+</table>
+
+<h2>Primera acción (próximos 90 días)</h2>
+<ol>
+  <li>Firmar el piloto de guarderías en el intercambiador de <b>Conde de Casal</b> (reforma 15,33 M€ + L11 ampliada 180,70 M€; fit-out 0,5–1,2 M€; 18 meses).</li>
+  <li>Publicar el cuadro de mando de ejecución con el dato oficial oct-2026 y nombrar responsable y plazo para los 25 GAP restantes.</li>
+  <li>Abrir la mesa de Cercanías con el Estado y firmar el pacto municipal de los 179 con las ayudas de 15 M€.</li>
+</ol>
+
+<div class="cierre">«Alguien empezó. Empezó en 2026.»</div>
+<p class="fuentes">Fuentes: presupuesto 2026 Comunidad de Madrid (auditado) · ejecución oficial mes 10-2026 (comunidad.madrid, CSV por programa funcional) · OpenInfraES (82 indicadores, 16 KPIs, capas) · padrón INE 2025 · IGN WMTS IGNBaseTodo CC-BY 4.0. Proyecto: Tauro + Virgo para David Antizar.</p>
+</body>
+</html>
