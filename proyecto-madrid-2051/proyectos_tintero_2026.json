@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "titulo": "Proyectos de infraestructura de Madrid: en el tintero y se van a hacer",
+  "fecha_compilacion": "2026-12-14",
+  "compilado_por": "Tauro (ingeniero) para David Antizar",
+  "metodo": "cada entrada con fuente verificable (BOCM, BOE, comunidad.madrid, Adif, presupuesto 2026 auditado, prensa con fecha); sin estimaciones",
+  "repo_contexto": "proyecto-madrid-2051 (Madrid 2051, 5/25 años)"
+ },
+ "se_van_a_hacer": [
+  {
+   "proyecto": "L11 ampliación Plaza Elíptica–Conde de Casal",
+   "importe_M€": 180.7,
+   "estado": "en construcción — tuneladora Mayrit completó el avance Comillas–Madrid Río (jun 2026, 1.114 km en 75 días); estaciones Comillas, Madrid Río, Palos de la Frontera, Atocha, Conde de Casal (Acciona–Dragados–Rover)",
+   "fuente": "presupuesto 2026 CM (auditado, repo) + tunnelsandtunnelling.com (jun 2026)"
+  },
+  {
+   "proyecto": "L3 ampliación a Getafe (El Casar–Villaverde Alto)",
+   "importe_M€": 129.0,
+   "estado": "obras abiertas abr 2025 — primera ampliación de la red en una década; túnel de 2.600 m; da a MetroSur un segundo enlace con la capital",
+   "fuente": "comunidad.madrid noticias 2025-04-21"
+  },
+  {
+   "proyecto": "L5 ampliación a Aeropuerto (Alameda de Osuna–T1/T2/T3)",
+   "importe_M€": 77.9,
+   "estado": "adjudicada — obras de prolongación a las tres terminales",
+   "fuente": "presupuesto 2026 CM (repo) + comunidad.madrid 2025-04-21"
+  },
+  {
+   "proyecto": "Nueva línea de metro en Madrid Nuevo Norte",
+   "importe_M€": 331.62,
+   "estado": "estudio informativo aprobado definitivamente (BOCM 21/10/2026) — alternativa 5: extensión de la L1 desde Chamartín con paradas Centro de Negocios, Fuencarral Sur y Fuencarral Norte; 3 estaciones nuevas, intercambio en Chamartín con L1/L10, ramal de conexión con la L10 y ramal a cocheras; presupuesto base de licitación 331.624.956,22 € (sin IVA)",
+   "fuente": "BOCM-20261021-34 + BOCM-20260310-18 + contratos-publicos.comunidad.madrid"
+  },
+  {
+   "proyecto": "Cercanías Madrid — paquete de actuaciones del plan 2018-2025 (5.089 M€) aún vivo",
+   "importe_M€": null,
+   "estado": "en curso y licitando: Atocha esquema 4+4+2 (~56 M€, en obras 3T2024–2T2026); estaciones nuevas Las Rejas y Campo de las Naciones (redacción licitada mar 2026, 2,18 M€ — ninguna abierta); vía de contorno Chamartín–San Fernando (licutada may 2026, 2,42 M€) + actuaciones San Fernando–Guadalajara; plan de modernización 1.350 M€ anunciado mar 2026 (Adif 650 + Renfe 700, trenes y talleres)",
+   "fuente": "elPeriódico 2026-11-24 + adif.es (licitaciones mar/may 2026) + Adif Declaración sobre la Red 2026"
+  },
+  {
+   "proyecto": "AVE Madrid–Extremadura, tramo Talavera–Talayuela (tramos III y IV, 46 km)",
+   "importe_M€": 14.73,
+   "estado": "redacción licitada (BOE oct 2026, 4 lotes); ofertas hasta 10/11/2026; adjudicación prevista fin 2026–inicio 2027; proyectos redactados ~2029; DIA pendiente. La línea ya funciona parcialmente desde jul 2022",
+   "fuente": "BOE-B-2026-32650 + europa press 2026-09-22 + elPeriódico Extremadura 2026-10-08 + hoy.es"
+  },
+  {
+   "proyecto": "M-607 tercer carril (Tres Cantos Norte–Colmenar Sur)",
+   "importe_M€": 22.4,
+   "estado": "partida viva en presupuesto 2026 (ya en el proyecto Madrid 2051)",
+   "fuente": "presupuesto 2026 CM (repo)"
+  },
+  {
+   "proyecto": "M-50 del agua — Segundo Anillo de Distribución (Canal de Isabel II)",
+   "importe_M€": null,
+   "estado": "en construcción: 80 de 104 km construidos; 1ª fase culmina 2027 (suministro a >1 millón de hab.); tramo 5 Boadilla (2,2 km, Ø1,6 m) en obras; tramo 7 (Getafe, Fuenlabrada, Leganés, Pinto) con expropiaciones publicadas; planta potabilizadora Colmenar Viejo +160 M€; ~50 M€ hasta 2030",
+   "fuente": "comunidad.madrid 2026-09-10 (Debate Estado Región) + xataka.com + cadena SER 2026-09-11"
+  },
+  {
+   "proyecto": "M-60 Autopista Madrileña del Suroeste (Valdemorillo–Griñón, 41 km)",
+   "importe_M€": null,
+   "estado": "visto bueno regional recibido; la paga la Comunidad; cose Navalcarnero–Brunete (municipios de mayor crecimiento)",
+   "fuente": "aqui.madrid 2026-07-22 (Vallespín) + Wikipedia M-60"
+  },
+  {
+   "proyecto": "Estación Imperial (Cercanías, entre Príncipe Pío y Pirámides)",
+   "importe_M€": null,
+   "estado": "prevista en el plan de Cercanías; aún sin licitar (a diferencia de Las Rejas y Campo de las Naciones)",
+   "fuente": "elPeriódico 2026-11-24"
+  }
+ ],
+ "en_el_tintero": [
+  {
+   "proyecto": "Ampliación MetroSur / L12 (hacia Fuenlabrada)",
+   "estado": "descartada jun 2026 — informe desfavorable del Ministerio de Defensa (las excavaciones afectaban a terrenos militares); hay estaciones excavadas y nunca abiertas (El Vivero en Fuenlabrada, La Pollina); se estudia retomar enlazando con la L12 en la estación Poza del Agua",
+   "fuente": "Wikipedia Línea 12 (Metro de Madrid), refs a informe Defensa jun 2026"
+  },
+  {
+   "proyecto": "Cierre norte de la M-50 (M-61, túnel ~10 km bajo el Monte de El Pardo)",
+   "estado": "anteproyecto >3.000 M€ que el Ministerio de Transportes rechaza años por impacto en espacio protegido; aprobado como M-61 en 2008, paralizado en 2009 (competencias + crisis); el Gobierno central rechazó el cierre en 2024 sin alternativa; Tres Cantos lo reclama; el crecimiento del norte se proyecta contando con un anillo que el Estado no piensa cerrar",
+   "fuente": "aqui.madrid 2026-07-22 + moción VOX (transparencia.ssreyes.org, 2025) + ecologistasenaccion.org"
+  },
+  {
+   "proyecto": "M-70 / Supercircunvalación exterior de Madrid",
+   "estado": "pentágono de autovías que uniría Ávila, Segovia, Guadalajara y Toledo enlazando las seis radiales; proyecto de Estado a largo plazo, 'en condicional', hecho de autovías existentes y otras sin construir; no figura en el plano de ningún desarrollo",
+   "fuente": "aqui.madrid 2026-07-22 + Wikipedia Supercircunvalación exterior de Madrid"
+  },
+  {
+   "proyecto": "Anillo viario de las radiales norte (factura pendiente de los planes urbanísticos)",
+   "estado": "los planes aprobados no contabilizan el anillo que su crecimiento demanda; cada barrio nuevo vuelca sus coches sobre anillos que nadie paga",
+   "fuente": "aqui.madrid 2026-07-22 (análisis)"
+  }
+ ],
+ "encaje_con_madrid_2051": {
+  "5_años": [
+   "L11 + Conde de Casal (piloto guarderías sobre el intercambiador reformado)",
+   "L3-Getafe y L5-aeropuerto en ejecución",
+   "Cercanías: Atocha 4+4+2 y licitaciones de Las Rejas/Campo de las Naciones → mesa de Cercanías con el Estado",
+   "M-50 del agua tramos 5 y 7 → fugas/reutilización y autarquía hídrica",
+   "M-607 tercer carril (ya en el proyecto)"
+  ],
+  "25_años": [
+   "L12/MetroSur: reactivar vía Poza del Agua cuandoDefense lo permita",
+   "M-61 cierre norte M-50: convenio Estado-Comunidad (3.000 M€ anteproyecto)",
+   "M-70 supercircunvalación: horizonte de Estado",
+   "Nueva línea MNN (L1 extendida) como motor del norte emergente",
+   "AVE Madrid–Extremadura completo ~2029+"
+  ],
+  "lectura_politica": "El tintero no es falta de proyectos: es falta de pagador y de plazo. M-61 y M-70 llevan 20+ años 'en condicional'; la L12 cayó por un informe de Defensa; mientras, lo que sí avanza (L11, L3, L5, MNN, M-50 del agua, Cercanías) lo paga la Comunidad o Adif con plan propio. La lección para el pacto: las líneas plurianuales con pagador nombrado."
+ }
+}
