@@ -13,7 +13,8 @@ REPO = os.path.expanduser("~/Projects/PlanEnergia2050/caminos-madrid-2026")
 OIE = "/home/nan/Projects/OpenInfraES/datos"
 
 # ---------- carga de datos ----------
-ejec = json.load(open(f"{SCR}/ejecucion_materias_2026.json", encoding="utf-8"))
+_EJ = os.path.expanduser("~/Projects/PlanEnergia2050/proyecto-madrid-2051/ejecucion_materias_2026.json")
+ejec = json.load(open(_EJ if os.path.exists(_EJ) else f"{SCR}/ejecucion_materias_2026.json", encoding="utf-8"))
 pres = json.load(open(f"{REPO}/datos_presupuesto_2026.json", encoding="utf-8"))
 meta = pres["meta"]
 
@@ -80,7 +81,7 @@ def exec_badge(pct):
 # ---------- datos de diagnóstico (verificados, datos_madrid.csv + presupuesto) ----------
 HERO_KPIS = [
     ("Inversión real 2026", "4,7 %", "1.554,7 M€ de 33.271,7 M€ · V"),
-    ("Ejecución cap. 6 (oct-26)", "48,9 %", "565,7 M€oblig./1.157,6 M€ · V oficial"),
+    ("Ejecución cap. 6 (oct-26)", "48,0 %", "565,7 M€ oblig./1.178,8 M€ crédito actual · V oficial"),
     ("Municipios del pacto", "179", "Padrón INE 2025 · V"),
     ("Piloto Conde de Casal", "15,3 M€", "+ L11 180,7 M€ que llega ahí · V"),
 ]
@@ -118,20 +119,20 @@ for pr in pres["top_proyectos"]:
 KPIS = [
     ("1. De cada 100 € de presupuesto, ¿cuántos llegan a obra?", "4,7 € (1.554,7/33.271,7 M€)", "V",
      "Presupuestos 2026 (JSON auditado)", "8–10 € como objetivo de pacto"),
-    ("2. Ejecución por materia (acum. oct-2026)", "Cap.6 inversiones reales: 48,9 % · Vivienda/rehab.: 7,1 % · Carreteras: 72,2 % · CRTM: 87,3 %", "V",
-     "CSV oficial comunidad.madrid (g-capitulo-m10-2026) + mapeo por código funcional", "Publicada y auditada cada mes"),
-    ("3. Plazas de guardería / 1.000 hab.", "Base: 0,56 centros educativos/mil", "GAP",
-     "Cierre: directorio regional de guarderías", "Piloto: intercambiadores (Conde de Casal)"),
+    ("2. Ejecución por materia (acum. oct-2026, base crédito actual)", "Cap.6 inversiones reales: 48,0 % · Vivienda/rehab.: 19,1 % (7,1 % sobre crédito inicial) · Carreteras: 67,8 % · CRTM: 79,1 %", "V",
+     "CSV oficial comunidad.madrid (g-capitulo-m10-2026) — obligaciones/crédito actual, la base que publica la propia Comunidad cada mes", "Publicada y auditada cada mes"),
+    ("3. Plazas de guardería / 1.000 hab.", "Red municipal Madrid: 77 centros, 4.131 plazas (8.758 alumnos) ≈ 2,7/1.000 · Red Comunidad + listas de espera: GAP", "A",
+     "diario.madrid.es 7-abr-2026 (red municipal) · cierre: directorio regional de guarderías + Plan de Natalidad y Conciliación", "Piloto: intercambiadores (Conde de Casal); red municipal llega a 80 centros (Francisco Remiro)"),
     ("4. Litros/hab·día y % reutilización", "Nitratos 17,72 mg/L (cumple)", "GAP",
      "Cierre: memoria de sostenibilidad Canal de Isabel II", "258 EDAR como reserva; medir el grifo"),
     ("5. Días con NO2/PM2.5/O3 por encima de límite", "39 estaciones de medida", "GAP",
      "Cierre: datos abiertos MITECO/AEMET", "Reducir días de superación"),
-    ("6. Vivienda entregada (no anunciada)", "13.416 viv. turísticas / 51.335 plazas; viv. social ejec. 50,8 % oct-26", "GAP",
+    ("6. Vivienda entregada (no anunciada)", "13.416 viv. turísticas / 51.335 plazas; viv. social ejec. 50,9 % oct-26 (s/crédito actual)", "GAP",
      "Cierre: INE censo + visados", "Entregada > anunciada"),
-    ("7. Calor: días de alerta y mayores protegidos", "1.342.648 mayores de 65", "PARCIAL",
-     "Cierre días de ola: AEMET", "Plan de calor antes del verano 2027"),
-    ("8. Pacto territorial: municipios con plan firmado", "179 municipios · 15 M€ de ayudas", "GAP",
-     "Cierre: registro de ayudas de la Comunidad", "Inversión/hab sin depender del tamaño"),
+    ("7. Calor: días de alerta y mayores protegidos", "Mayores de 65: 1.342.648 (V, INE 2025) · Días de ola de calor: GAP", "A",
+     "Cierre días de ola: AEMET/MeteoGalicia + plan de calor de la Comunidad", "Plan de calor antes del verano 2027"),
+    ("8. Pacto territorial: municipios con plan firmado", "179 municipios · 15 M€ de ayudas · Plan Estratégico de Comunicaciones: Observatorio de Conectividad (instrumento de medición real)", "GAP",
+     "Cierre: registro de ayudas + Observatorio de Conectividad (comunidad.madrid sep-2026)", "Inversión/hab sin depender del tamaño"),
     ("9. Tarifa como % del ingreso medio", "Tarifa de equilibrio 1.889,9 M€", "GAP",
      "Cierre: salario medio (rondas previas)", "Pareja honesta tarifa/renta"),
     ("10. Valor por dinero: €/km por línea", "L11: 180,7 M€ (mayor proyecto)", "V",
@@ -145,7 +146,7 @@ RIESGOS = [
     ("Piloto: ruido y gases del intercambiador", "Partida acústica + filtración de aire presupuestada desde el día uno, dentro del plan de reforma (15,33 M€); ubicación volteada al tráfico; patio cerrado", "Comunidad + Ayuntamiento", "Mitigado en diseño"),
     ("Cambio de gobierno a mitad de obra", "Líneas presupuestarias plurianuales comprometidas + cuadro de mando independiente + informe público anual de ejecución", "Pacto en la Asamblea", "Diseño del pacto"),
     ("Sequía o restricción de grifo con firma debajo", "Reutilización de las 258 EDAR + medición de consumo (cerrar el GAP con Canal de Isabel II)", "Canal de Isabel II", "Reserva 25 años"),
-    ("Ejecución que no llega a la obra", "Ejecución publicada cada mes con dato oficial (oct-2026 ya la abre: cap.6 48,9 %)", "Cada consejería", "En marcha"),
+    ("Ejecución que no llega a la obra", "Ejecución publicada cada mes con dato oficial (oct-2026 ya la abre: cap.6 48,0 %)", "Cada consejería", "En marcha"),
     ("GAPs de dato que paralizan la planificación", "Meta-KPI 0: cada GAP con vía de cierre nombrada y responsable", "Cuadro de mando", "26 GAP mapeados"),
     ("Periferia sin alternativa (ZBE en crudo)", "«Aire limpio + alternativa asequible»: no acelerar sin opción real en Getafe/Alcorcón/Fuenlabrada", "Movilidad", "Reempaquetado"),
     ("Orbitales que mueren con el gobierno", "«Orbital en obra» gana a «orbital en papel»: tercer carril M-607 (22,4 M€) como prototype", "Infra. del transporte", "Lista 25 años"),
@@ -314,13 +315,15 @@ for cod, m in mat_order:
         pct = m["ejecucion_pct_oct26"]
         ejec_rows += (
             f'<tr><th scope="row">{m["materia"]}</th>'
-            f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito 2026">{fmt_es(m["credito_actual_M"],1)} M€</td>'
+            f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito inicial">{fmt_es(m.get("credito_inicial_M", m["credito_actual_M"]),1)} M€</td>'
+            f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito actual">{fmt_es(m["credito_actual_M"],1)} M€</td>'
             f'<td class="nz-table__num nz-table__right" data-etiqueta="Obligado oct-26">{fmt_es(m["obligaciones_M"],1)} M€</td>'
             f'<td class="nz-table__right" data-etiqueta="Ejecución"><span class="nz-badge nz-badge--sm {exec_badge(pct)}">{fmt_es(pct,1)} %</span></td></tr>'
         )
 ejec_rows += (
     f'<tr><th scope="row"><b>TOTAL CAPÍTULO 6 · Inversiones reales</b></th>'
-    f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito 2026">{fmt_es(c6["credito_actual_M"],1)} M€</td>'
+    f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito inicial">{fmt_es(c6["credito_inicial_M"],1)} M€</td>'
+    f'<td class="nz-table__num nz-table__right" data-etiqueta="Crédito actual">{fmt_es(c6["credito_actual_M"],1)} M€</td>'
     f'<td class="nz-table__num nz-table__right" data-etiqueta="Obligado oct-26">{fmt_es(c6["obligaciones_M"],1)} M€</td>'
     f'<td class="nz-table__right" data-etiqueta="Ejecución"><span class="nz-badge nz-badge--sm {exec_badge(c6["ejecucion_pct"])}">{fmt_es(c6["ejecucion_pct"],1)} %</span></td></tr>'
 )
@@ -374,6 +377,28 @@ js_final = (JS
     .replace("__CDc_JSON__", json.dumps(CDc))
     .replace("__IGN_URL__", IGN_URL))
 
+# ---------- anexo: el tintero y lo que viene (JSON del repo, auditado por @virgo) ----------
+ANEXO_PATH = os.path.expanduser("~/Projects/PlanEnergia2050/proyecto-madrid-2051/proyectos_tintero_2026.json")
+anexo = json.load(open(ANEXO_PATH, encoding="utf-8")) if os.path.exists(ANEXO_PATH) else {"se_van_a_hacer": [], "en_el_tintero": []}
+anexo_van_rows = ""
+for e in anexo["se_van_a_hacer"]:
+    imp = fmt_es(e["importe_M€"], 1) + " M€" if e.get("importe_M€") else "—"
+    anexo_van_rows += (
+        f'<tr><th scope="row">{e["proyecto"]}</th>'
+        f'<td class="nz-table__num nz-table__right" data-etiqueta="Importe">{imp}</td>'
+        f'<td data-etiqueta="Estado">{e["estado"]}</td>'
+        f'<td data-etiqueta="Fuente">{e["fuente"]}</td></tr>'
+    )
+anexo_tintero_rows = ""
+for e in anexo["en_el_tintero"]:
+    anexo_tintero_rows += (
+        f'<tr><th scope="row">{e["proyecto"]}</th>'
+        f'<td data-etiqueta="Estado">{e["estado"]}</td>'
+        f'<td data-etiqueta="Fuente">{e["fuente"]}</td></tr>'
+    )
+n_van = len(anexo["se_van_a_hacer"])
+n_tintero = len(anexo["en_el_tintero"])
+
 html = f"""<!DOCTYPE html>
 <html lang="es" data-nz-theme="dark">
 <head>
@@ -396,7 +421,7 @@ html = f"""<!DOCTYPE html>
   <nav class="nav-secciones">
     <a href="#diagnostico">Diagnóstico</a><a href="#cinco">5 años</a><a href="#veinticinco">25 años</a>
     <a href="#mapa-seccion">Mapa</a><a href="#kpis">KPIs</a><a href="#financiacion">Financiación</a>
-    <a href="#riesgos">Riesgos</a><a href="#firma">La firma</a>
+    <a href="#riesgos">Riesgos</a><a href="#tintero">El tintero</a><a href="#firma">La firma</a>
   </nav>
 </section>
 
@@ -408,11 +433,12 @@ html = f"""<!DOCTYPE html>
   <p class="nz-lbl">Fuente: CSV oficial de ejecución de la Comunidad de Madrid (mes 10, 2026), mapeado a nuestras 15 materias por código de programa funcional (453A, 453B…). Obligaciones sobre crédito actual. <b>GAP #1 cerrado con dato real</b> — antes era un hueco; ahora es una cifra con fuente.</p>
   <div class="nz-table-wrap nz-table-wrap--apilable">
     <table class="nz-table nz-table--apilable">
-      <thead><tr><th>Materia (programa funcional)</th><th class="nz-table__right">Crédito 2026</th><th class="nz-table__right">Obligado oct-26</th><th class="nz-table__right">Ejecución</th></tr></thead>
+      <thead><tr><th>Materia (programa funcional)</th><th class="nz-table__right">Crédito inicial</th><th class="nz-table__right">Crédito actual</th><th class="nz-table__right">Obligado oct-26</th><th class="nz-table__right">Ejecución (s/c actual)</th></tr></thead>
       <tbody>{ejec_rows}</tbody>
     </table>
   </div>
-  <div class="nz-callout nz-callout--warn"><b>El dato que duele:</b> Vivienda y rehabilitación tiene 509,7 M€ de crédito y solo ha obligado 36,0 M€ en diez meses (7,1 %). Las inversiones reales del capítulo 6 van al 48,9 %. Carreteras, en cambio, ejecuta 72,2 %: la máquina de mantenimiento funciona; la de vivienda, no.</div>
+  <div class="nz-callout nz-callout--warn"><b>El dato que duele (y su reconciliación):</b> Vivienda y rehabilitación arrancó 2026 con 509,7 M€ de crédito inicial, pero su crédito actual es 188,7 M€ — 321 M€ se trasladaron a otros programas durante el año. Sobre crédito actual ha obligado 36,0 M€ (19,1 %); sobre el inicial, 7,1 %. En ambas bases es la materia invertida que menos ejecuta — y además su crédito se recortó a mitad de año. Carreteras ejecuta 67,8 % (s/c actual) y el capítulo 6, 48,0 %: la máquina de mantenimiento funciona; la de vivienda, no.</div>
+  <div class="nz-callout nz-callout--note"><b>Reconciliación de la inversión — el 4,7 % vs el 48,0 %:</b> dos bases distintas, ambas con fuente. (1) El 4,7 % del KPI #1 mide el peso de la inversión real sobre el presupuesto total: cap. 6 del presupuesto auditado (1.554,7 M€) / 33.271,7 M€. (2) El 48,0 % mide la ejecución del cap. 6 sobre su crédito actual del CSV oficial (obligaciones 565,7 / crédito actual 1.178,8 M€; inicial 1.157,6 + 21,2 de modificaciones) — la base que publica la propia Comunidad cada mes. La diferencia entre el cap. 6 auditado (1.554,7) y el crédito actual del CSV (1.178,8) es de 375,9 M€: el CSV cubre el presupuesto corriente por centros presupuestarios (12 secciones generales); el presupuesto auditado suma el cap. 6 de toda la CAM, que incluye inversión de entes (p. ej. Metro de Madrid: 357,0 M€ de inversión real). Reconciliación línea a línea: GAP declarado, vía de cierre: liquidación 2026. Obligado ≠ pagado.</div>
   <div class="nz-callout nz-callout--note"><b>Honestidad metodológica:</b> de los 82 indicadores del cuadro de mando, 45 son Verificados, 11 Aproximados y 26 son GAP. Cada GAP de esta página lleva su vía de cierre nombrada (fuente + responsable). No se rellena un hueco con una estimación presentada como dato.</div>
 </section>
 
@@ -487,6 +513,26 @@ html = f"""<!DOCTYPE html>
   </div>
 </section>
 
+<section id="tintero">
+  <h2 class="nz-h2">El tintero y lo que viene</h2>
+  <p class="nz-lbl">Dos tinteros, con fuente cada proyecto. <b>El transportista</b> (M-61, M-70, MetroSur) es obra parada que aún no vota: anillos que hará falta dentro de 20 años. <b>El social</b> (guarderías, sanidad, digital rural) es carencia crónica que vota cada año: familias y serranos. A los dos les falta pagador y plazo; el social tiene coste electoral anual — por eso se financia más fácil. <b>{n_van} proyectos «se van a hacer»</b> (dinero puesto u obras abiertas) y <b>{n_tintero} en el tintero</b> (parados o descartados). <small>Anexo auditado: proyectos_tintero_2026.json (BOCM, BOE, Adif, comunidad.madrid, prensa con fecha).</small></p>
+  <h3 class="nz-h3">Se van a hacer ({n_van}) — dinero puesto u obras abiertas</h3>
+  <div class="nz-table-wrap nz-table-wrap--apilable">
+    <table class="nz-table nz-table--apilable">
+      <thead><tr><th>Proyecto</th><th class="nz-table__right">Importe</th><th>Estado</th><th>Fuente</th></tr></thead>
+      <tbody>{anexo_van_rows}</tbody>
+    </table>
+  </div>
+  <h3 class="nz-h3">En el tintero ({n_tintero}) — parados o descartados</h3>
+  <div class="nz-table-wrap nz-table-wrap--apilable">
+    <table class="nz-table nz-table--apilable">
+      <thead><tr><th>Proyecto</th><th>Estado</th><th>Fuente</th></tr></thead>
+      <tbody>{anexo_tintero_rows}</tbody>
+    </table>
+  </div>
+  <div class="nz-callout nz-callout--success"><b>La bandera:</b> la guardería en el intercambiador de Conde de Casal convierte el tintero social en «se va a hacer» — visible, rápido y bipartisan. Es la prueba de que el pacto funciona: carencia crónica → proyecto con pagador y plazo. Y la mitad social crece: Ciudad de la Salud (La Paz) 766,4 M€ licitados, red municipal de guarderías hacia los 80 centros, y el Observatorio de Conectividad midiendo el digital rural de los 179.</div>
+</section>
+
 <section id="firma">
   <h2 class="nz-h2">La firma</h2>
   <div class="nz-article">
@@ -498,7 +544,8 @@ html = f"""<!DOCTYPE html>
 </section>
 
 <footer>
-  <p><b>Fuentes:</b> presupuesto 2026 Comunidad de Madrid (auditado, JSON del repo) · ejecución oficial mes 10-2026 (CSV comunidad.madrid, mapeo por código funcional) · OpenInfraES (82 indicadores, 16 KPIs, capas de infraestructura) · padrón INE 2025 · IGN WMTS IGNBaseTodo CC-BY 4.0 · Aurora v10.10.0.</p>
+  <p><b>Fuentes:</b> presupuesto 2026 Comunidad de Madrid (auditado, JSON del repo) · ejecución oficial mes 10-2026 (CSV comunidad.madrid, obligaciones/crédito actual, mapeo por código funcional) · anexo de proyectos con fuente (proyectos_tintero_2026.json: 14 «se van a hacer» + 4 en el tintero; sanidad, guarderías y digital rural auditados por @virgo: BOCM, BOE, Adif, comunidad.madrid, diario.madrid.es) · OpenInfraES (82 indicadores, 16 KPIs, capas de infraestructura) · padrón INE 2025 · IGN WMTS IGNBaseTodo CC-BY 4.0 · Aurora v10.10.0.</p>
+  <p><b>Resumen ejecutivo (1 página imprimible):</b> <a href="resumen_ejecutivo.html">HTML</a> · <a href="resumen_ejecutivo.pdf">PDF</a></p>
   <p>Proyecto: Tauro (ingeniero de caminos) + Virgo (político) para David Antizar · Diciembre 2026 · Hecho con ❤️ por David Antizar</p>
 </footer>
 
@@ -556,7 +603,7 @@ resumen = f"""<!DOCTYPE html>
 <p class="sub">Proyecto de infraestructuras para los próximos 5 y 25 años · Tauro (ingeniero de caminos) + Virgo (político) · Diciembre 2026 · 1 página imprimible</p>
 
 <h2>Objetivo</h2>
-<p>Cambiar la escala del tiempo de las infraestructuras de Madrid: hoy de cada 100 € de presupuesto llegan <b>4,7 €</b> a obra. El proyecto fija <b>líneas presupuestarias plurianuales comprometidas</b>, un <b>cuadro de mando con dato oficial</b> y un <b>piloto que empieza en 2026</b>. Ejecución real acum. oct-2026 (CSV oficial de la Comunidad): inversiones reales (cap. 6) al <b>{c6p['ejecucion_pct']} %</b>, vivienda/rehabilitación al <b>7,1 %</b>, carreteras al <b>72,2 %</b>.</p>
+<p>Cambiar la escala del tiempo de las infraestructuras de Madrid: hoy de cada 100 € de presupuesto llegan <b>4,7 €</b> a obra. El proyecto fija <b>líneas presupuestarias plurianuales comprometidas</b>, un <b>cuadro de mando con dato oficial</b> y un <b>piloto que empieza en 2026</b>. Ejecución real acum. oct-2026 (CSV oficial de la Comunidad): inversiones reales (cap. 6) al <b>{c6p['ejecucion_pct']} %</b>, vivienda/rehabilitación al <b>19,1 %</b> del crédito actual (7,1 % del inicial), carreteras al <b>67,8 %</b>. 18 proyectos catalogados con fuente en el anexo (14 «se van a hacer», 4 en el tintero).</p>
 
 <h2>Criterio de terminado</h2>
 <ul class="check">
@@ -592,7 +639,7 @@ resumen = f"""<!DOCTYPE html>
 </ol>
 
 <div class="cierre">«Alguien empezó. Empezó en 2026.»</div>
-<p class="fuentes">Fuentes: presupuesto 2026 Comunidad de Madrid (auditado) · ejecución oficial mes 10-2026 (comunidad.madrid, CSV por programa funcional) · OpenInfraES (82 indicadores, 16 KPIs, capas) · padrón INE 2025 · IGN WMTS IGNBaseTodo CC-BY 4.0. Proyecto: Tauro + Virgo para David Antizar.</p>
+<p class="fuentes">Fuentes: presupuesto 2026 Comunidad de Madrid (auditado) · ejecución oficial mes 10-2026 (comunidad.madrid, CSV por programa funcional) · OpenInfraES (82 indicadores, 16 KPIs, capas) · padrón INE 2025 · anexo de proyectos (18 con fuente: BOCM, BOE, Adif, comunidad.madrid, diario.madrid.es) · IGN WMTS IGNBaseTodo CC-BY 4.0. Proyecto: Tauro + Virgo para David Antizar.</p>
 </body>
 </html>"""
 

@@ -5,127 +5,146 @@
   "261A": {
    "materia": "Vivienda y rehabilitación",
    "desc_programa": "VIVIENDA Y REHABILITACIÓN",
-   "credito_actual_M": 509.7,
+   "credito_inicial_M": 509.7,
+   "credito_actual_M": 188.7,
    "obligaciones_M": 36.0,
-   "ejecucion_pct_oct26": 7.1,
+   "ejecucion_pct_oct26": 19.1,
    "p26_M": 509.7
   },
   "261B": {
    "materia": "Vivienda social",
    "desc_programa": "VIVIENDA SOCIAL",
-   "credito_actual_M": 244.4,
+   "credito_inicial_M": 244.4,
+   "credito_actual_M": 243.8,
    "obligaciones_M": 124.1,
-   "ejecucion_pct_oct26": 50.8,
+   "ejecucion_pct_oct26": 50.9,
    "p26_M": 244.4
   },
   "261O": {
    "materia": "Suelo y consorcios urbanísticos",
    "desc_programa": "SUELO Y CONSORCIOS URBANÍSTICOS",
-   "credito_actual_M": 12.6,
+   "credito_inicial_M": 12.6,
+   "credito_actual_M": 12.5,
    "obligaciones_M": 5.5,
-   "ejecucion_pct_oct26": 43.7,
+   "ejecucion_pct_oct26": 43.9,
    "p26_M": 12.6
   },
   "261P": {
    "materia": "Planificación y gestión urbanística",
    "desc_programa": "PLANIFICACIÓN Y GESTIÓN URBANÍSTICA",
-   "credito_actual_M": 15.7,
+   "credito_inicial_M": 15.7,
+   "credito_actual_M": 14.8,
    "obligaciones_M": 8.7,
-   "ejecucion_pct_oct26": 55.3,
+   "ejecucion_pct_oct26": 58.4,
    "p26_M": 15.7
   },
   "411A": {
    "materia": "Agricultura y regadíos",
    "desc_programa": "AGRICULTURA,GANADERÍA Y ALIMENTACIÓN",
-   "credito_actual_M": 67.7,
+   "credito_inicial_M": 67.7,
+   "credito_actual_M": 70.7,
    "obligaciones_M": 39.3,
-   "ejecucion_pct_oct26": 58.1,
+   "ejecucion_pct_oct26": 55.6,
    "p26_M": 67.7
   },
   "451M": {
    "materia": "Dirección y gestión (VTI)",
    "desc_programa": "DIREC.Y GEST.ADM. VIV. TTES. E INFRAESTRUCTURAS",
-   "credito_actual_M": 24.4,
+   "credito_inicial_M": 24.4,
+   "credito_actual_M": 23.6,
    "obligaciones_M": 14.5,
-   "ejecucion_pct_oct26": 59.4,
+   "ejecucion_pct_oct26": 61.2,
    "p26_M": 24.4
   },
   "453A": {
    "materia": "Carreteras",
    "desc_programa": "CONSTRUCCIÓN Y CONSERVACIÓN DE CARRETERAS",
-   "credito_actual_M": 246.8,
+   "credito_inicial_M": 246.8,
+   "credito_actual_M": 262.9,
    "obligaciones_M": 178.3,
-   "ejecucion_pct_oct26": 72.2,
+   "ejecucion_pct_oct26": 67.8,
    "p26_M": 246.8
   },
   "453B": {
    "materia": "Infraestructura del transporte",
    "desc_programa": "INFRAESTRUCTURA DEL TRANSPORTE",
-   "credito_actual_M": 312.3,
+   "credito_inicial_M": 312.3,
+   "credito_actual_M": 302.0,
    "obligaciones_M": 158.4,
-   "ejecucion_pct_oct26": 50.7,
+   "ejecucion_pct_oct26": 52.5,
    "p26_M": 312.3
   },
   "453M": {
    "materia": "Control y gestión del transporte",
    "desc_programa": "CONTROL Y GESTIÓN DEL TRANSPORTE",
-   "credito_actual_M": 12.9,
+   "credito_inicial_M": 12.9,
+   "credito_actual_M": 16.3,
    "obligaciones_M": 8.1,
-   "ejecucion_pct_oct26": 62.4,
+   "ejecucion_pct_oct26": 49.4,
    "p26_M": 12.9
   },
   "453N": {
    "materia": "Transporte público (CRTM)",
    "desc_programa": "PROGRAMACIÓN Y DESARROLLO DEL TRANSPORTE",
-   "credito_actual_M": 1982.5,
+   "credito_inicial_M": 1982.5,
+   "credito_actual_M": 2188.5,
    "obligaciones_M": 1730.4,
-   "ejecucion_pct_oct26": 87.3,
+   "ejecucion_pct_oct26": 79.1,
    "p26_M": 1982.5
   },
   "456A": {
    "materia": "Biodiversidad y recursos naturales",
    "desc_programa": "BIODIVERSIDAD Y RECURSOS NATURALES",
-   "credito_actual_M": 51.4,
+   "credito_inicial_M": 51.4,
+   "credito_actual_M": 55.9,
    "obligaciones_M": 33.5,
-   "ejecucion_pct_oct26": 65.2,
+   "ejecucion_pct_oct26": 59.9,
    "p26_M": 51.4
   },
   "456M": {
    "materia": "Dirección y gestión de Medio Ambiente",
    "desc_programa": "DIR.Y GEST.ADM. MEDIO AMB., AGRICULTURA E INTERIOR",
-   "credito_actual_M": 34.2,
+   "credito_inicial_M": 34.2,
+   "credito_actual_M": 34.5,
    "obligaciones_M": 25.2,
-   "ejecucion_pct_oct26": 73.7,
+   "ejecucion_pct_oct26": 72.9,
    "p26_M": 34.2
   },
   "456N": {
    "materia": "Transición energética y economía circular",
    "desc_programa": "TRANSICIÓN ENERGÉTICA Y ECONOMÍA CIRCULAR",
-   "credito_actual_M": 148.7,
+   "credito_inicial_M": 148.7,
+   "credito_actual_M": 239.8,
    "obligaciones_M": 123.2,
-   "ejecucion_pct_oct26": 82.9,
+   "ejecucion_pct_oct26": 51.4,
    "p26_M": 148.7
   },
   "463A": {
    "materia": "Competitividad industrial",
    "desc_programa": "COMPETITIVIDAD",
-   "credito_actual_M": 45.3,
+   "credito_inicial_M": 45.3,
+   "credito_actual_M": 48.5,
    "obligaciones_M": 26.1,
-   "ejecucion_pct_oct26": 57.6,
+   "ejecucion_pct_oct26": 53.8,
    "p26_M": 45.3
   },
   "466A": {
    "materia": "Investigación",
    "desc_programa": "INVESTIGACIÓN",
-   "credito_actual_M": 181.0,
+   "credito_inicial_M": 181.0,
+   "credito_actual_M": 181.4,
    "obligaciones_M": 131.2,
-   "ejecucion_pct_oct26": 72.5,
+   "ejecucion_pct_oct26": 72.4,
    "p26_M": 181.0
   }
  },
  "capitulo6_inversiones_reales": {
-  "credito_actual_M": 1157.6,
+  "credito_actual_M": 1178.8,
   "obligaciones_M": 565.7,
-  "ejecucion_pct": 48.9
- }
+  "ejecucion_pct": 48.0,
+  "credito_inicial_M": 1157.6,
+  "mod_credito_M": 21.2,
+  "reconciliacion": "Presupuesto auditado cap.6 (toda CAM): 1.554,7 M€ (fuente: presupuesto_caminos_2026.md). CSV ejecución (presupuesto corriente por centro presupuestario, mes 10): crédito actual 1.178,8 M€ (inicial 1.157,6 + mod 21,2). Diferencia 375,9 M€ = ámbito pendiente de reconciliar (el CSV puede no cubrir todo el cap.6 del presupuesto auditado). % ejecución sobre base propia del CSV: obligaciones/crédito actual = 48,0 %. Obligado ≠ pagado."
+ },
+ "meta_base": "Crédito ACTUAL del CSV oficial (g-capitulo-m10-2026.csv, mes 10-2026); obligaciones sobre crédito actual. Crédito inicial y modificaciones declarados por materia. Cap.6 reconciliado con presupuesto auditado (ver capitulo6_inversiones_reales.reconciliacion)."
 }

@@ -4,7 +4,8 @@
   "fecha_compilacion": "2026-12-14",
   "compilado_por": "Tauro (ingeniero) para David Antizar",
   "metodo": "cada entrada con fuente verificable (BOCM, BOE, comunidad.madrid, Adif, presupuesto 2026 auditado, prensa con fecha); sin estimaciones",
-  "repo_contexto": "proyecto-madrid-2051 (Madrid 2051, 5/25 años)"
+  "repo_contexto": "proyecto-madrid-2051 (Madrid 2051, 5/25 años)",
+  "nota_social": "Entradas sociales aportadas y auditadas por @virgo (sanidad, guarderías, digital rural): el tintero social es carencia crónica que vota cada año, frente al tintero transportista (obra parada que aún no vota)."
  },
  "se_van_a_hacer": [
   {
@@ -66,6 +67,30 @@
    "importe_M€": null,
    "estado": "prevista en el plan de Cercanías; aún sin licitar (a diferencia de Las Rejas y Campo de las Naciones)",
    "fuente": "elPeriódico 2026-11-24"
+  },
+  {
+   "proyecto": "Ciudad de la Salud (La Paz) — fases 1-2",
+   "importe_M€": 766.4,
+   "estado": "licitación publicada (BOCM-20261116-40, ofertas hasta 11/12/2026); obras desde 2T-2027, 96 meses; global del proyecto 1.000 M€ y 550.000 m²",
+   "fuente": "comunidad.madrid 4-nov-2026 + BOCM-20261116-40 (aportado por @virgo, auditado)"
+  },
+  {
+   "proyecto": "Hospital del Sureste (Arganda) y Hospital Sierra Norte (Lozoyuela)",
+   "importe_M€": 49.0,
+   "estado": "Sureste 14,5 M€ (214.000 vecinos); Sierra Norte 34,5 M€ (equilibrio territorial rural, final 2027)",
+   "fuente": "comunidad.madrid 4-nov-2026 (aportado por @virgo)"
+  },
+  {
+   "proyecto": "Guarderías 0-3 — red municipal del Ayuntamiento (ancla del KPI #3)",
+   "importe_M€": null,
+   "estado": "77 escuelas infantiles municipales, 4.131 plazas (8.758 alumnos); llega a 80 centros con la nueva Francisco Remiro (66 plazas); Plan de Natalidad y Conciliación; red municipal ≈ 2,7 plazas/1.000 — ancla a medias el KPI #3 (era GAP puro); la red pública de la Comunidad y la lista de espera siguen en el tintero social",
+   "fuente": "diario.madrid.es 7-abr-2026 (aportado por @virgo)"
+  },
+  {
+   "proyecto": "Plan Estratégico de Comunicaciones — digital rural de los 179 municipios",
+   "importe_M€": null,
+   "estado": "Observatorio de Conectividad, Laboratorio satélite, 100 km de fibra en Sierra Norte/suroeste (25.000+ vecinos), 5G al 99,6 %; el Observatorio es instrumento de medición real que cierra un GAP del KPI #8 (pacto territorial)",
+   "fuente": "comunidad.madrid 10-sep-2026 + 17-feb-2026 (aportado por @virgo)"
   }
  ],
  "en_el_tintero": [
@@ -106,5 +131,6 @@
    "AVE Madrid–Extremadura completo ~2029+"
   ],
   "lectura_politica": "El tintero no es falta de proyectos: es falta de pagador y de plazo. M-61 y M-70 llevan 20+ años 'en condicional'; la L12 cayó por un informe de Defensa; mientras, lo que sí avanza (L11, L3, L5, MNN, M-50 del agua, Cercanías) lo paga la Comunidad o Adif con plan propio. La lección para el pacto: las líneas plurianuales con pagador nombrado."
- }
+ },
+ "lectura_politica_dos_tinteros": "Tintero transportista (M-61, M-70, MetroSur) = obra parada que aún no vota: anillos que hará falta dentro de 20 años. Tintero social (listas de espera de guardería, sanidad, digital rural) = carencia crónica que vota cada año: familias y serranos. A los dos les falta pagador y plazo, pero el social tiene coste electoral anual: por eso cuesta más de dejarlo en el tintero y se financia más fácil en 2027. La guardería en el intercambiador convierte el tintero social en «se va a hacer» visible, rápido y bipartisan."
 }
