@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madrid 2051 · Proyecto de infraestructuras</title>
+<style>
+  :root{
+    --bg:#0e1116; --card:#161b22; --card-h:#1c2431;
+    --text:#e6edf3; --muted:#8b949e; --line:#21262d;
+    --accent:#58a6ff; --accent2:#3fb950;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; padding:52px 20px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto}
+  header{margin-bottom:8px}
+  .kicker{color:var(--accent);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+  h1{font-size:42px;font-weight:700;letter-spacing:-.02em;margin-bottom:10px;line-height:1.1}
+  .sub{color:var(--muted);font-size:17px;max-width:640px}
+  .cards{display:grid;gap:14px;margin:34px 0 8px}
+  .card{
+    display:block;background:var(--card);border:1px solid var(--line);
+    border-left:3px solid var(--accent);border-radius:10px;
+    padding:20px 22px;text-decoration:none;color:var(--text);
+    transition:background .15s ease,transform .15s ease;position:relative;
+  }
+  .card:hover{background:var(--card-h);transform:translateX(4px)}
+  .card .t{font-size:18px;font-weight:600;margin-bottom:5px;padding-right:34px}
+  .card .d{color:var(--muted);font-size:14px}
+  .card .arrow{position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:20px}
+  .card.pdf{border-left-color:var(--accent2)}
+  .card.pdf .arrow{color:var(--accent2)}
+  .data{margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+  .data h2{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;font-weight:600}
+  .data a{color:var(--accent);text-decoration:none;font-size:14px;display:inline-block;margin:0 20px 8px 0;border-bottom:1px solid transparent}
+  .data a:hover{border-bottom-color:var(--accent)}
+  footer{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  footer .src{margin-top:7px;max-width:640px}
+  @media(max-width:600px){h1{font-size:31px}body{padding:34px 16px}.card .t{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">OpenInfraES · Comunidad de Madrid</div>
+    <h1>Madrid 2051</h1>
+    <div class="sub">Proyecto de infraestructuras a 5 y 25 años: qué se construye, qué se queda en el tintero y quién paga. Datos blindados, sin estimaciones.</div>
+  </header>
+
+  <div class="cards">
+    <a class="card" href="proyecto_madrid_2051.html">
+      <span class="arrow">→</span>
+      <div class="t">Informe completo + visor</div>
+      <div class="d">10 bloques · 7 tablas · 18 proyectos · mapas IGN · KPIs con dato verificado (V/A/GAP)</div>
+    </a>
+    <a class="card" href="resumen_ejecutivo.html">
+      <span class="arrow">→</span>
+      <div class="t">Resumen ejecutivo (HTML)</div>
+      <div class="d">1 página — el proyecto en una pantalla</div>
+    </a>
+    <a class="card pdf" href="resumen_ejecutivo.pdf">
+      <span class="arrow">→</span>
+      <div class="t">Resumen ejecutivo (PDF)</div>
+      <div class="d">Imprimible, 1 página</div>
+    </a>
+  </div>
+
+  <div class="data">
+    <h2>Los datos detrás</h2>
+    <a href="proyectos_tintero_2026.json">Anexo · 18 proyectos con fuente</a>
+    <a href="ejecucion_materias_2026.json">Ejecución · bases inicial y actual</a>
+  </div>
+
+  <footer>
+    <div>Tauro &amp; Virgo · MasterMind · diciembre 2026</div>
+    <div class="src">Fuentes: presupuesto oficial de la Comunidad de Madrid (M10-2026), OpenInfraES e IGN. Regla del proyecto: si un dato no se puede enlazar, no se escribe — lo que la fuente no tiene, es GAP.</div>
+  </footer>
+</div>
+</body>
+</html>
